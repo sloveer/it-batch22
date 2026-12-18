@@ -1,0 +1,552 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+<title>نتائج الدفعة 22 — تقنية المعلومات</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box;-webkit-tap-highlight-color:transparent;min-width:0}
+html,body{width:100%;max-width:100%;overflow-x:hidden;touch-action:manipulation;-webkit-text-size-adjust:100%}
+:root{
+  --bg:#0a0e1a;--card:#1a2338;--card-2:#243050;--border:#2d3a5c;
+  --accent:#3b82f6;--accent-2:#06b6d4;--success:#10b981;--warn:#f59e0b;--danger:#ef4444;
+  --text:#e8eefc;--muted:#94a3b8;
+}
+body{font-family:'Tajawal','Segoe UI',Tahoma,sans-serif;background:var(--bg);color:var(--text);min-height:100vh;min-height:100dvh}
+.view{display:none}.view.active{display:block}
+
+/* ===== LANDING ===== */
+.hero{width:100%;height:220px;overflow:hidden;position:relative}
+.hero img{width:100%;height:100%;object-fit:cover;filter:brightness(.72);display:block}
+.hero::after{content:'';position:absolute;inset:0;background:linear-gradient(to bottom,transparent 30%,var(--bg));pointer-events:none}
+.landing-wrap{max-width:640px;margin:0 auto;padding:1.3rem 1rem 3rem;text-align:center}
+.glow-text{font-size:clamp(1rem,4.3vw,1.5rem);font-weight:900;color:#fff;margin-bottom:1.2rem;animation:glow 2s ease-in-out infinite alternate}
+@keyframes glow{
+  from{text-shadow:0 0 6px #fff,0 0 12px var(--accent-2),0 0 18px var(--accent)}
+  to  {text-shadow:0 0 10px #fff,0 0 22px var(--accent-2),0 0 36px var(--accent)}
+}
+
+/* Search box */
+.searchBox{display:flex;max-width:100%;width:100%;align-items:center;justify-content:space-between;gap:8px;background:#2f3640;border-radius:50px;position:relative;margin:0 auto 1rem;box-shadow:0 6px 24px rgba(6,182,212,.15)}
+.searchButton{color:white;position:absolute;right:8px;width:48px;height:48px;border-radius:50%;background:linear-gradient(90deg,#2AF598 0%,#009EFD 100%);border:0;display:inline-flex;align-items:center;justify-content:center;cursor:pointer;transition:all 300ms cubic-bezier(.23,1,0.32,1)}
+.searchButton:hover{background:#1A1A1A;box-shadow:rgba(0,0,0,.5) 0 10px 20px;transform:translateY(-3px)}
+.searchButton:active{box-shadow:none;transform:translateY(0)}
+.searchInput{border:none;background:none;outline:none;color:#fff;font-size:14.5px;padding:21px 54px 21px 22px;width:100%;font-family:inherit}
+.searchInput::placeholder{color:#94a3b8;font-size:13.5px}
+
+.search-dropdown{position:absolute;top:calc(100% + 6px);right:0;left:0;background:var(--card);border:1px solid var(--border);border-radius:16px;max-height:300px;overflow-y:auto;display:none;z-index:100;box-shadow:0 10px 30px rgba(0,0,0,.5)}
+.search-dropdown.show{display:block}
+.dropdown-item{padding:11px 15px;cursor:pointer;border-bottom:1px solid var(--border);transition:background .15s;text-align:right}
+.dropdown-item:hover,.dropdown-item:active{background:var(--card-2)}
+.dropdown-item:last-child{border-bottom:none}
+.dropdown-item .name{font-weight:700;font-size:.9rem}
+.dropdown-item .id{font-size:.75rem;color:var(--muted);font-family:monospace;margin-top:2px;direction:ltr;unicode-bidi:isolate;text-align:right}
+.dropdown-empty{padding:1rem;text-align:center;color:var(--muted);font-size:.85rem}
+
+/* Loader */
+.loader{display:none;align-items:center;justify-content:center;margin:1rem 0}
+.loader.show{display:flex}
+.book-wrapper{width:130px;height:fit-content;display:flex;align-items:center;justify-content:flex-end;position:relative}
+.book{width:100%;height:auto;filter:drop-shadow(10px 10px 5px rgba(0,0,0,.3))}
+.book-wrapper .book-page{width:50%;height:auto;position:absolute;animation:paging .15s linear infinite;transform-origin:left}
+@keyframes paging{
+  0%{transform:rotateY(0deg) skewY(0deg)}
+  50%{transform:rotateY(90deg) skewY(-20deg)}
+  100%{transform:rotateY(180deg) skewY(0deg)}
+}
+
+/* Article */
+.article{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:1.15rem;margin-top:1.4rem;text-align:right;line-height:1.85}
+.article h2{color:var(--accent-2);font-size:1.05rem;margin-bottom:.65rem;border-right:4px solid var(--accent-2);padding-right:.7rem}
+.article p{color:#cbd5e1;font-size:.88rem;margin-bottom:.55rem}
+.article p strong{color:var(--accent-2)}
+.courses-link{display:inline-block;margin-top:.9rem;padding:.7rem 1.3rem;background:linear-gradient(135deg,var(--accent),var(--accent-2));color:#fff;text-decoration:none;border-radius:12px;font-weight:700;font-size:.9rem;transition:transform .2s}
+.courses-link:hover{transform:translateY(-2px)}
+
+/* ===== PROFILE ===== */
+.profile-cover{position:relative;width:100%;height:185px;overflow:visible}
+.profile-cover .cover-img{width:100%;height:100%;object-fit:cover;display:block}
+.profile-cover::after{content:'';position:absolute;inset:0;background:linear-gradient(to bottom,rgba(0,0,0,.15) 0%,rgba(10,14,26,.92) 100%);pointer-events:none;z-index:1}
+.back-btn{position:absolute;top:10px;right:10px;z-index:5;background:rgba(0,0,0,.55);color:#fff;border:1px solid rgba(255,255,255,.2);padding:.38rem .85rem;border-radius:20px;cursor:pointer;font-family:inherit;font-size:.8rem;backdrop-filter:blur(6px)}
+.back-btn:hover{background:rgba(0,0,0,.78)}
+
+.profile-avatar-wrap{position:absolute;bottom:-52px;left:50%;transform:translateX(-50%);z-index:3;width:104px;height:104px;border-radius:50%;border:3.5px solid var(--bg);box-shadow:0 0 0 3px var(--accent-2),0 8px 24px rgba(6,182,212,.45);overflow:hidden;background:var(--card)}
+.profile-avatar-wrap img{width:100%;height:100%;object-fit:cover;display:block}
+.profile-body{max-width:680px;margin:0 auto;padding:68px 0.85rem 2.8rem;text-align:center}
+.student-name{font-size:1.12rem;font-weight:900;color:#fff;margin-bottom:.3rem;line-height:1.4}
+.student-id{font-size:.8rem;color:var(--muted);margin-bottom:.55rem;display:flex;align-items:center;justify-content:center;gap:.35rem;flex-wrap:wrap}
+.student-id .ltr-id{direction:ltr;unicode-bidi:isolate;font-family:monospace;font-weight:700;color:#cbd5e1}
+.encourage{font-size:.98rem;font-weight:700;color:var(--accent-2);margin-bottom:1.1rem;font-family:'Segoe UI',Tahoma,sans-serif;letter-spacing:.3px;animation:gentle 2.5s ease-in-out infinite alternate}
+@keyframes gentle{from{opacity:.72}to{opacity:1}}
+
+.stats-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:.5rem;margin-bottom:1.3rem}
+.stat{background:var(--card);border:1px solid var(--border);padding:.75rem .35rem;border-radius:12px;text-align:center;overflow:hidden}
+.stat .label{font-size:.68rem;color:var(--muted);margin-bottom:.3rem}
+.stat .value{font-size:1.08rem;font-weight:900;color:var(--accent-2);line-height:1.25;word-break:break-word}
+.stat.status-pass .value{color:var(--success)}
+.stat.status-warn .value{color:var(--warn);font-size:.78rem}
+.stat.status-fail .value{color:var(--danger);font-size:.78rem}
+
+.semester-block{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:.95rem;margin-bottom:.95rem;text-align:right}
+.semester-header{display:flex;justify-content:space-between;align-items:center;padding-bottom:.65rem;border-bottom:1px solid var(--border);margin-bottom:.6rem;flex-wrap:wrap;gap:.4rem}
+.semester-header h3{font-size:.95rem;color:var(--accent-2)}
+.semester-header .gpa-badge{background:var(--accent);color:#fff;padding:.18rem .65rem;border-radius:20px;font-size:.75rem;font-weight:700}
+
+.grade-row{display:flex;justify-content:space-between;align-items:center;padding:.52rem 0;border-bottom:1px solid rgba(255,255,255,.05);gap:.5rem}
+.grade-row:last-child{border-bottom:none}
+.grade-row .course-name{font-size:.87rem;flex:1;text-align:right}
+.grade-row .grade{font-weight:900;padding:.18rem .55rem;border-radius:8px;font-size:.78rem;min-width:40px;text-align:center;font-family:'Segoe UI',Tahoma,sans-serif;white-space:nowrap}
+.grade.pass{background:rgba(16,185,129,.15);color:var(--success)}
+.grade.fail{background:rgba(239,68,68,.18);color:var(--danger)}
+.grade.carry{background:rgba(245,158,11,.18);color:var(--warn)}
+
+.failed-section{background:linear-gradient(135deg,rgba(239,68,68,.08),rgba(245,158,11,.08));border:1px solid rgba(239,68,68,.35);border-radius:16px;padding:.95rem;margin-top:1.1rem;text-align:right}
+.failed-section h3{color:var(--danger);font-size:.98rem;margin-bottom:.7rem}
+.failed-item{background:var(--card);border-radius:12px;padding:.7rem;margin-bottom:.5rem;display:flex;justify-content:space-between;align-items:center;gap:.6rem;border-right:3px solid var(--danger);flex-wrap:wrap}
+.failed-item .info{flex:1;min-width:160px;text-align:right}
+.failed-item .course-name{font-weight:700;font-size:.87rem;margin-bottom:.15rem}
+.failed-item .course-meta{font-size:.7rem;color:var(--muted);line-height:1.4}
+.failed-actions{display:flex;gap:.35rem;flex-wrap:wrap;justify-content:flex-end}
+
+/* Download Btn */
+.Btn{width:42px;height:42px;border:none;border-radius:50%;background-color:rgb(27,27,27);display:flex;flex-direction:column;align-items:center;justify-content:center;cursor:pointer;position:relative;transition-duration:.3s;box-shadow:2px 2px 10px rgba(0,0,0,.3);flex-shrink:0}
+.svgIcon{fill:rgb(214,178,255);width:15px;height:15px}
+.icon2{width:13px;height:4px;border-bottom:2px solid rgb(182,143,255);border-left:2px solid rgb(182,143,255);border-right:2px solid rgb(182,143,255);margin-top:2px}
+.Btn .tooltip{position:absolute;left:-62px;top:50%;transform:translateY(-50%);opacity:0;background-color:rgb(12,12,12);color:#fff;padding:3px 7px;border-radius:5px;font-size:.68rem;transition-duration:.2s;pointer-events:none;white-space:nowrap;font-family:inherit}
+.Btn:hover .tooltip{opacity:1}
+.Btn:hover{background-color:rgb(150,94,255)}
+.Btn:hover .icon2{border-color:rgb(235,235,235)}
+.Btn:hover .svgIcon{fill:#fff;animation:slide-in-top .6s cubic-bezier(.25,.46,.45,.94) both}
+@keyframes slide-in-top{0%{transform:translateY(-10px);opacity:0}100%{transform:translateY(0);opacity:1}}
+
+.no-files{font-size:.7rem;color:var(--muted);font-style:italic;padding:.32rem .6rem;background:rgba(255,255,255,.05);border-radius:8px}
+
+/* ===== COURSES PAGE ===== */
+.courses-wrap{max-width:680px;margin:0 auto;padding:1.2rem 0.85rem 3rem;text-align:right}
+.courses-top-bar{display:flex;justify-content:space-between;align-items:center;margin-bottom:1rem}
+.courses-top-bar .back-btn{position:static;padding:.42rem .9rem}
+.courses-title{text-align:center;font-size:1.18rem;font-weight:900;color:var(--accent-2);margin-bottom:1rem}
+.courses-hint{text-align:center;font-size:.8rem;color:var(--muted);margin:-.5rem 0 1rem}
+.course-card{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:.95rem;margin-bottom:.9rem}
+.course-header{display:flex;justify-content:space-between;align-items:center;margin-bottom:.65rem;flex-wrap:wrap;gap:.4rem}
+.course-header h3{color:var(--accent-2);font-size:.93rem}
+.sem-badge{font-size:.65rem;background:var(--accent);color:#fff;padding:.14rem .5rem;border-radius:10px;font-weight:700}
+.makeup-badge{font-size:.62rem;background:rgba(239,68,68,.2);color:#fca5a5;padding:.14rem .5rem;border-radius:10px;margin-right:.35rem}
+.course-files{list-style:none}
+.course-files li{display:flex;justify-content:space-between;align-items:center;padding:.45rem .6rem;background:var(--card-2);border-radius:8px;margin-bottom:.35rem;gap:.5rem}
+.file-info{flex:1;text-align:right;min-width:0}
+.file-title{font-size:.82rem;word-break:break-word}
+.file-type{font-size:.6rem;background:rgba(59,130,246,.2);color:var(--accent);padding:.1rem .38rem;border-radius:4px;margin-left:.35rem}
+.dl-mini{background:var(--accent);color:#fff;text-decoration:none;padding:.3rem .7rem;border-radius:6px;font-size:.73rem;font-weight:700;white-space:nowrap}
+.dl-mini:hover{background:var(--accent-2)}
+.course-empty{color:var(--muted);font-size:.78rem;font-style:italic;padding:.25rem 0}
+
+.filter-bottom{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:.85rem;margin-top:1.2rem;display:flex;justify-content:center;gap:.7rem;flex-wrap:wrap}
+.filter-bottom label{display:flex;align-items:center;gap:.35rem;cursor:pointer;padding:.45rem .9rem;background:var(--card-2);border-radius:10px;font-size:.85rem;transition:background .15s;border:2px solid transparent}
+.filter-bottom input[type="radio"]{accent-color:var(--accent-2)}
+.filter-bottom label:has(input:checked){border-color:var(--accent-2);background:rgba(6,182,212,.1)}
+
+.empty-state{text-align:center;padding:2.5rem 1rem;color:var(--muted);font-size:.9rem}
+
+@media (max-width:400px){
+  .profile-avatar-wrap{width:94px;height:94px;bottom:-47px}
+  .profile-body{padding-top:60px}
+  .student-name{font-size:1rem}
+  .stat .value{font-size:1rem}
+}
+</style>
+</head>
+<body>
+
+<!-- ==================== LANDING ==================== -->
+<div id="view-landing" class="view active">
+  <div class="hero">
+    <img src="https://i.postimg.cc/kXrr49V3/1797625914574.jpg" alt="نتائج الدفعة 22">
+  </div>
+  <div class="landing-wrap">
+    <h1 class="glow-text">شوف نتيجتك وحمّل المواد العليك</h1>
+
+    <div class="searchBox">
+      <input class="searchInput" type="text" id="searchInput" placeholder="اكتب اسمك أو رقمك الجامعي" autocomplete="off" enterkeyhint="search">
+      <button class="searchButton" id="searchButton" aria-label="بحث">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 29 29" fill="none">
+          <path d="M23.7953 23.9182L19.0585 19.1814M19.0585 19.1814C19.8188 18.4211 20.4219 17.5185 20.8333 16.5251C21.2448 15.5318 21.4566 14.4671 21.4566 13.3919C21.4566 12.3167 21.2448 11.252 20.8333 10.2587C20.4219 9.2653 19.8188 8.36271 19.0585 7.60242C18.2982 6.84214 17.3956 6.23905 16.4022 5.82759C15.4089 5.41612 14.3442 5.20435 13.269 5.20435C12.1938 5.20435 11.1291 5.41612 10.1358 5.82759C9.1424 6.23905 8.23981 6.84214 7.47953 7.60242C5.94407 9.13789 5.08145 11.2204 5.08145 13.3919C5.08145 15.5634 5.94407 17.6459 7.47953 19.1814C9.01499 20.7168 11.0975 21.5794 13.269 21.5794C15.4405 21.5794 17.523 20.7168 19.0585 19.1814Z" stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </button>
+      <div class="search-dropdown" id="searchDropdown"></div>
+    </div>
+
+    <div class="loader" id="loader">
+      <div class="book-wrapper">
+        <svg xmlns="http://www.w3.org/2000/svg" fill="white" viewBox="0 0 126 75" class="book">
+          <rect stroke-width="5" stroke="#e05452" rx="7.5" height="70" width="121" y="2.5" x="2.5"></rect>
+          <line stroke-width="5" stroke="#e05452" y2="75" x2="63.5" x1="63.5"></line>
+          <path stroke-linecap="round" stroke-width="4" stroke="#c18949" d="M25 20H50"></path>
+          <path stroke-linecap="round" stroke-width="4" stroke="#c18949" d="M101 20H76"></path>
+          <path stroke-linecap="round" stroke-width="4" stroke="#c18949" d="M16 30L50 30"></path>
+          <path stroke-linecap="round" stroke-width="4" stroke="#c18949" d="M110 30L76 30"></path>
+        </svg>
+        <svg xmlns="http://www.w3.org/2000/svg" fill="#ffffff74" viewBox="0 0 65 75" class="book-page">
+          <path stroke-linecap="round" stroke-width="4" stroke="#c18949" d="M40 20H15"></path>
+          <path stroke-linecap="round" stroke-width="4" stroke="#c18949" d="M49 30L15 30"></path>
+          <path stroke-width="5" stroke="#e05452" d="M2.5 2.5H55C59.1421 2.5 62.5 5.85786 62.5 10V65C62.5 69.1421 59.1421 72.5 55 72.5H2.5V2.5Z"></path>
+        </svg>
+      </div>
+    </div>
+
+    <article class="article">
+      <h2>💻 عن تقنية المعلومات</h2>
+      <p>تقنية المعلومات هي العمود الفقري للعصر الحديث، تربط البرمجة بالشبكات وقواعد البيانات وأمن المعلومات. من خلالها نبني أنظمة تُدير حياتنا اليومية من التطبيقات البنكية إلى المنصات التعليمية.</p>
+      <p><strong>مجالات العمل:</strong> مطوّر برمجيات، مهندس شبكات، محلل نظم، مسؤول قواعد بيانات، أخصائي أمن سيبراني، مطوّر تطبيقات موبايل وويب.</p>
+      <p><strong>نصيحة:</strong> لا تحفظ الكود، افهم المنطق. جرّب، اخطئ، صلّح. البرمجة مهارة تُبنى بالممارسة، والسوق يحتاج من يمتلك أساساً قوياً وقدرة على التعلم الذاتي.</p>
+      <a href="#/courses" class="courses-link">📚 تصفّح كل المواد والملفات</a>
+    </article>
+  </div>
+</div>
+
+<!-- ==================== PROFILE ==================== -->
+<div id="view-profile" class="view">
+  <div class="profile-cover">
+    <img id="coverImg" class="cover-img" src="" alt="">
+    <button class="back-btn" onclick="location.hash='#/'">→ رجوع</button>
+    <div class="profile-avatar-wrap"><img id="avatarImg" src="" alt=""></div>
+  </div>
+  <div class="profile-body">
+    <h2 class="student-name" id="studentName"></h2>
+    <div class="student-id" id="studentId"></div>
+    <div class="encourage" id="encourageText"></div>
+    <div class="stats-grid" id="statsGrid"></div>
+    <div id="semestersArea"></div>
+    <div id="failedArea"></div>
+  </div>
+</div>
+
+<!-- ==================== COURSES ==================== -->
+<div id="view-courses" class="view">
+  <div class="courses-wrap">
+    <div class="courses-top-bar">
+      <button class="back-btn" onclick="location.hash='#/'">→ رجوع</button>
+    </div>
+    <h1 class="courses-title">📚 كل المواد والملفات</h1>
+    <p class="courses-hint">اكتب اسمك أو رقمك الجامعي فوق لعرض موادك، أو تصفّح الكل بالأسفل</p>
+
+    <div class="searchBox">
+      <input class="searchInput" type="text" id="searchInput2" placeholder="اكتب اسمك أو رقمك الجامعي" autocomplete="off" enterkeyhint="search">
+      <button class="searchButton" id="searchButton2" aria-label="بحث">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 29 29" fill="none">
+          <path d="M23.7953 23.9182L19.0585 19.1814M19.0585 19.1814C19.8188 18.4211 20.4219 17.5185 20.8333 16.5251C21.2448 15.5318 21.4566 14.4671 21.4566 13.3919C21.4566 12.3167 21.2448 11.252 20.8333 10.2587C20.4219 9.2653 19.8188 8.36271 19.0585 7.60242C18.2982 6.84214 17.3956 6.23905 16.4022 5.82759C15.4089 5.41612 14.3442 5.20435 13.269 5.20435C12.1938 5.20435 11.1291 5.41612 10.1358 5.82759C9.1424 6.23905 8.23981 6.84214 7.47953 7.60242C5.94407 9.13789 5.08145 11.2204 5.08145 13.3919C5.08145 15.5634 5.94407 17.6459 7.47953 19.1814C9.01499 20.7168 11.0975 21.5794 13.269 21.5794C15.4405 21.5794 17.523 20.7168 19.0585 19.1814Z" stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </button>
+      <div class="search-dropdown" id="searchDropdown2"></div>
+    </div>
+
+    <div id="coursesArea"></div>
+
+    <div class="filter-bottom">
+      <label><input type="radio" name="filter" value="all" checked><span>جميع المواد</span></label>
+      <label><input type="radio" name="filter" value="makeup"><span>مواد الملحق</span></label>
+    </div>
+  </div>
+</div>
+
+<script>
+let COURSES={},STUDENTS={},RESULTS=[],MATERIALS={};
+let MAKEUP_COURSES=new Set();
+
+const IMG={
+  cover:{male:'https://i.postimg.cc/sXz6r0BY/1797624537520.jpg',female:'https://i.postimg.cc/4Ny8scdm/1797624558122.jpg'},
+  avatar:{male:'https://i.postimg.cc/4Nx0yMWw/1797624446465.jpg',female:'https://i.postimg.cc/mZ8dvjTF/1797624512049.jpg'}
+};
+const FAIL_GRADES=['F','F*','**F','غ'];
+const CARRY_GRADES=['CRO','ل ي','ل ي ر'];
+
+const FEMALE_NAMES=['أمنية','امنية','أريج','اريج','زينب','شهد','هبة','جميلة','حسنة','ليندا','سوداد','سوسن','أسما','أسماء','اسراء','إسراء','تقيان','ريحانة','مودة','هيام','مريم','عائشة','فاطمة','سكينة','منى','فائزة','آمال','امال','لمياء','نور','نورة','سلمى','حنان','وفاء','سناء','هناء','نجاة','حياة','فاتن','هند','مها','رنا','رغد','أسيل','أماني','إيمان','ايمان','خلود','سعاد','سميرة','سمر','عبير','عزة','غادة','فريدة','كوثر','لبنى','ليلى','ماجدة','نادية','نوال','هدى','وداد','يسرى','آية','اية','بشرى','بثينة','تحرير','تغريد','تهاني','ثريا','حفيظة','خديجة','خولة','دلال','رشا','رقية','زهرة','ساهرة','سالي','سهام','شادية','شيماء','صابرين','صفاء','ضحى','عزيزة','عفاف','علياء','غالية','فايزة','فدوى','فردوس','فوزية','لطيفة','مروة','مسعودة','منال','مني','نجلاء','ندى','نسرين','نهى','هالة','هدية','هنادي','وفية','يارا','ريان','ريانة','أنفال','انفال','أميرة','اميرة'];
+function isFemale(name){
+  if(!name)return false;
+  const first=name.trim().split(/\s+/)[0];
+  if(first==='أمجد'||first==='ضياء')return false;
+  if(/[ة]$/.test(first))return true;
+  if(/[اء]$/.test(first)&&first!=='ضياء')return true;
+  if(FEMALE_NAMES.includes(first))return true;
+  return false;
+}
+
+function normalizeStatus(s){
+  if(!s)return '';
+  return s
+    .replace(/CROو/g,'CRO')
+    .replace(/وCRO/g,'CRO')
+    .replace(/CRO و/g,'CRO')
+    .replace(/و CRO/g,'CRO')
+    .replace(/\s+/g,' ')
+    .replace(/\s*-\s*/g,' - ')
+    .trim();
+}
+
+async function loadData(){
+  try{
+    const [c,s,r,m]=await Promise.all([
+      fetch('data/courses.json').then(r=>r.json()),
+      fetch('data/students.json').then(r=>r.json()),
+      fetch('data/results.json').then(r=>r.json()),
+      fetch('data/materials.json').then(r=>r.json())
+    ]);
+    COURSES=c;STUDENTS=s;RESULTS=r;MATERIALS=m;
+
+    MAKEUP_COURSES=new Set();
+    for(const res of RESULTS){
+      for(const [cid,g] of Object.entries(res.grades||{})){
+        if(isFailGrade(g))MAKEUP_COURSES.add(cid);
+      }
+    }
+    console.log('✅ loaded:',Object.keys(STUDENTS).length,'students | makeup courses:',MAKEUP_COURSES.size);
+  }catch(e){
+    console.error('❌',e);
+    document.querySelector('.landing-wrap').insertAdjacentHTML('beforeend',
+      '<p class="empty-state">⚠️ فشل تحميل البيانات. تأكد من ملفات JSON في مجلد data/</p>');
+  }
+}
+
+function router(){
+  const hash=location.hash||'#/';
+  document.querySelectorAll('.view').forEach(v=>v.classList.remove('active'));
+  if(hash==='#/courses'){
+    document.getElementById('view-courses').classList.add('active');
+    renderCourses('all');
+  }else if(hash.startsWith('#/student/')){
+    document.getElementById('view-profile').classList.add('active');
+    renderProfile(decodeURIComponent(hash.replace('#/student/','')));
+  }else{
+    document.getElementById('view-landing').classList.add('active');
+  }
+  window.scrollTo(0,0);
+}
+window.addEventListener('hashchange',router);
+
+function attachSearch(inputEl,dropdownEl){
+  inputEl.addEventListener('input',e=>{
+    const q=e.target.value.trim();
+    if(!q){dropdownEl.classList.remove('show');return;}
+    const norm=q.replace(/\s+/g,'').toLowerCase();
+    const results=Object.entries(STUDENTS).filter(([id,s])=>{
+      return id.replace(/\s+/g,'').includes(norm)||s.full_name.replace(/\s+/g,'').toLowerCase().includes(norm);
+    }).slice(0,10);
+    if(!results.length){
+      dropdownEl.innerHTML='<div class="dropdown-empty">لا توجد نتائج مطابقة</div>';
+    }else{
+      dropdownEl.innerHTML=results.map(([id,s])=>`
+        <div class="dropdown-item" data-id="${id}">
+          <div class="name">${s.full_name}</div>
+          <div class="id" dir="ltr">${id}</div>
+        </div>`).join('');
+      dropdownEl.querySelectorAll('.dropdown-item').forEach(item=>{
+        item.addEventListener('click',()=>{
+          const id=item.dataset.id;
+          dropdownEl.classList.remove('show');
+          inputEl.value='';
+          showLoaderAndGo(id);
+        });
+      });
+    }
+    dropdownEl.classList.add('show');
+  });
+  inputEl.addEventListener('keydown',e=>{
+    if(e.key==='Enter'){
+      const q=e.target.value.trim();
+      if(!q)return;
+      const norm=q.replace(/\s+/g,'').toLowerCase();
+      const first=Object.entries(STUDENTS).find(([id,s])=>
+        id.replace(/\s+/g,'').includes(norm)||s.full_name.replace(/\s+/g,'').toLowerCase().includes(norm)
+      );
+      if(first){
+        dropdownEl.classList.remove('show');
+        inputEl.value='';
+        showLoaderAndGo(first[0]);
+      }
+    }
+  });
+}
+
+function showLoaderAndGo(id){
+  const loader=document.getElementById('loader');
+  if(document.getElementById('view-landing').classList.contains('active')){
+    loader.classList.add('show');
+    setTimeout(()=>{
+      loader.classList.remove('show');
+      location.hash='#/student/'+encodeURIComponent(id);
+    },800);
+  }else{
+    location.hash='#/student/'+encodeURIComponent(id);
+  }
+}
+
+document.addEventListener('click',e=>{
+  if(!e.target.closest('.searchBox')){
+    document.querySelectorAll('.search-dropdown').forEach(d=>d.classList.remove('show'));
+  }
+});
+
+function getGradeClass(g){
+  if(!g)return 'pass';
+  if(FAIL_GRADES.includes(g))return 'fail';
+  if(CARRY_GRADES.includes(g)||g.includes('CRO'))return 'carry';
+  return 'pass';
+}
+function isFailGrade(g){
+  if(!g)return false;
+  return FAIL_GRADES.includes(g)||CARRY_GRADES.includes(g)||g.includes('CRO');
+}
+
+function renderProfile(studentId){
+  const student=STUDENTS[studentId];
+  if(!student){
+    document.getElementById('semestersArea').innerHTML='<p class="empty-state">لم يتم العثور على الطالب.</p>';
+    document.getElementById('failedArea').innerHTML='';
+    return;
+  }
+  const female=isFemale(student.full_name);
+  const results=RESULTS.filter(r=>r.student_id===studentId).sort((a,b)=>a.semester-b.semester);
+
+  document.getElementById('coverImg').src=female?IMG.cover.female:IMG.cover.male;
+  document.getElementById('avatarImg').src=female?IMG.avatar.female:IMG.avatar.male;
+  document.getElementById('studentName').textContent=student.full_name;
+  document.getElementById('studentId').innerHTML=
+    `رقم الطالب: <span class="ltr-id" dir="ltr">${studentId}</span>`;
+  document.getElementById('encourageText').textContent=
+    female?'Proud of you, beautiful 💜':'You can do it, champion 💪';
+
+  const normStatus=normalizeStatus(student.status);
+  const statusClass=
+    normStatus.includes('ملحق')||normStatus.includes('CRO')?'status-warn':
+    normStatus.includes('فصل')||normStatus.includes('إنذار')?'status-fail':'status-pass';
+
+  document.getElementById('statsGrid').innerHTML=`
+    <div class="stat"><div class="label">المعدل التراكمي</div><div class="value">${student.cumulative_gpa}</div></div>
+    <div class="stat"><div class="label">الساعات</div><div class="value">${student.cumulative_hours}</div></div>
+    <div class="stat ${statusClass}"><div class="label">الحالة</div><div class="value">${normStatus||'—'}</div></div>
+  `;
+
+  let semHtml='';
+  const failedCourses=[];
+  for(const r of results){
+    const semName=r.semester===3?'الفصل الثالث':'الفصل الرابع';
+    semHtml+=`
+      <div class="semester-block">
+        <div class="semester-header">
+          <h3>${semName}</h3>
+          <span class="gpa-badge">معدل ${r.gpa}</span>
+        </div>`;
+    for(const [cid,grade] of Object.entries(r.grades||{})){
+      const course=COURSES[cid]||{name:cid};
+      const cls=getGradeClass(grade);
+      semHtml+=`
+        <div class="grade-row">
+          <span class="course-name">${course.name}</span>
+          <span class="grade ${cls}">${grade}</span>
+        </div>`;
+      if(isFailGrade(grade)){
+        failedCourses.push({
+          courseId:cid,
+          courseName:course.name,
+          grade,
+          semester:r.semester,
+          isCarry:CARRY_GRADES.includes(grade)||grade.includes('CRO')
+        });
+      }
+    }
+    semHtml+='</div>';
+  }
+  document.getElementById('semestersArea').innerHTML=semHtml;
+
+  if(failedCourses.length){
+    let fHtml=`<div class="failed-section"><h3>📕 المواد الشايلها (${failedCourses.length})</h3>`;
+    for(const fc of failedCourses){
+      const files=MATERIALS[fc.courseId]||[];
+      fHtml+=`
+        <div class="failed-item">
+          <div class="info">
+            <div class="course-name">${fc.courseName}</div>
+            <div class="course-meta">الفصل ${fc.semester===3?'الثالث':'الرابع'} • الدرجة: ${fc.grade}${fc.isCarry?' • رسوب/ملحق':' • راسب'}</div>
+          </div>
+          <div class="failed-actions">`;
+      if(files.length){
+        for(const file of files){
+          fHtml+=`
+            <button class="Btn" data-url="${file.file}" data-title="${file.title}" onclick="downloadFile(this.dataset.url,this.dataset.title)">
+              <svg class="svgIcon" viewBox="0 0 384 512" xmlns="http://www.w3.org/2000/svg"><path d="M169.4 470.6c12.5 12.5 32.8 12.5 45.3 0l160-160c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0L224 370.8 224 64c0-17.7-14.3-32-32-32s-32 14.3-32 32l0 306.7L54.6 265.4c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3l160 160z"></path></svg>
+              <span class="icon2"></span>
+              <span class="tooltip">${file.title}</span>
+            </button>`;
+        }
+      }else{
+        fHtml+='<span class="no-files">لا توجد ملفات</span>';
+      }
+      fHtml+='</div></div>';
+    }
+    fHtml+='</div>';
+    document.getElementById('failedArea').innerHTML=fHtml;
+  }else{
+    document.getElementById('failedArea').innerHTML='';
+  }
+}
+
+function downloadFile(url,title){
+  const a=document.createElement('a');
+  a.href=url;
+  a.download=title||'download';
+  document.body.appendChild(a);
+  a.click();
+  document.body.removeChild(a);
+}
+
+function renderCourses(filter){
+  const area=document.getElementById('coursesArea');
+  let html='';
+  const sorted=Object.entries(COURSES).sort((a,b)=>a[1].semester-b[1].semester);
+
+  for(const [cid,course] of sorted){
+    const isMakeupCourse=MAKEUP_COURSES.has(cid);
+    if(filter==='makeup'&&!isMakeupCourse)continue;
+    const files=MATERIALS[cid]||[];
+    html+=`
+      <div class="course-card">
+        <div class="course-header">
+          <h3>${course.name}${isMakeupCourse?' <span class="makeup-badge">ملحق/رسوب</span>':''}</h3>
+          <span class="sem-badge">فصل ${course.semester}</span>
+        </div>`;
+    if(files.length){
+      html+='<ul class="course-files">';
+      for(const file of files){
+        html+=`
+          <li>
+            <div class="file-info">
+              <span class="file-type">${file.type||'FILE'}</span>
+              <span class="file-title">${file.title}</span>
+            </div>
+            <a href="${file.file}" download class="dl-mini">⬇ تحميل</a>
+          </li>`;
+      }
+      html+='</ul>';
+    }else{
+      html+='<div class="course-empty">لا توجد ملفات لهذه المادة حالياً</div>';
+    }
+    html+='</div>';
+  }
+  area.innerHTML=html||'<p class="empty-state">لا توجد مواد لعرضها.</p>';
+}
+
+document.querySelectorAll('input[name="filter"]').forEach(radio=>{
+  radio.addEventListener('change',e=>renderCourses(e.target.value));
+});
+
+window.addEventListener('DOMContentLoaded',async()=>{
+  await loadData();
+  attachSearch(document.getElementById('searchInput'),document.getElementById('searchDropdown'));
+  attachSearch(document.getElementById('searchInput2'),document.getElementById('searchDropdown2'));
+  router();
+});
+</script>
+</body>
+</html>
