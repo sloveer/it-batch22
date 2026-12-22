@@ -160,37 +160,23 @@ body{font-family:'Tajawal','Segoe UI',Tahoma,sans-serif;background:var(--bg);col
 .course-page-header{background:linear-gradient(135deg,rgba(59,130,246,.16),rgba(6,182,212,.12));border:1px solid var(--border);border-radius:18px;padding:1rem;margin-bottom:1rem;text-align:center}
 .course-page-header h1{font-size:1.2rem;color:#fff;margin-bottom:.45rem}
 .course-page-meta{display:flex;align-items:center;justify-content:center;gap:.5rem;flex-wrap:wrap;color:var(--muted);font-size:.8rem}
-.course-category-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.7rem}
-.course-category-card{display:flex;flex-direction:column;align-items:flex-start;gap:.45rem;min-height:145px;padding:1rem;border:1px solid rgba(255,255,255,.1);border-radius:16px;color:#fff;text-align:right;cursor:pointer;text-decoration:none;transition:transform .18s,border-color .18s,filter .18s}
-.course-category-card:hover{transform:translateY(-2px);border-color:rgba(255,255,255,.35);filter:brightness(1.08)}
-.course-category-icon{font-size:2rem;line-height:1}
-.course-category-name{font-size:.95rem;font-weight:900}
-.course-category-count{font-size:.78rem;color:rgba(255,255,255,.84);line-height:1.5}
-.category-pdf{background:linear-gradient(135deg,#1d4ed8,#0e7490)}
-.category-ppt{background:linear-gradient(135deg,#b45309,#c2410c)}
-.category-doc{background:linear-gradient(135deg,#475569,#334155)}
-.category-audio{background:linear-gradient(135deg,#047857,#15803d)}
-.category-video{background:linear-gradient(135deg,#7e22ce,#be185d)}
-.category-exam{background:linear-gradient(135deg,#059669,#65a30d)}
-.category-zip{background:linear-gradient(135deg,#7c3aed,#4338ca)}
-.category-image{background:linear-gradient(135deg,#0e7490,#2563eb)}
-.category-other{background:linear-gradient(135deg,#475569,#1e293b)}
 .course-files-toolbar{display:flex;flex-wrap:wrap;gap:.5rem;margin:.75rem 0}
 .course-files-toolbar button{border:0;cursor:pointer;font:inherit}
 .course-files-toolbar .dl-mini{padding:.52rem .7rem}
 .course-files-toolbar .download-individual{background:var(--card-2);border:1px solid var(--border);border-radius:7px;color:var(--text);font-size:.75rem;font-weight:700}
 .course-files-toolbar .download-individual:hover{border-color:var(--accent-2)}
-.course-file-list li{min-height:60px}
 .course-file-actions{display:flex;align-items:center;gap:.35rem;flex-shrink:0}
 .exam-file-start{border:0;border-radius:8px;padding:.45rem .65rem;background:linear-gradient(135deg,#059669,#65a30d);color:#fff;font:inherit;font-size:.72rem;font-weight:800;cursor:pointer;white-space:nowrap}
 .exam-file-start:hover{filter:brightness(1.1)}
-.exam-home-section{margin-top:1.2rem;padding:1rem;background:linear-gradient(135deg,rgba(5,150,105,.14),rgba(101,163,13,.1));border:1px solid rgba(16,185,129,.35);border-radius:16px;text-align:right}
-.exam-home-section h2{color:#6ee7b7;font-size:1.05rem;margin-bottom:.7rem}
-.exam-home-grid{display:grid;gap:.55rem}
-.exam-home-card{display:flex;align-items:center;justify-content:space-between;gap:.6rem;padding:.7rem;background:rgba(10,14,26,.55);border:1px solid rgba(255,255,255,.08);border-radius:11px}
-.exam-home-card strong{font-size:.82rem}
-.exam-home-card span{display:block;color:var(--muted);font-size:.7rem;margin-top:.15rem}
-.exam-home-card a{flex-shrink:0;padding:.4rem .6rem;border-radius:8px;background:linear-gradient(135deg,#059669,#65a30d);color:#fff;text-decoration:none;font-size:.72rem;font-weight:800}
+.file-type-section{margin:.75rem 0;background:var(--card);border:1px solid var(--border);border-radius:14px;overflow:hidden}
+.file-type-header{display:flex;align-items:center;gap:.55rem;padding:.75rem .85rem;background:linear-gradient(135deg,rgba(59,130,246,.12),rgba(6,182,212,.08));border-bottom:1px solid var(--border)}
+.file-type-header h2{flex:1;font-size:.9rem;color:var(--accent-2)}
+.file-type-meta{font-size:.7rem;color:var(--muted);white-space:nowrap}
+.file-type-section .course-files{padding:.55rem}
+.file-type-section .course-files li{margin-bottom:.4rem}
+.exam-file-card{display:flex;align-items:center;justify-content:space-between;gap:.6rem;width:100%;padding:.55rem .65rem;background:var(--card-2);border:1px solid rgba(16,185,129,.2);border-radius:9px}
+.exam-file-title{min-width:0;flex:1;overflow-wrap:anywhere;font-size:.8rem}
+.exam-file-card .exam-file-start{flex-shrink:0}
 .exam-warning-modal{position:fixed;inset:0;z-index:1400;display:grid;place-items:center;padding:1rem;background:rgba(0,0,0,.78);backdrop-filter:blur(6px)}
 .exam-warning-modal[hidden]{display:none}
 .exam-warning-panel{width:min(100%,420px);padding:1.1rem;background:var(--card);border:1px solid var(--border);border-radius:16px;text-align:center;box-shadow:0 15px 55px rgba(0,0,0,.55)}
@@ -204,11 +190,8 @@ body{font-family:'Tajawal','Segoe UI',Tahoma,sans-serif;background:var(--bg);col
 .exam-preview-mode .file-preview-panel{width:85vw;height:90vh;max-height:90vh}
 .exam-preview-mode .file-preview-content{padding:.3rem}
 .exam-preview-mode .file-preview-content iframe{height:100%;min-height:0}
-.exam-profile-btn{display:inline-block;padding:.38rem .55rem;border-radius:8px;background:linear-gradient(135deg,#059669,#65a30d);color:#fff;text-decoration:none;font-size:.7rem;font-weight:800;white-space:nowrap}
-@media(min-width:700px){
-  .course-category-grid{grid-template-columns:repeat(4,minmax(0,1fr))}
-  .exam-home-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
-}
+.exam-profile-btn{display:inline-block;border:0;padding:.38rem .55rem;border-radius:8px;background:linear-gradient(135deg,#059669,#65a30d);color:#fff;text-decoration:none;font:inherit;font-size:.7rem;font-weight:800;white-space:nowrap;cursor:pointer}
+@media(min-width:700px){.course-view{max-width:980px}}
 @media(max-width:600px){
   .exam-preview-mode{padding:.5rem}
   .exam-preview-mode .file-preview-panel{width:95vw;height:90vh;max-height:90vh;border:1px solid var(--border);border-radius:14px}
@@ -479,10 +462,6 @@ body.chat-open{overflow:hidden}
       <p><strong>نصيحة:</strong> لا تحفظ الكود، افهم المنطق. جرّب، اخطئ، صلّح. البرمجة مهارة تُبنى بالممارسة، والسوق يحتاج من يمتلك أساساً قوياً وقدرة على التعلم الذاتي.</p>
       <a href="#/courses" class="courses-link">📚 تصفّح كل المواد والملفات</a>
     </article>
-    <section class="exam-home-section" id="homeExams" hidden>
-      <h2>🎯 امتحانات جاهزة</h2>
-      <div class="exam-home-grid" id="homeExamCards"></div>
-    </section>
     <div class="dhikr-ticker" id="dhikrTicker" aria-live="polite">
       <span class="dhikr-ticker-label" id="dhikrTickerText">سبحان الله</span>
     </div>
@@ -618,7 +597,6 @@ body.chat-open{overflow:hidden}
 const CONFIG={WORKER_URL:'https://it-batch22.ftrsftrs6.workers.dev'};
 let COURSES={},STUDENTS={},RESULTS=[],FILES={},EXAMS={};
 let MAKEUP_COURSES=new Set();
-let ACTIVE_EXAM=null,EXAM_TIMER=null;
 let CHAT_STATE=null,CHAT_POLL_TIMER=null,CHAT_POLL_BUSY=false;
 let TICKER_TIMER=null,TICKER_BROADCAST_TIMER=null,TICKER_INDEX=0,TICKER_BROADCAST=null,FILE_PREVIEW_REQUEST=0;
 let PENDING_BULK_DOWNLOAD=null,JSZIP_PROMISE=null;
@@ -657,7 +635,7 @@ const TYPE_LABELS={
   exam:{icon:'🎯',label:'امتحانات تفاعلية'},
   other:{icon:'📎',label:'ملفات أخرى'}
 };
-const TYPE_ORDER=['pdf','ppt','audio','video','exam','zip','image','doc','other'];
+const TYPE_ORDER=['exam','pdf','ppt','audio','video','zip','image','doc','other'];
 
 const FEMALE_NAMES=['أمنية','امنية','أريج','اريج','زينب','شهد','هبة','جميلة','حسنة','ليندا','سوداد','سوسن','أسما','أسماء','اسراء','إسراء','تقيان','ريحانة','مودة','هيام','مريم','عائشة','فاطمة','سكينة','منى','فائزة','آمال','امال','لمياء','نور','نورة','سلمى','حنان','وفاء','سناء','هناء','نجاة','حياة','فاتن','هند','مها','رنا','رغد','أسيل','أماني','إيمان','ايمان','خلود','سعاد','سميرة','سمر','عبير','عزة','غادة','فريدة','كوثر','لبنى','ليلى','ماجدة','نادية','نوال','هدى','وداد','يسرى','آية','اية','بشرى','بثينة','تحرير','تغريد','تهاني','ثريا','حفيظة','خديجة','خولة','دلال','رشا','رقية','زهرة','ساهرة','سالي','سهام','شادية','شيماء','صابرين','صفاء','ضحى','عزيزة','عفاف','علياء','غالية','فايزة','فدوى','فردوس','فوزية','لطيفة','مروة','مسعودة','منال','مني','نجلاء','ندى','نسرين','نهى','هالة','هدية','هنادي','وفية','يارا','ريانة','أنفال','انفال','أميرة','اميرة'];
 
@@ -688,14 +666,18 @@ function getFileExtension(value){
   return match?match[1].toLowerCase():'';
 }
 
-function showFilePreview(path,name,size){
+function showFilePreview(path,name,size,type=''){
+  const extension=getFileExtension(name)||getFileExtension(path);
+  if(type==='exam'||extension==='html'||extension==='htm'){
+    showExamPage(path,name);
+    return;
+  }
   const modal=document.getElementById('filePreviewModal');
   const content=document.getElementById('filePreviewContent');
   const requestId=++FILE_PREVIEW_REQUEST;
   modal.classList.remove('exam-preview-mode');
   document.getElementById('filePreviewSize').hidden=false;
   const url=encodeFilePath(path);
-  const extension=getFileExtension(name)||getFileExtension(path);
   document.getElementById('filePreviewTitle').textContent=name||'معاينة الملف';
   document.getElementById('filePreviewSize').textContent=formatSize(Number(size)||0);
   content.replaceChildren();
@@ -709,7 +691,10 @@ function showFilePreview(path,name,size){
     content.appendChild(element);
     return element;
   };
-  if(extension==='pdf'){
+  if(type&&!['pdf','image','audio','video'].includes(type)){
+    message.textContent='لا يمكن معاينة هذا النوع — حمّل الملف';
+    content.appendChild(message);
+  }else if(extension==='pdf'){
     addMedia('iframe',{title:name||'معاينة PDF'});
   }else if(['png','jpg','jpeg','gif','webp','svg','bmp','avif'].includes(extension)){
     const image=addMedia('img',{alt:name||'معاينة صورة'});
@@ -785,7 +770,13 @@ function setupFilePreviewUI(){
   });
   document.addEventListener('click',event=>{
     const button=event.target.closest('[data-preview-file]');
-    if(button)showFilePreview(button.dataset.previewFile,button.dataset.previewName,button.dataset.previewSize);
+    if(button)showFilePreview(button.dataset.previewFile,button.dataset.previewName,button.dataset.previewSize,button.dataset.previewType||'');
+    const examButton=event.target.closest('[data-open-exam]');
+    if(examButton)showExamPage(examButton.dataset.openExam,examButton.dataset.examName);
+    const zipButton=event.target.closest('[data-download-category]');
+    if(zipButton)requestCategoryZip(zipButton.dataset.courseId,zipButton.dataset.downloadCategory);
+    const sequentialButton=event.target.closest('[data-download-individual]');
+    if(sequentialButton)downloadCategoryFilesSequentially(sequentialButton.dataset.courseId,sequentialButton.dataset.downloadIndividual);
   });
   document.addEventListener('keydown',event=>{
     if(event.key==='Escape'){
@@ -865,7 +856,6 @@ async function loadData(){
         if(isFailGrade(g))MAKEUP_COURSES.add(cid);
       }
     }
-    renderHomeExams();
     const total=Object.values(FILES).reduce((a,b)=>a+b.length,0);
     console.log('✅ loaded:',Object.keys(STUDENTS).length,'students |',total,'files');
   }catch(e){
@@ -1525,8 +1515,7 @@ function renderProfile(studentId){
     let fHtml=`<div class="failed-section"><h3>📕 المواد الشايلها (${failedCourses.length})</h3>`;
     for(const fc of failedCourses){
       const files=FILES[fc.courseId]||[];
-      const priority={pdf:1,zip:1,ppt:2,doc:2,audio:3,video:4,image:5,other:6};
-      const sorted=[...files].sort((a,b)=>(priority[a.type]||9)-(priority[b.type]||9));
+      const sorted=sortCourseFiles(files.filter(file=>file.type!=='exam'));
       const toShow=sorted.slice(0,3);
       const remaining=sorted.length-toShow.length;
 
@@ -1539,9 +1528,9 @@ function renderProfile(studentId){
       if(toShow.length){
         for(const f of toShow){
           const fileUrl=escapeHTML(encodeFilePath(f.path));
-          const fileName=escapeHTML(f.name||f.rel||'ملف');
+          const fileName=escapeHTML(getFileDisplayName(f));
           fHtml+=`<div class="file-action-row">
-          <button type="button" class="file-preview-btn" data-preview-file="${escapeHTML(f.path||'')}" data-preview-name="${fileName}" data-preview-size="${Number(f.size)||0}">👁 معاينة</button>
+          <button type="button" class="file-preview-btn" data-preview-file="${escapeHTML(f.path||'')}" data-preview-name="${fileName}" data-preview-size="${Number(f.size)||0}" data-preview-type="${escapeHTML(f.type||'')}">👁 معاينة</button>
           <button class="Btn" data-url="${fileUrl}" data-title="${fileName}" onclick="downloadFile(this.dataset.url,this.dataset.title)">
             <svg class="svgIcon" viewBox="0 0 384 512"><path d="M169.4 470.6c12.5 12.5 32.8 12.5 45.3 0l160-160c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0L224 370.8 224 64c0-17.7-14.3-32-32-32s-32 14.3-32 32l0 306.7L54.6 265.4c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3l160 160z"/></svg>
             <span class="icon2"></span>
@@ -1554,12 +1543,15 @@ function renderProfile(studentId){
       }else if(!toShow.length){
         fHtml+='<span class="no-files">لا توجد ملفات</span>';
       }
-      if(files.some(file=>file.type==='exam')){
-        fHtml+=`<a class="exam-profile-btn" href="#/course/${encodeURIComponent(fc.courseId)}/exam">🎯 امتحان تفاعلي</a>`;
+      const examFiles=getExamFilesForCourse(fc.courseId);
+      if(examFiles.length){
+        fHtml+=examFiles.map(file=>`<button type="button" class="exam-profile-btn" data-open-exam="${escapeHTML(file.path||'')}" data-exam-name="${escapeHTML(getFileDisplayName(file))}">🎯 امتحان تفاعلي</button>`).join('');
       }
       fHtml+='</div></div>';
     }
-    fHtml+='<a href="#/exams/'+encodeURIComponent(studentId)+'" class="exam-session-btn">🎯 جلسات الامتحان</a>';
+    if(failedCourses.some(fc=>getExamFilesForCourse(fc.courseId).length)){
+      fHtml+='<a href="#/exams/'+encodeURIComponent(studentId)+'" class="exam-session-btn">🎯 جلسات الامتحان</a>';
+    }
     fHtml+='</div>';
     document.getElementById('failedArea').innerHTML=fHtml;
   }else{
@@ -1597,36 +1589,31 @@ function escapeHTML(value){
   return String(value??'').replace(/[&<>"']/g,char=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[char]));
 }
 
-function stopExamTimer(){
-  if(EXAM_TIMER){clearInterval(EXAM_TIMER);EXAM_TIMER=null;}
-}
-
 function getCourseExamData(courseId){
-  const data=EXAMS[courseId]||{};
-  return Array.isArray(data)?{exams:data}:data;
+  return EXAMS[courseId]||{};
 }
 
 function renderExams(studentId){
   const area=document.getElementById('examsArea');
   const student=STUDENTS[studentId];
   if(!student){area.innerHTML='<p class="empty-state">لم يتم العثور على الطالب.</p>';return;}
-  if(ACTIVE_EXAM&&!ACTIVE_EXAM.submitted){
-    stopExamTimer();
-    ACTIVE_EXAM=null;
-  }
   const failed=getFailedCoursesForStudent(studentId);
   if(!failed.length){
     area.innerHTML='<p class="empty-state">ما عندك مواد شايلها — مبروك 🎉</p>';return;
   }
-  if(failed.length===1){
-    renderExamSession(studentId,failed[0].courseId);
+  const examCourses=failed.filter(course=>getExamFilesForCourse(course.courseId).length);
+  if(!examCourses.length){
+    area.innerHTML='<p class="empty-state">لا توجد امتحانات تفاعلية جاهزة للمواد الشايلها حالياً.</p>';return;
+  }
+  if(examCourses.length===1){
+    renderExamSession(studentId,examCourses[0].courseId);
     return;
   }
   let html='<p class="exam-hint">اختر المادة اللي عايز تجهز امتحانها:</p><div class="exam-choice-grid">';
-  for(const fc of failed){
+  for(const fc of examCourses){
     html+=`<button type="button" class="exam-choice-card" data-course="${escapeHTML(fc.courseId)}">
       <div class="exam-choice-title">${escapeHTML(fc.courseName)}</div>
-      <div class="exam-choice-meta">الفصل ${fc.semester===3?'الثالث':'الرابع'} • الدرجة: ${escapeHTML(fc.grade)}</div>
+      <div class="exam-choice-meta">الفصل ${fc.semester===3?'الثالث':'الرابع'} • ${getExamFilesForCourse(fc.courseId).length} امتحان تفاعلي • الدرجة: ${escapeHTML(fc.grade)}</div>
     </button>`;
   }
   html+='</div>';
@@ -1636,38 +1623,34 @@ function renderExams(studentId){
   });
 }
 
-function renderExamSession(studentId,courseId,tab='exams'){
+function renderExamSession(studentId,courseId,tab='files'){
   const area=document.getElementById('examsArea');
-  if(ACTIVE_EXAM&&!ACTIVE_EXAM.submitted&&ACTIVE_EXAM.studentId===studentId&&ACTIVE_EXAM.courseId===courseId){
-    renderExamRunner();
-    return;
-  }
-  if(ACTIVE_EXAM&&ACTIVE_EXAM.courseId!==courseId){
-    stopExamTimer();
-    ACTIVE_EXAM=null;
-  }
   const course=COURSES[courseId]||{name:courseId};
   const data=getCourseExamData(courseId);
-  const exams=Array.isArray(data.exams)?data.exams:[];
   const sheets=Array.isArray(data.review_sheets)?data.review_sheets:[];
   const notes=Array.isArray(data.important_notes)?data.important_notes:[];
   const failed=getFailedCoursesForStudent(studentId);
-  const multi=failed.length>1;
-  const tabNames={exams:'🎯 الامتحانات',review:'📄 ورق المراجعة',notes:'📌 الملاحظات المهمة'};
-  if(!Object.prototype.hasOwnProperty.call(tabNames,tab))tab='exams';
+  const examCourseIds=failed.filter(item=>getExamFilesForCourse(item.courseId).length).map(item=>item.courseId);
+  const multi=examCourseIds.length>1;
+  const tabNames={files:'🎯 الامتحانات والملفات'};
+  if(sheets.length)tabNames.review='📄 ورق المراجعة';
+  if(notes.length)tabNames.notes='📌 الملاحظات المهمة';
+  if(!Object.prototype.hasOwnProperty.call(tabNames,tab))tab='files';
   let html=`<div class="exam-session-header">
     <button type="button" class="exam-back-btn" data-back>→ ${multi?'كل المواد':'رجوع للبروفايل'}</button>
     <h2>${escapeHTML(course.name)}</h2>
     <div class="exam-session-sub">جلسة تحضير الامتحان</div>
-  </div><div class="exam-tabs" role="tablist" aria-label="محتوى المادة">`;
+  </div>`;
+  if(Object.keys(tabNames).length>1)html+='<div class="exam-tabs" role="tablist" aria-label="محتوى المادة">';
   for(const [key,label] of Object.entries(tabNames)){
-    html+=`<button type="button" class="exam-tab${tab===key?' active':''}" role="tab" aria-selected="${tab===key}" data-tab="${key}">${label}</button>`;
+    if(Object.keys(tabNames).length>1)html+=`<button type="button" class="exam-tab${tab===key?' active':''}" role="tab" aria-selected="${tab===key}" data-tab="${key}">${label}</button>`;
   }
-  html+='</div><div class="exam-tab-panel" role="tabpanel">';
-  if(tab==='exams')html+=renderExamCards(exams);
+  if(Object.keys(tabNames).length>1)html+='</div>';
+  html+='<div class="exam-tab-panel" role="tabpanel">';
+  if(tab==='files')html+=renderSessionFiles(courseId);
   else if(tab==='review')html+=renderReviewSheets(sheets);
   else html+=renderImportantNotes(notes);
-  html+='</div>'+renderSessionFiles(courseId);
+  html+='</div>';
   area.innerHTML=html;
 
   area.querySelector('[data-back]').addEventListener('click',()=>{
@@ -1677,40 +1660,12 @@ function renderExamSession(studentId,courseId,tab='exams'){
   area.querySelectorAll('[data-tab]').forEach(button=>{
     button.addEventListener('click',()=>renderExamSession(studentId,courseId,button.dataset.tab));
   });
-  area.querySelectorAll('[data-start-exam]').forEach(button=>{
-    button.addEventListener('click',()=>startExam(studentId,courseId,button.dataset.startExam));
-  });
-  area.querySelectorAll('[data-print-exam]').forEach(button=>{
-    button.addEventListener('click',()=>printExam(courseId,button.dataset.printExam));
-  });
   area.querySelectorAll('[data-print-sheet]').forEach(button=>{
     button.addEventListener('click',()=>printReviewSheet(courseId,button.dataset.printSheet));
   });
   area.querySelectorAll('[data-print-note]').forEach(button=>{
     button.addEventListener('click',()=>printImportantNote(courseId,button.dataset.printNote));
   });
-}
-
-function renderExamCards(exams){
-  if(!exams.length){
-    return '<div class="exam-empty"><div class="exam-empty-icon">📚</div><p>لا توجد امتحانات جاهزة لهذه المادة حالياً.</p></div>';
-  }
-  let html='<div class="exam-list">';
-  for(const exam of exams){
-    const typeLabel={final:'نهائي',midterm:'منتصف الفصل',quiz:'قصير'}[exam.type]||'امتحان';
-    html+=`<article class="exam-card">
-      <div class="exam-card-title">${escapeHTML(exam.title||'امتحان')}</div>
-      <div class="exam-meta-grid">
-        <span>${typeLabel}</span><span>⏱ ${Number(exam.duration_min)||60} دقيقة</span>
-        <span>📝 ${(exam.questions||[]).length} سؤال</span><span>💯 ${Number(exam.total_marks)||0} درجة</span>
-      </div>
-      <div class="exam-card-actions">
-        <button type="button" class="exam-start-btn" data-start-exam="${escapeHTML(exam.id)}">🚀 ابدأ الامتحان</button>
-        <button type="button" class="exam-download-btn" data-print-exam="${escapeHTML(exam.id)}">⬇ تحميل PDF</button>
-      </div>
-    </article>`;
-  }
-  return html+'</div>';
 }
 
 function renderReviewSheets(sheets){
@@ -1736,153 +1691,76 @@ function renderImportantNotes(notes){
   </article>`).join('');
 }
 
-function renderSessionFiles(courseId){
+function getExamFilesForCourse(courseId){
+  return (FILES[courseId]||[]).filter(file=>file.type==='exam');
+}
+
+function getFileDisplayName(file){
+  const declaredName=String(file.name||'');
+  const value=declaredName&&!declaredName.includes('/')?declaredName:(file.path||file.rel||declaredName||'ملف');
+  return value.split(/[\\/]/).filter(Boolean).pop()||'ملف';
+}
+
+function sortCourseFiles(files){
+  const collator=new Intl.Collator('ar',{numeric:true,sensitivity:'base'});
+  return [...files].sort((a,b)=>collator.compare(getFileDisplayName(a),getFileDisplayName(b)));
+}
+
+function renderCourseFileSections(courseId,onlyType=''){
   const files=FILES[courseId]||[];
-  if(!files.length)return '';
-  let html='<section class="session-files"><h3>📎 ملفات المادة</h3>';
+  const groups={};
   for(const file of files){
-    const name=escapeHTML(file.rel||file.name||'ملف');
-    const path=escapeHTML(file.path||'');
-    const size=Number(file.size)||0;
-    html+=`<div class="session-file-row">
-      <span class="session-file-name">${name}</span>
-      <span class="file-size">${formatSize(size)}</span>
-      <div class="file-action-row">
-        <button type="button" class="file-preview-btn" data-preview-file="${path}" data-preview-name="${name}" data-preview-size="${size}">👁 معاينة</button>
-        <a class="dl-mini" href="${escapeHTML(encodeFilePath(file.path))}" download="${escapeHTML(file.name||file.rel||'download')}" target="_blank" rel="noopener">⬇ تحميل</a>
-      </div>
-    </div>`;
+    const type=TYPE_LABELS[file.type]?file.type:'other';
+    if(onlyType&&type!==onlyType)continue;
+    (groups[type]=groups[type]||[]).push(file);
   }
-  return html+'</section>';
-}
-
-function startExam(studentId,courseId,examId){
-  const exams=getCourseExamData(courseId).exams||[];
-  const exam=exams.find(item=>String(item.id)===String(examId));
-  if(!exam)return;
-  stopExamTimer();
-  ACTIVE_EXAM={studentId,courseId,exam,answers:{},deadline:Date.now()+(Number(exam.duration_min)||60)*60000,submitted:false,autoSubmitted:false};
-  renderExamRunner();
-  EXAM_TIMER=setInterval(updateExamTimer,1000);
-  updateExamTimer();
-}
-
-function formatCountdown(seconds){
-  return `${String(Math.floor(seconds/60)).padStart(2,'0')}:${String(seconds%60).padStart(2,'0')}`;
-}
-
-function updateExamTimer(){
-  if(!ACTIVE_EXAM||ACTIVE_EXAM.submitted){stopExamTimer();return;}
-  const seconds=Math.max(0,Math.ceil((ACTIVE_EXAM.deadline-Date.now())/1000));
-  const timer=document.getElementById('examTimer');
-  if(timer){
-    timer.textContent=formatCountdown(seconds);
-    timer.classList.toggle('warning',seconds<=60);
+  const types=TYPE_ORDER.filter(type=>groups[type]);
+  Object.keys(groups).forEach(type=>{if(!types.includes(type))types.push(type);});
+  if(!types.length){
+    if(onlyType==='exam')return '<div class="exam-empty"><div class="exam-empty-icon">🎯</div><p>لا توجد امتحانات تفاعلية جاهزة لهذه المادة حالياً.</p></div>';
+    return '<p class="empty-state">لا توجد ملفات لهذه المادة حالياً.</p>';
   }
-  if(seconds===0)submitExam(true);
-}
-
-function renderExamRunner(){
-  const area=document.getElementById('examsArea');
-  if(!ACTIVE_EXAM)return;
-  const {exam,studentId,courseId,answers}=ACTIVE_EXAM;
-  const questions=exam.questions||[];
-  const objectiveCount=questions.filter(q=>q.type==='mcq'||q.type==='true_false').length;
-  let html=`<div class="exam-session-header"><h2>${escapeHTML(exam.title)}</h2>
-    <div class="exam-session-sub">${escapeHTML((COURSES[courseId]||{name:courseId}).name)} • ${questions.length} سؤال</div></div>`;
-  if(!ACTIVE_EXAM.submitted){
-    html+=`<div class="exam-runner"><div class="exam-runner-top">
-      <span>الوقت المتبقي</span><span id="examTimer" class="exam-timer" aria-live="polite">--:--</span>
-    </div><form id="examForm">`;
-    questions.forEach((question,index)=>{
-      html+=`<section class="exam-question"><h3><span class="exam-question-num">${index+1}.</span>${escapeHTML(question.question)}</h3>`;
-      if(question.type==='mcq'){
-        html+='<div class="exam-options">';
-        (question.options||[]).forEach((option,optionIndex)=>{
-          html+=`<label class="exam-option"><input type="radio" name="answer-${index}" value="${optionIndex}">
-            <span>${escapeHTML(option)}</span></label>`;
-        });
-        html+='</div>';
-      }else if(question.type==='true_false'){
-        html+=`<div class="exam-options">
-          <label class="exam-option"><input type="radio" name="answer-${index}" value="true"><span>صح</span></label>
-          <label class="exam-option"><input type="radio" name="answer-${index}" value="false"><span>خطأ</span></label>
-        </div>`;
-      }else{
-        html+=`<textarea class="exam-written-answer" name="answer-${index}" rows="${question.type==='essay'?5:3}" placeholder="اكتب إجابتك هنا"></textarea>`;
+  let html='';
+  for(const type of types){
+    const info=TYPE_LABELS[type]||TYPE_LABELS.other;
+    const items=sortCourseFiles(groups[type]);
+    const totalSize=items.reduce((sum,file)=>sum+(Number(file.size)||0),0);
+    html+=`<section class="file-type-section" id="file-type-${escapeHTML(type)}">
+      <header class="file-type-header">
+        <h2>${info.icon} ${escapeHTML(type==='exam'?'الامتحانات':info.label)}</h2>
+        <span class="file-type-meta">${items.length} ملف</span>
+        <span class="file-type-meta">${formatSize(totalSize)}</span>
+        ${type==='exam'?'':`<div class="course-files-toolbar">
+          <button class="dl-mini" type="button" data-course-id="${escapeHTML(courseId)}" data-download-category="${escapeHTML(type)}">⬇ ZIP</button>
+          <button class="download-individual" type="button" data-course-id="${escapeHTML(courseId)}" data-download-individual="${escapeHTML(type)}">تحميل ملف ملف</button>
+        </div>`}
+      </header><ul class="course-files">`;
+    for(const file of items){
+      const name=getFileDisplayName(file);
+      const path=file.path||'';
+      const size=Number(file.size)||0;
+      if(type==='exam'){
+        html+=`<li class="exam-file-card">
+          <span class="exam-file-title">${escapeHTML(name)}</span>
+          <button type="button" class="exam-file-start" data-open-exam="${escapeHTML(path)}" data-exam-name="${escapeHTML(name)}">🎯 ابدأ الامتحان</button>
+        </li>`;
+        continue;
       }
-      html+='</section>';
-    });
-    html+='<button type="button" class="exam-submit-btn" data-submit-exam>تسليم الامتحان</button></form></div>';
-  }else{
-    const score=ACTIVE_EXAM.score;
-    html+=`<div class="exam-result-banner">${ACTIVE_EXAM.autoSubmitted?'انتهى الوقت وتم تسليم إجاباتك تلقائياً.':'تم تسليم الامتحان.'}
-      <br>درجتك في الأسئلة الموضوعية: <strong>${score.earned} / ${score.total}</strong>
-      <br>الأسئلة القصيرة والمقالية للمراجعة الذاتية ولا تدخل في الدرجة التلقائية.</div>`;
-    questions.forEach((question,index)=>{
-      const answer=answers[index];
-      let expected='';
-      let given='';
-      if(question.type==='mcq'){
-        expected=question.options[question.answer_index];
-        given=answer===undefined?'لم تجب':question.options[answer];
-      }else if(question.type==='true_false'){
-        expected=question.answer?'صح':'خطأ';
-        given=answer===undefined?'لم تجب':answer?'صح':'خطأ';
-      }else{
-        expected=question.model_answer||'';
-        given=answer||'لم تكتب إجابة';
-      }
-      const correct=(question.type==='mcq'&&answer===question.answer_index)||(question.type==='true_false'&&answer===question.answer);
-      html+=`<section class="exam-question"><h3><span class="exam-question-num">${index+1}.</span>${escapeHTML(question.question)}</h3>
-        <div class="exam-answer-review"><div>إجابتك: ${escapeHTML(given)}</div>
-        <div><strong>الإجابة النموذجية: ${escapeHTML(expected)}</strong></div>
-        ${question.explanation?`<div>الشرح: ${escapeHTML(question.explanation)}</div>`:''}
-        ${(question.type==='mcq'||question.type==='true_false')?`<div>${correct?'✅ إجابة صحيحة':'❌ إجابة غير صحيحة'}</div>`:''}
-        </div></section>`;
-    });
-    html+=`<button type="button" class="exam-back-btn" data-return-course>العودة إلى محتوى المادة</button>`;
-  }
-  html+=renderSessionFiles(courseId);
-  area.innerHTML=html;
-  if(!ACTIVE_EXAM.submitted){
-    area.querySelector('[data-submit-exam]').addEventListener('click',()=>submitExam(false));
-    updateExamTimer();
-  }else{
-    area.querySelector('[data-return-course]').addEventListener('click',()=>renderExamSession(studentId,courseId));
-  }
-}
-
-function submitExam(autoSubmitted){
-  if(!ACTIVE_EXAM||ACTIVE_EXAM.submitted)return;
-  const form=document.getElementById('examForm');
-  if(!form)return;
-  const answers={};
-  let earned=0,total=0;
-  (ACTIVE_EXAM.exam.questions||[]).forEach((question,index)=>{
-    const selected=form.querySelector(`[name="answer-${index}"]:checked`);
-    if(question.type==='mcq'){
-      total++;
-      if(selected){
-        answers[index]=Number(selected.value);
-        if(answers[index]===question.answer_index)earned++;
-      }
-    }else if(question.type==='true_false'){
-      total++;
-      if(selected){
-        answers[index]=selected.value==='true';
-        if(answers[index]===question.answer)earned++;
-      }
-    }else{
-      answers[index]=form.querySelector(`[name="answer-${index}"]`)?.value.trim()||'';
+      html+=`<li>
+        <div class="file-info"><span class="file-title">${escapeHTML(name)}</span><span class="file-size">${formatSize(size)}</span></div>
+        <div class="course-file-actions">
+          <button type="button" class="file-preview-btn" data-preview-file="${escapeHTML(path)}" data-preview-name="${escapeHTML(name)}" data-preview-size="${size}" data-preview-type="${escapeHTML(type)}">👁 معاينة</button>
+          <a class="dl-mini" href="${escapeHTML(encodeFilePath(path))}" download="${escapeHTML(name)}" target="_blank" rel="noopener">⬇ تحميل</a>
+        </div>
+      </li>`;
     }
-  });
-  ACTIVE_EXAM.answers=answers;
-  ACTIVE_EXAM.score={earned,total};
-  ACTIVE_EXAM.submitted=true;
-  ACTIVE_EXAM.autoSubmitted=autoSubmitted;
-  stopExamTimer();
-  renderExamRunner();
+    html+='</ul></section>';
+  }
+  return html+'<p class="download-status" id="courseDownloadStatus" aria-live="polite"></p>';
+}
+
+function renderSessionFiles(courseId){
+  return renderCourseFileSections(courseId);
 }
 
 function printContent(title,content){
@@ -1898,30 +1776,6 @@ function printContent(title,content){
   };
   window.addEventListener('afterprint',cleanup,{once:true});
   window.print();
-}
-
-function printExam(courseId,examId){
-  const data=getCourseExamData(courseId);
-  const exam=(data.exams||[]).find(item=>String(item.id)===String(examId));
-  if(!exam)return;
-  const course=escapeHTML((COURSES[courseId]||{name:courseId}).name);
-  let questions='';
-  let answers='';
-  (exam.questions||[]).forEach((question,index)=>{
-    questions+=`<div class="print-question"><p><strong>${index+1}. ${escapeHTML(question.question)}</strong></p>`;
-    if(question.type==='mcq')questions+=`<ul class="print-options">${question.options.map(option=>`<li>${escapeHTML(option)}</li>`).join('')}</ul>`;
-    if(question.type==='true_false')questions+='<p>صح / خطأ: ____________________</p>';
-    if(question.type==='short')questions+='<p>الإجابة: __________________________________________________</p>';
-    if(question.type==='essay')questions+='<p>الإجابة:</p><p>________________________________________________________________</p><p>________________________________________________________________</p>';
-    questions+='</div>';
-    const answer=question.type==='mcq'?question.options[question.answer_index]:question.type==='true_false'?(question.answer?'صح':'خطأ'):question.model_answer;
-    answers+=`<div class="print-question"><p><strong>${index+1}. ${escapeHTML(question.question)}</strong></p>
-      <p class="print-answer"><strong>الإجابة النموذجية:</strong> ${escapeHTML(answer||'')}</p>
-      ${question.explanation?`<p><strong>الشرح:</strong> ${escapeHTML(question.explanation)}</p>`:''}</div>`;
-  });
-  printContent(exam.title,`<h1>${course}</h1><p style="text-align:center">${escapeHTML(exam.title)}</p>
-    <p>المدة: ${Number(exam.duration_min)||60} دقيقة • الدرجة الكلية: ${Number(exam.total_marks)||0}</p>
-    <h2>ورقة الأسئلة</h2>${questions}<h2 class="print-page-break">نموذج الإجابة والشرح</h2>${answers}`);
 }
 
 function printReviewSheet(courseId,sheetId){
@@ -1959,26 +1813,9 @@ function downloadFiles(files,label){
   if(status)status.textContent=`أُرسلت ${files.length} طلبات تنزيل إلى المتصفح.`;
 }
 
-function renderHomeExams(){
-  const section=document.getElementById('homeExams');
-  const cards=document.getElementById('homeExamCards');
-  if(!section||!cards)return;
-  const examCourses=Object.entries(COURSES)
-    .map(([courseId,course])=>({courseId,course,exams:(FILES[courseId]||[]).filter(file=>file.type==='exam')}))
-    .filter(item=>item.exams.length)
-    .sort((a,b)=>a.course.semester-b.course.semester||a.course.name.localeCompare(b.course.name,'ar'));
-  section.hidden=examCourses.length===0;
-  cards.innerHTML=examCourses.map(({courseId,course,exams})=>`
-    <article class="exam-home-card">
-      <div><strong>${escapeHTML(course.name)}</strong><span>${exams.length} امتحان تفاعلي</span></div>
-      <a href="#/course/${encodeURIComponent(courseId)}/exam">ابدأ الآن</a>
-    </article>`).join('');
-}
-
 function renderCoursePage(courseId,type=''){
   const area=document.getElementById('courseDetailArea');
   const course=COURSES[courseId];
-  const files=FILES[courseId]||[];
   const backButton=document.querySelector('#view-course .courses-top-bar .back-btn');
   backButton.textContent=type?'→ رجوع للتصنيفات':'→ كل المواد';
   backButton.onclick=()=>{location.hash=type?`#/course/${encodeURIComponent(courseId)}`:'#/courses';};
@@ -1986,69 +1823,9 @@ function renderCoursePage(courseId,type=''){
     <h1>${escapeHTML(course.name)}</h1>
     <div class="course-page-meta"><span>${Number(course.hours)||0} ساعات</span><span class="sem-badge">فصل ${escapeHTML(course.semester)}</span></div>
   </header>`;
-
-  if(!type){
-    const groups={};
-    for(const file of files)(groups[file.type||'other']=groups[file.type||'other']||[]).push(file);
-    const orderedTypes=TYPE_ORDER.filter(fileType=>groups[fileType]);
-    Object.keys(groups).forEach(fileType=>{if(!orderedTypes.includes(fileType))orderedTypes.push(fileType);});
-    html+='<div class="course-category-grid">';
-    for(const fileType of orderedTypes){
-      const info=TYPE_LABELS[fileType]||TYPE_LABELS.other;
-      const items=groups[fileType];
-      const totalSize=items.reduce((sum,file)=>sum+(Number(file.size)||0),0);
-      const categoryClass=TYPE_LABELS[fileType]?fileType:'other';
-      html+=`<a class="course-category-card category-${categoryClass}" href="#/course/${encodeURIComponent(courseId)}/${encodeURIComponent(fileType)}">
-        <span class="course-category-icon">${info.icon}</span>
-        <span class="course-category-name">${escapeHTML(info.label)}</span>
-        <span class="course-category-count">${items.length} ملف - ${formatSize(totalSize)}</span>
-      </a>`;
-    }
-    html+='</div>';
-    if(!files.length)html+='<p class="empty-state">لا توجد ملفات لهذه المادة حالياً.</p>';
-  }else{
-    const info=TYPE_LABELS[type]||TYPE_LABELS.other;
-    const items=files.filter(file=>(file.type||'other')===type);
-    const totalSize=items.reduce((sum,file)=>sum+(Number(file.size)||0),0);
-    html+=`<h2 class="courses-title">${info.icon} ${escapeHTML(info.label)}</h2>`;
-    if(items.length){
-      html+=`<div class="course-files-toolbar">
-        <button class="dl-mini" type="button" data-download-category="${escapeHTML(type)}">⬇ تحميل الكل (${items.length} ملف - ${formatSize(totalSize)})</button>
-        <button class="download-individual" type="button" data-download-individual="${escapeHTML(type)}">تحميل ملف ملف</button>
-      </div><ul class="course-files course-file-list">`;
-      for(const file of items){
-        const name=file.name||file.rel||'ملف';
-        const displayName=file.rel||file.name||'ملف';
-        const path=file.path||'';
-        html+=`<li>
-          <div class="file-info"><span class="file-title">${escapeHTML(displayName)}</span><span class="file-size">${formatSize(file.size)}</span></div>
-          <div class="course-file-actions">`;
-        if(type==='exam'){
-          html+=`<button type="button" class="exam-file-start" data-open-exam="${escapeHTML(path)}" data-exam-name="${escapeHTML(name)}">🎯 ابدأ الامتحان</button>`;
-        }else{
-          const extension=getFileExtension(name)||getFileExtension(path);
-          const previewable=['pdf','png','jpg','jpeg','gif','webp','svg','bmp','avif','mp3','wav','ogg','m4a','aac','flac','mp4','webm','ogv','mov','m4v'].includes(extension);
-          if(previewable)html+=`<button type="button" class="file-preview-btn" data-preview-file="${escapeHTML(path)}" data-preview-name="${escapeHTML(name)}" data-preview-size="${Number(file.size)||0}">👁 معاينة</button>`;
-          html+=`<a href="${escapeHTML(encodeFilePath(path))}" download="${escapeHTML(name)}" class="dl-mini">⬇ تحميل</a>`;
-        }
-        html+='</div></li>';
-      }
-      html+='</ul>';
-    }else{
-      html+=`<p class="empty-state">لا توجد ملفات ضمن تصنيف ${escapeHTML(info.label)}.</p>`;
-    }
-    html+='<p class="download-status" id="courseDownloadStatus" aria-live="polite"></p>';
-  }
+  if(type)html+=`<h2 class="courses-title">${(TYPE_LABELS[type]||TYPE_LABELS.other).icon} ${escapeHTML(type==='exam'?'الامتحانات':(TYPE_LABELS[type]||TYPE_LABELS.other).label)}</h2>`;
+  html+=renderCourseFileSections(courseId,type);
   area.innerHTML=html;
-  area.querySelectorAll('[data-download-category]').forEach(button=>{
-    button.addEventListener('click',()=>requestCategoryZip(courseId,button.dataset.downloadCategory));
-  });
-  area.querySelectorAll('[data-download-individual]').forEach(button=>{
-    button.addEventListener('click',()=>downloadCategoryFilesSequentially(courseId,button.dataset.downloadIndividual));
-  });
-  area.querySelectorAll('[data-open-exam]').forEach(button=>{
-    button.addEventListener('click',()=>showExamPage(button.dataset.openExam,button.dataset.examName));
-  });
 }
 
 function loadJSZip(){
@@ -2065,7 +1842,7 @@ function loadJSZip(){
 }
 
 function setCourseDownloadStatus(message){
-  const status=document.getElementById('courseDownloadStatus');
+  const status=document.querySelector('.view.active #courseDownloadStatus');
   if(status)status.textContent=message;
 }
 
