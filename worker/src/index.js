@@ -27,6 +27,14 @@ function errorResponse(message, status = 400) {
   return jsonResponse({ ok: false, error: message }, status);
 }
 
+function endpointErrorResponse(endpoint, error, env) {
+  let details = error instanceof Error ? error.message : String(error);
+  if (env.BOT_TOKEN) details = details.split(env.BOT_TOKEN).join("[redacted]");
+  details = details.replace(/[\r\n]/g, " ").slice(0, 240) || "Unknown error";
+  console.error(`${endpoint} failed: ${details}`);
+  return errorResponse(`تعذر إكمال الطلب حالياً: ${details}`, 502);
+}
+
 function validStudentId(value) {
   return typeof value === "string" && /^[A-Za-z0-9_-]{1,32}$/.test(value);
 }
@@ -465,8 +473,20 @@ export default {
           expires_at: Number(broadcast.expires_at) || 0,
         });
       }
-      if (request.method === "POST" && url.pathname === "/api/send") return await sendText(request, env);
-      if (request.method === "POST" && url.pathname === "/api/send_file") return await sendFile(request, env);
+      if (request.method === "POST" && url.pathname === "/api/send") {
+        try {
+          return await sendText(request, env);
+        } catch (error) {
+          return endpointErrorResponse("/api/send", error, env);
+        }
+      }
+      if (request.method === "POST" && url.pathname === "/api/send_file") {
+        try {
+          return await sendFile(request, env);
+        } catch (error) {
+          return endpointErrorResponse("/api/send_file", error, env);
+        }
+      }
       if (request.method === "GET" && url.pathname === "/api/poll") {
         if (!env.CHAT_POLLERS) return errorResponse("خدمة الدردشة غير مهيأة.", 503);
         return await pollStudent(request, env, url.searchParams.get("student_id") || "", url);
