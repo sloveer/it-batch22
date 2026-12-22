@@ -35,9 +35,6 @@ body{font-family:'Tajawal','Segoe UI',Tahoma,sans-serif;background:var(--bg);col
 .searchButton:active{box-shadow:none;transform:translateY(0)}
 .searchInput{border:none;background:none;outline:none;color:#fff;font-size:14.5px;padding:21px 54px 21px 22px;width:100%;font-family:inherit}
 .searchInput::placeholder{color:#94a3b8;font-size:13.5px}
-.student-search-filters{display:flex;justify-content:space-between;align-items:center;gap:.5rem;margin:-.55rem 0 1rem;color:var(--muted);font-size:.76rem}
-.student-gender-filter{background:var(--card-2);color:var(--text);border:1px solid var(--border);border-radius:8px;padding:.35rem .55rem;font:inherit}
-
 .search-dropdown{position:absolute;top:calc(100% + 6px);right:0;left:0;background:var(--card);border:1px solid var(--border);border-radius:16px;max-height:300px;overflow-y:auto;display:none;z-index:100;box-shadow:0 10px 30px rgba(0,0,0,.5)}
 .search-dropdown.show{display:block}
 .dropdown-item{padding:11px 15px;cursor:pointer;border-bottom:1px solid var(--border);transition:background .15s;text-align:right}
@@ -179,16 +176,17 @@ button.dl-mini{border:0;cursor:pointer;font-family:inherit}
 .dhikr-ticker.broadcast .dhikr-ticker-label::before{content:'📢 ';font-size:.9em}
 
 /* ===== STUDENT CHAT ===== */
-.chat-view.active{position:fixed;inset:0;z-index:1000;display:flex;flex-direction:column;background:#191a1a}
-.chat-bg{--color:rgba(114,114,114,0.3);background-color:#191a1a;background-image:linear-gradient(0deg,transparent 24%,var(--color) 25%,var(--color) 26%,transparent 27%,transparent 74%,var(--color) 75%,var(--color) 76%,transparent 77%,transparent),linear-gradient(90deg,transparent 24%,var(--color) 25%,var(--color) 26%,transparent 27%,transparent 74%,var(--color) 75%,var(--color) 76%,transparent 77%,transparent);background-size:55px 55px;min-height:100vh}
-.chat-header{position:relative;z-index:2;display:flex;align-items:center;gap:.8rem;padding:.65rem max(.8rem,env(safe-area-inset-right)) .65rem max(.8rem,env(safe-area-inset-left));background:rgba(10,14,26,.96);border-bottom:1px solid var(--border);box-shadow:0 3px 14px rgba(0,0,0,.3)}
+.chat-view.active{position:fixed;inset:0;top:var(--chat-viewport-top,0px);bottom:auto;z-index:1000;display:flex;flex-direction:column;overflow:hidden;height:100vh;height:var(--chat-viewport-height,100dvh);background:#191a1a}
+.chat-bg{--color:rgba(114,114,114,0.3);background-color:#191a1a;background-image:linear-gradient(0deg,transparent 24%,var(--color) 25%,var(--color) 26%,transparent 27%,transparent 74%,var(--color) 75%,var(--color) 76%,transparent 77%,transparent),linear-gradient(90deg,transparent 24%,var(--color) 25%,var(--color) 26%,transparent 27%,transparent 74%,var(--color) 75%,var(--color) 76%,transparent 77%,transparent);background-size:55px 55px;min-height:0}
+body.chat-open{overflow:hidden}
+.chat-header{position:relative;z-index:2;display:flex;flex:0 0 auto;align-items:center;gap:.8rem;padding:.65rem max(.8rem,env(safe-area-inset-right)) .65rem max(.8rem,env(safe-area-inset-left));background:rgba(10,14,26,.96);border-bottom:1px solid var(--border);box-shadow:0 3px 14px rgba(0,0,0,.3)}
 .chat-back{position:static;flex:0 0 auto;background:transparent;border-color:var(--border);font-size:1rem}
 .chat-brand-avatar{width:44px;height:44px;border-radius:50%;display:block;flex:0 0 auto;object-fit:cover;background:linear-gradient(135deg,var(--accent-2),var(--accent));box-shadow:0 0 16px rgba(6,182,212,.35)}
 .chat-brand{min-width:0;flex:1}
 .chat-brand h1{font-size:1.04rem;line-height:1.25;color:#fff;text-shadow:0 0 12px rgba(6,182,212,.8);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .chat-presence{font-size:.7rem;color:#34d399;margin-top:.16rem}
 .chat-presence.offline{color:var(--warn)}
-.chat-messages{position:relative;z-index:1;flex:1;min-height:0;overflow-y:auto;overscroll-behavior:contain;padding:1rem .7rem 1.25rem;scroll-behavior:smooth}
+.chat-messages{position:relative;z-index:1;flex:1 1 auto;min-height:0;overflow-y:auto;-webkit-overflow-scrolling:touch;overscroll-behavior:contain;padding:1rem .7rem 1.25rem;scroll-behavior:smooth}
 .chat-empty{max-width:330px;margin:18vh auto 0;padding:1.2rem;background:rgba(26,35,56,.9);border:1px solid var(--border);border-radius:18px;text-align:center;color:#cbd5e1;line-height:1.7}
 .chat-date{display:table;margin:1rem auto .8rem;padding:.28rem .7rem;border-radius:16px;background:rgba(30,41,59,.9);color:#cbd5e1;font-size:.7rem}
 .chat-message{display:flex;align-items:flex-end;gap:.42rem;margin:.5rem 0;animation:chatSlideIn .22s ease-out both}
@@ -222,7 +220,7 @@ button.dl-mini{border:0;cursor:pointer;font-family:inherit}
 @keyframes chatTyping{0%,60%,100%{transform:translateY(0);opacity:.55}30%{transform:translateY(-4px);opacity:1}}
 .chat-new-messages{display:none;position:absolute;z-index:4;bottom:94px;left:50%;transform:translateX(-50%);border:1px solid var(--accent-2);border-radius:20px;padding:.45rem .85rem;background:#0f172a;color:#fff;font:inherit;font-size:.75rem;box-shadow:0 4px 16px rgba(0,0,0,.4);cursor:pointer}
 .chat-new-messages.show{display:block}
-.chat-compose{position:relative;z-index:2;display:flex;align-items:flex-end;gap:.45rem;padding:.6rem .65rem max(.65rem,env(safe-area-inset-bottom));background:rgba(10,14,26,.97);border-top:1px solid var(--border)}
+.chat-compose{position:relative;z-index:2;display:flex;flex:0 0 auto;align-items:flex-end;gap:.45rem;padding:.6rem .65rem calc(.65rem + env(safe-area-inset-bottom,0px));background:rgba(10,14,26,.97);border-top:1px solid var(--border)}
 .chat-compose[hidden]{display:none}
 .chat-compose textarea{min-height:42px;max-height:140px;flex:1;resize:none;overflow-y:auto;border:1px solid #334155;border-radius:18px;background:#1e293b;color:#fff;padding:.62rem .85rem;font:inherit;font-size:.9rem;line-height:1.35;outline:none}
 .chat-compose textarea:focus{border-color:var(--accent-2)}
@@ -394,15 +392,6 @@ button.dl-mini{border:0;cursor:pointer;font-family:inherit}
       </button>
       <div class="search-dropdown" id="searchDropdown"></div>
     </div>
-    <div class="student-search-filters">
-      <label for="genderFilter">تصفية البحث:</label>
-      <select class="student-gender-filter" id="genderFilter" aria-label="تصفية الطلاب حسب الجنس">
-        <option value="all">الكل</option>
-        <option value="female">الطالبات</option>
-        <option value="male">الطلاب</option>
-      </select>
-      <span>ترتيب أبجدي</span>
-    </div>
     <p class="search-tagline">عليك بي نفسك يا زعيم 😂</p>
 
     <div class="loader" id="loader">
@@ -485,15 +474,6 @@ button.dl-mini{border:0;cursor:pointer;font-family:inherit}
       <div class="search-dropdown" id="searchDropdown2"></div>
     </div>
 
-    <div class="student-search-filters">
-      <label for="genderFilter2">تصفية البحث:</label>
-      <select class="student-gender-filter" id="genderFilter2" aria-label="تصفية الطلاب حسب الجنس">
-        <option value="all">الكل</option>
-        <option value="female">الطالبات</option>
-        <option value="male">الطلاب</option>
-      </select>
-      <span>ترتيب أبجدي</span>
-    </div>
     <div id="coursesArea"></div>
     <p class="download-status" id="downloadStatus" aria-live="polite"></p>
     <p class="courses-hint">التنزيل الجماعي يرسل الملفات منفردة لتقليل استهلاك الذاكرة؛ لا يتوفر إنشاء ZIP آمن من المتصفح لهذا الحجم من الملفات.</p>
@@ -791,6 +771,13 @@ function router(){
   const hash=location.hash||'#/';
   const coursesMatch=hash.match(/^#\/courses(?:\/([^/?#]+))?$/);
   const chatMatch=hash.match(/^#\/chat\/([^/?#]+)$/);
+  let validChatRoute=false;
+  if(chatMatch){
+    try{validChatRoute=Boolean(STUDENTS[decodeURIComponent(chatMatch[1])]);}catch(error){validChatRoute=false;}
+  }
+  document.body.classList.toggle('chat-open',validChatRoute);
+  if(validChatRoute)updateChatViewport();
+  else resetChatViewport();
   if(!chatMatch){stopChatPolling();CHAT_STATE=null;}
   document.querySelectorAll('.view').forEach(v=>v.classList.remove('active'));
   if(coursesMatch){
@@ -823,6 +810,28 @@ function router(){
   }
 }
 window.addEventListener('hashchange',router);
+
+function updateChatViewport(){
+  const chatView=document.getElementById('view-chat');
+  if(!chatView||!document.body.classList.contains('chat-open'))return;
+  const viewport=window.visualViewport;
+  const height=viewport?.height||window.innerHeight;
+  const top=viewport?.offsetTop||0;
+  chatView.style.setProperty('--chat-viewport-height',`${Math.max(1,height)}px`);
+  chatView.style.setProperty('--chat-viewport-top',`${Math.max(0,top)}px`);
+}
+
+function resetChatViewport(){
+  const chatView=document.getElementById('view-chat');
+  if(!chatView)return;
+  chatView.style.removeProperty('--chat-viewport-height');
+  chatView.style.removeProperty('--chat-viewport-top');
+}
+
+window.visualViewport?.addEventListener('resize',updateChatViewport);
+window.visualViewport?.addEventListener('scroll',updateChatViewport);
+window.addEventListener('resize',updateChatViewport);
+window.addEventListener('orientationchange',updateChatViewport);
 
 function returnToProfileFromExams(){
   const match=location.hash.match(/^#\/exams\/(.+)$/);
@@ -1203,22 +1212,19 @@ function setupChatUI(){
   });
 }
 
-function getStudentSearchResults(query,gender){
+function getStudentSearchResults(query){
   const norm=query.replace(/\s+/g,'').toLowerCase();
   return Object.entries(STUDENTS).filter(([id,student])=>{
-    const matches=id.replace(/\s+/g,'').includes(norm)||
+    return id.replace(/\s+/g,'').includes(norm)||
       student.full_name.replace(/\s+/g,'').toLowerCase().includes(norm);
-    const female=isFemale(student.full_name,id);
-    return matches&&(gender==='all'||(gender==='female'&&female)||(gender==='male'&&!female));
   }).sort((a,b)=>a[1].full_name.localeCompare(b[1].full_name,'ar')||a[0].localeCompare(b[0]));
 }
 
 function attachSearch(inputEl,dropdownEl){
-  const genderFilter=inputEl.closest('.searchBox')?.nextElementSibling?.querySelector('.student-gender-filter');
   inputEl.addEventListener('input',e=>{
     const q=e.target.value.trim();
     if(!q){dropdownEl.classList.remove('show');return;}
-    const results=getStudentSearchResults(q,genderFilter?.value||'all').slice(0,10);
+    const results=getStudentSearchResults(q).slice(0,10);
     if(!results.length){
       dropdownEl.innerHTML='<div class="dropdown-empty">لا توجد نتائج مطابقة</div>';
     }else{
@@ -1241,7 +1247,7 @@ function attachSearch(inputEl,dropdownEl){
   const submitSearch=()=>{
     const q=inputEl.value.trim();
     if(!q)return;
-    const first=getStudentSearchResults(q,genderFilter?.value||'all')[0];
+    const first=getStudentSearchResults(q)[0];
     if(first){
       dropdownEl.classList.remove('show');
       inputEl.value='';
@@ -1253,9 +1259,6 @@ function attachSearch(inputEl,dropdownEl){
       e.preventDefault();
       submitSearch();
     }
-  });
-  genderFilter?.addEventListener('change',()=>{
-    if(inputEl.value.trim())inputEl.dispatchEvent(new Event('input'));
   });
   inputEl.closest('.searchBox')?.querySelector('.searchButton')?.addEventListener('click',submitSearch);
 }
