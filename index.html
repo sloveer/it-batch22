@@ -153,6 +153,66 @@ body{font-family:'Tajawal','Segoe UI',Tahoma,sans-serif;background:var(--bg);col
 .file-title{font-size:.8rem;word-break:break-word;display:block}
 .file-size{font-size:.66rem;color:var(--muted);display:block;margin-top:2px}
 .dl-mini{background:var(--accent);color:#fff;text-decoration:none;padding:.3rem .7rem;border-radius:6px;font-size:.73rem;font-weight:700;white-space:nowrap}
+.course-link-card{display:flex;align-items:center;justify-content:space-between;gap:.65rem;background:var(--card);border:1px solid var(--border);border-radius:14px;padding:.9rem;margin-bottom:.65rem;color:inherit;text-decoration:none;transition:transform .18s,border-color .18s}
+.course-link-card:hover{transform:translateY(-2px);border-color:var(--accent-2)}
+.course-link-card h3{flex:1;color:var(--accent-2);font-size:.93rem}
+.course-view{max-width:900px}
+.course-page-header{background:linear-gradient(135deg,rgba(59,130,246,.16),rgba(6,182,212,.12));border:1px solid var(--border);border-radius:18px;padding:1rem;margin-bottom:1rem;text-align:center}
+.course-page-header h1{font-size:1.2rem;color:#fff;margin-bottom:.45rem}
+.course-page-meta{display:flex;align-items:center;justify-content:center;gap:.5rem;flex-wrap:wrap;color:var(--muted);font-size:.8rem}
+.course-category-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.7rem}
+.course-category-card{display:flex;flex-direction:column;align-items:flex-start;gap:.45rem;min-height:145px;padding:1rem;border:1px solid rgba(255,255,255,.1);border-radius:16px;color:#fff;text-align:right;cursor:pointer;text-decoration:none;transition:transform .18s,border-color .18s,filter .18s}
+.course-category-card:hover{transform:translateY(-2px);border-color:rgba(255,255,255,.35);filter:brightness(1.08)}
+.course-category-icon{font-size:2rem;line-height:1}
+.course-category-name{font-size:.95rem;font-weight:900}
+.course-category-count{font-size:.78rem;color:rgba(255,255,255,.84);line-height:1.5}
+.category-pdf{background:linear-gradient(135deg,#1d4ed8,#0e7490)}
+.category-ppt{background:linear-gradient(135deg,#b45309,#c2410c)}
+.category-doc{background:linear-gradient(135deg,#475569,#334155)}
+.category-audio{background:linear-gradient(135deg,#047857,#15803d)}
+.category-video{background:linear-gradient(135deg,#7e22ce,#be185d)}
+.category-exam{background:linear-gradient(135deg,#059669,#65a30d)}
+.category-zip{background:linear-gradient(135deg,#7c3aed,#4338ca)}
+.category-image{background:linear-gradient(135deg,#0e7490,#2563eb)}
+.category-other{background:linear-gradient(135deg,#475569,#1e293b)}
+.course-files-toolbar{display:flex;flex-wrap:wrap;gap:.5rem;margin:.75rem 0}
+.course-files-toolbar button{border:0;cursor:pointer;font:inherit}
+.course-files-toolbar .dl-mini{padding:.52rem .7rem}
+.course-files-toolbar .download-individual{background:var(--card-2);border:1px solid var(--border);border-radius:7px;color:var(--text);font-size:.75rem;font-weight:700}
+.course-files-toolbar .download-individual:hover{border-color:var(--accent-2)}
+.course-file-list li{min-height:60px}
+.course-file-actions{display:flex;align-items:center;gap:.35rem;flex-shrink:0}
+.exam-file-start{border:0;border-radius:8px;padding:.45rem .65rem;background:linear-gradient(135deg,#059669,#65a30d);color:#fff;font:inherit;font-size:.72rem;font-weight:800;cursor:pointer;white-space:nowrap}
+.exam-file-start:hover{filter:brightness(1.1)}
+.exam-home-section{margin-top:1.2rem;padding:1rem;background:linear-gradient(135deg,rgba(5,150,105,.14),rgba(101,163,13,.1));border:1px solid rgba(16,185,129,.35);border-radius:16px;text-align:right}
+.exam-home-section h2{color:#6ee7b7;font-size:1.05rem;margin-bottom:.7rem}
+.exam-home-grid{display:grid;gap:.55rem}
+.exam-home-card{display:flex;align-items:center;justify-content:space-between;gap:.6rem;padding:.7rem;background:rgba(10,14,26,.55);border:1px solid rgba(255,255,255,.08);border-radius:11px}
+.exam-home-card strong{font-size:.82rem}
+.exam-home-card span{display:block;color:var(--muted);font-size:.7rem;margin-top:.15rem}
+.exam-home-card a{flex-shrink:0;padding:.4rem .6rem;border-radius:8px;background:linear-gradient(135deg,#059669,#65a30d);color:#fff;text-decoration:none;font-size:.72rem;font-weight:800}
+.exam-warning-modal{position:fixed;inset:0;z-index:1400;display:grid;place-items:center;padding:1rem;background:rgba(0,0,0,.78);backdrop-filter:blur(6px)}
+.exam-warning-modal[hidden]{display:none}
+.exam-warning-panel{width:min(100%,420px);padding:1.1rem;background:var(--card);border:1px solid var(--border);border-radius:16px;text-align:center;box-shadow:0 15px 55px rgba(0,0,0,.55)}
+.exam-warning-panel h2{color:var(--warn);font-size:1rem;margin-bottom:.55rem}
+.exam-warning-panel p{color:#cbd5e1;font-size:.86rem;line-height:1.7;margin-bottom:.9rem}
+.exam-warning-actions{display:flex;justify-content:center;gap:.55rem}
+.exam-warning-actions button{border:0;border-radius:8px;padding:.5rem .85rem;color:#fff;font:inherit;font-weight:700;cursor:pointer}
+.exam-warning-continue{background:var(--success)}
+.exam-warning-cancel{background:var(--card-2)}
+.exam-preview-mode{padding:.5rem}
+.exam-preview-mode .file-preview-panel{width:85vw;height:90vh;max-height:90vh}
+.exam-preview-mode .file-preview-content{padding:.3rem}
+.exam-preview-mode .file-preview-content iframe{height:100%;min-height:0}
+.exam-profile-btn{display:inline-block;padding:.38rem .55rem;border-radius:8px;background:linear-gradient(135deg,#059669,#65a30d);color:#fff;text-decoration:none;font-size:.7rem;font-weight:800;white-space:nowrap}
+@media(min-width:700px){
+  .course-category-grid{grid-template-columns:repeat(4,minmax(0,1fr))}
+  .exam-home-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:600px){
+  .exam-preview-mode{padding:.5rem}
+  .exam-preview-mode .file-preview-panel{width:95vw;height:90vh;max-height:90vh;border:1px solid var(--border);border-radius:14px}
+}
 .dl-mini:hover{background:var(--accent-2)}
 button.dl-mini{border:0;cursor:pointer;font-family:inherit}
 .course-empty{color:var(--muted);font-size:.78rem;font-style:italic;padding:.25rem 0}
@@ -419,6 +479,10 @@ body.chat-open{overflow:hidden}
       <p><strong>نصيحة:</strong> لا تحفظ الكود، افهم المنطق. جرّب، اخطئ، صلّح. البرمجة مهارة تُبنى بالممارسة، والسوق يحتاج من يمتلك أساساً قوياً وقدرة على التعلم الذاتي.</p>
       <a href="#/courses" class="courses-link">📚 تصفّح كل المواد والملفات</a>
     </article>
+    <section class="exam-home-section" id="homeExams" hidden>
+      <h2>🎯 امتحانات جاهزة</h2>
+      <div class="exam-home-grid" id="homeExamCards"></div>
+    </section>
     <div class="dhikr-ticker" id="dhikrTicker" aria-live="polite">
       <span class="dhikr-ticker-label" id="dhikrTickerText">سبحان الله</span>
     </div>
@@ -476,13 +540,23 @@ body.chat-open{overflow:hidden}
 
     <div id="coursesArea"></div>
     <p class="download-status" id="downloadStatus" aria-live="polite"></p>
-    <p class="courses-hint">التنزيل الجماعي يرسل الملفات منفردة لتقليل استهلاك الذاكرة؛ لا يتوفر إنشاء ZIP آمن من المتصفح لهذا الحجم من الملفات.</p>
+    <p class="courses-hint">نزّل تصنيفاً كاملاً كملف ZIP أو أرسل الملفات للتنزيل بشكل متسلسل.</p>
 
     <div class="filter-bottom">
       <label><input type="radio" name="filter" value="all" checked><span>جميع المواد</span></label>
       <label><input type="radio" name="filter" value="makeup"><span>مواد الملحق</span></label>
       <button class="dl-mini" id="downloadMakeupFiles" type="button">⬇ تحميل ملفات مواد الملحق</button>
     </div>
+  </div>
+</div>
+
+<!-- ==================== COURSE MATERIALS ==================== -->
+<div id="view-course" class="view">
+  <div class="courses-wrap course-view">
+    <div class="courses-top-bar">
+      <button class="back-btn" type="button" onclick="location.hash='#/courses'">→ رجوع للتصنيفات</button>
+    </div>
+    <div id="courseDetailArea"></div>
   </div>
 </div>
 
@@ -526,6 +600,16 @@ body.chat-open{overflow:hidden}
     <div class="file-preview-content" id="filePreviewContent"></div>
   </section>
 </div>
+<div class="exam-warning-modal" id="examWarningModal" role="dialog" aria-modal="true" aria-labelledby="examWarningTitle" hidden>
+  <section class="exam-warning-panel">
+    <h2 id="examWarningTitle">تنبيه حجم التنزيل</h2>
+    <p id="examWarningMessage"></p>
+    <div class="exam-warning-actions">
+      <button class="exam-warning-cancel" id="examWarningCancel" type="button">إلغاء</button>
+      <button class="exam-warning-continue" id="examWarningContinue" type="button">متابعة</button>
+    </div>
+  </section>
+</div>
 
 <div id="printRoot" class="print-root" aria-hidden="true"></div>
 
@@ -537,6 +621,7 @@ let MAKEUP_COURSES=new Set();
 let ACTIVE_EXAM=null,EXAM_TIMER=null;
 let CHAT_STATE=null,CHAT_POLL_TIMER=null,CHAT_POLL_BUSY=false;
 let TICKER_TIMER=null,TICKER_BROADCAST_TIMER=null,TICKER_INDEX=0,TICKER_BROADCAST=null,FILE_PREVIEW_REQUEST=0;
+let PENDING_BULK_DOWNLOAD=null,JSZIP_PROMISE=null;
 
 const DHIKR_MESSAGES=['سبحان الله','الحمد لله','الله أكبر','أستغفر الله العظيم','لا إله إلا الله','لا حول ولا قوة إلا بالله'];
 const TEXT_PREVIEW_EXTENSIONS=new Set(['txt','md','json','js','py','html','css']);
@@ -562,16 +647,17 @@ const GENDER_OVERRIDE={
 };
 
 const TYPE_LABELS={
-  pdf:{icon:'📄',label:'مستندات PDF'},
+  pdf:{icon:'📄',label:'PDF'},
   ppt:{icon:'📊',label:'عروض تقديمية'},
   doc:{icon:'📝',label:'مستندات Word'},
-  zip:{icon:'📦',label:'أرشيف مضغوط'},
+  zip:{icon:'📦',label:'أرشيف ZIP'},
   audio:{icon:'🎵',label:'تسجيلات صوتية'},
-  video:{icon:'🎬',label:'فيديوهات'},
+  video:{icon:'🎬',label:'فيديو'},
   image:{icon:'🖼️',label:'صور'},
+  exam:{icon:'🎯',label:'امتحانات تفاعلية'},
   other:{icon:'📎',label:'ملفات أخرى'}
 };
-const TYPE_ORDER=['pdf','ppt','doc','zip','audio','video','image','other'];
+const TYPE_ORDER=['pdf','ppt','audio','video','exam','zip','image','doc','other'];
 
 const FEMALE_NAMES=['أمنية','امنية','أريج','اريج','زينب','شهد','هبة','جميلة','حسنة','ليندا','سوداد','سوسن','أسما','أسماء','اسراء','إسراء','تقيان','ريحانة','مودة','هيام','مريم','عائشة','فاطمة','سكينة','منى','فائزة','آمال','امال','لمياء','نور','نورة','سلمى','حنان','وفاء','سناء','هناء','نجاة','حياة','فاتن','هند','مها','رنا','رغد','أسيل','أماني','إيمان','ايمان','خلود','سعاد','سميرة','سمر','عبير','عزة','غادة','فريدة','كوثر','لبنى','ليلى','ماجدة','نادية','نوال','هدى','وداد','يسرى','آية','اية','بشرى','بثينة','تحرير','تغريد','تهاني','ثريا','حفيظة','خديجة','خولة','دلال','رشا','رقية','زهرة','ساهرة','سالي','سهام','شادية','شيماء','صابرين','صفاء','ضحى','عزيزة','عفاف','علياء','غالية','فايزة','فدوى','فردوس','فوزية','لطيفة','مروة','مسعودة','منال','مني','نجلاء','ندى','نسرين','نهى','هالة','هدية','هنادي','وفية','يارا','ريانة','أنفال','انفال','أميرة','اميرة'];
 
@@ -606,6 +692,8 @@ function showFilePreview(path,name,size){
   const modal=document.getElementById('filePreviewModal');
   const content=document.getElementById('filePreviewContent');
   const requestId=++FILE_PREVIEW_REQUEST;
+  modal.classList.remove('exam-preview-mode');
+  document.getElementById('filePreviewSize').hidden=false;
   const url=encodeFilePath(path);
   const extension=getFileExtension(name)||getFileExtension(path);
   document.getElementById('filePreviewTitle').textContent=name||'معاينة الملف';
@@ -666,10 +754,27 @@ function showFilePreview(path,name,size){
   }
 }
 
+function showExamPage(path,name){
+  const modal=document.getElementById('filePreviewModal');
+  const content=document.getElementById('filePreviewContent');
+  FILE_PREVIEW_REQUEST++;
+  content.replaceChildren();
+  modal.classList.add('exam-preview-mode');
+  document.getElementById('filePreviewTitle').textContent=name||'امتحان تفاعلي';
+  document.getElementById('filePreviewSize').hidden=true;
+  const iframe=document.createElement('iframe');
+  iframe.src=encodeFilePath(path);
+  iframe.title=name||'امتحان تفاعلي';
+  content.appendChild(iframe);
+  modal.hidden=false;
+}
+
 function closeFilePreview(){
   const modal=document.getElementById('filePreviewModal');
   FILE_PREVIEW_REQUEST++;
   modal.hidden=true;
+  modal.classList.remove('exam-preview-mode');
+  document.getElementById('filePreviewSize').hidden=false;
   document.getElementById('filePreviewContent').replaceChildren();
 }
 
@@ -685,6 +790,8 @@ function setupFilePreviewUI(){
   document.addEventListener('keydown',event=>{
     if(event.key==='Escape'){
       if(!document.getElementById('filePreviewModal').hidden)closeFilePreview();
+      const warning=document.getElementById('examWarningModal');
+      if(!warning.hidden)warning.hidden=true;
       const imageModal=document.getElementById('chatImageModal');
       if(imageModal.classList.contains('show')){
         imageModal.classList.remove('show');
@@ -758,6 +865,7 @@ async function loadData(){
         if(isFailGrade(g))MAKEUP_COURSES.add(cid);
       }
     }
+    renderHomeExams();
     const total=Object.values(FILES).reduce((a,b)=>a+b.length,0);
     console.log('✅ loaded:',Object.keys(STUDENTS).length,'students |',total,'files');
   }catch(e){
@@ -770,6 +878,7 @@ async function loadData(){
 function router(){
   const hash=location.hash||'#/';
   const coursesMatch=hash.match(/^#\/courses(?:\/([^/?#]+))?$/);
+  const courseMatch=hash.match(/^#\/course\/([^/?#]+)(?:\/([^/?#]+))?$/);
   const chatMatch=hash.match(/^#\/chat\/([^/?#]+)$/);
   let validChatRoute=false;
   if(chatMatch){
@@ -780,7 +889,15 @@ function router(){
   else resetChatViewport();
   if(!chatMatch){stopChatPolling();CHAT_STATE=null;}
   document.querySelectorAll('.view').forEach(v=>v.classList.remove('active'));
-  if(coursesMatch){
+  if(courseMatch){
+    const courseId=decodeURIComponent(courseMatch[1]);
+    if(!COURSES[courseId]){
+      location.hash='#/courses';
+      return;
+    }
+    document.getElementById('view-course').classList.add('active');
+    renderCoursePage(courseId,courseMatch[2]?decodeURIComponent(courseMatch[2]):'');
+  }else if(coursesMatch){
     document.getElementById('view-courses').classList.add('active');
     renderCourses('all');
   }else if(chatMatch){
@@ -1437,6 +1554,9 @@ function renderProfile(studentId){
       }else if(!toShow.length){
         fHtml+='<span class="no-files">لا توجد ملفات</span>';
       }
+      if(files.some(file=>file.type==='exam')){
+        fHtml+=`<a class="exam-profile-btn" href="#/course/${encodeURIComponent(fc.courseId)}/exam">🎯 امتحان تفاعلي</a>`;
+      }
       fHtml+='</div></div>';
     }
     fHtml+='<a href="#/exams/'+encodeURIComponent(studentId)+'" class="exam-session-btn">🎯 جلسات الامتحان</a>';
@@ -1839,65 +1959,209 @@ function downloadFiles(files,label){
   if(status)status.textContent=`أُرسلت ${files.length} طلبات تنزيل إلى المتصفح.`;
 }
 
+function renderHomeExams(){
+  const section=document.getElementById('homeExams');
+  const cards=document.getElementById('homeExamCards');
+  if(!section||!cards)return;
+  const examCourses=Object.entries(COURSES)
+    .map(([courseId,course])=>({courseId,course,exams:(FILES[courseId]||[]).filter(file=>file.type==='exam')}))
+    .filter(item=>item.exams.length)
+    .sort((a,b)=>a.course.semester-b.course.semester||a.course.name.localeCompare(b.course.name,'ar'));
+  section.hidden=examCourses.length===0;
+  cards.innerHTML=examCourses.map(({courseId,course,exams})=>`
+    <article class="exam-home-card">
+      <div><strong>${escapeHTML(course.name)}</strong><span>${exams.length} امتحان تفاعلي</span></div>
+      <a href="#/course/${encodeURIComponent(courseId)}/exam">ابدأ الآن</a>
+    </article>`).join('');
+}
+
+function renderCoursePage(courseId,type=''){
+  const area=document.getElementById('courseDetailArea');
+  const course=COURSES[courseId];
+  const files=FILES[courseId]||[];
+  const backButton=document.querySelector('#view-course .courses-top-bar .back-btn');
+  backButton.textContent=type?'→ رجوع للتصنيفات':'→ كل المواد';
+  backButton.onclick=()=>{location.hash=type?`#/course/${encodeURIComponent(courseId)}`:'#/courses';};
+  let html=`<header class="course-page-header">
+    <h1>${escapeHTML(course.name)}</h1>
+    <div class="course-page-meta"><span>${Number(course.hours)||0} ساعات</span><span class="sem-badge">فصل ${escapeHTML(course.semester)}</span></div>
+  </header>`;
+
+  if(!type){
+    const groups={};
+    for(const file of files)(groups[file.type||'other']=groups[file.type||'other']||[]).push(file);
+    const orderedTypes=TYPE_ORDER.filter(fileType=>groups[fileType]);
+    Object.keys(groups).forEach(fileType=>{if(!orderedTypes.includes(fileType))orderedTypes.push(fileType);});
+    html+='<div class="course-category-grid">';
+    for(const fileType of orderedTypes){
+      const info=TYPE_LABELS[fileType]||TYPE_LABELS.other;
+      const items=groups[fileType];
+      const totalSize=items.reduce((sum,file)=>sum+(Number(file.size)||0),0);
+      const categoryClass=TYPE_LABELS[fileType]?fileType:'other';
+      html+=`<a class="course-category-card category-${categoryClass}" href="#/course/${encodeURIComponent(courseId)}/${encodeURIComponent(fileType)}">
+        <span class="course-category-icon">${info.icon}</span>
+        <span class="course-category-name">${escapeHTML(info.label)}</span>
+        <span class="course-category-count">${items.length} ملف - ${formatSize(totalSize)}</span>
+      </a>`;
+    }
+    html+='</div>';
+    if(!files.length)html+='<p class="empty-state">لا توجد ملفات لهذه المادة حالياً.</p>';
+  }else{
+    const info=TYPE_LABELS[type]||TYPE_LABELS.other;
+    const items=files.filter(file=>(file.type||'other')===type);
+    const totalSize=items.reduce((sum,file)=>sum+(Number(file.size)||0),0);
+    html+=`<h2 class="courses-title">${info.icon} ${escapeHTML(info.label)}</h2>`;
+    if(items.length){
+      html+=`<div class="course-files-toolbar">
+        <button class="dl-mini" type="button" data-download-category="${escapeHTML(type)}">⬇ تحميل الكل (${items.length} ملف - ${formatSize(totalSize)})</button>
+        <button class="download-individual" type="button" data-download-individual="${escapeHTML(type)}">تحميل ملف ملف</button>
+      </div><ul class="course-files course-file-list">`;
+      for(const file of items){
+        const name=file.name||file.rel||'ملف';
+        const displayName=file.rel||file.name||'ملف';
+        const path=file.path||'';
+        html+=`<li>
+          <div class="file-info"><span class="file-title">${escapeHTML(displayName)}</span><span class="file-size">${formatSize(file.size)}</span></div>
+          <div class="course-file-actions">`;
+        if(type==='exam'){
+          html+=`<button type="button" class="exam-file-start" data-open-exam="${escapeHTML(path)}" data-exam-name="${escapeHTML(name)}">🎯 ابدأ الامتحان</button>`;
+        }else{
+          const extension=getFileExtension(name)||getFileExtension(path);
+          const previewable=['pdf','png','jpg','jpeg','gif','webp','svg','bmp','avif','mp3','wav','ogg','m4a','aac','flac','mp4','webm','ogv','mov','m4v'].includes(extension);
+          if(previewable)html+=`<button type="button" class="file-preview-btn" data-preview-file="${escapeHTML(path)}" data-preview-name="${escapeHTML(name)}" data-preview-size="${Number(file.size)||0}">👁 معاينة</button>`;
+          html+=`<a href="${escapeHTML(encodeFilePath(path))}" download="${escapeHTML(name)}" class="dl-mini">⬇ تحميل</a>`;
+        }
+        html+='</div></li>';
+      }
+      html+='</ul>';
+    }else{
+      html+=`<p class="empty-state">لا توجد ملفات ضمن تصنيف ${escapeHTML(info.label)}.</p>`;
+    }
+    html+='<p class="download-status" id="courseDownloadStatus" aria-live="polite"></p>';
+  }
+  area.innerHTML=html;
+  area.querySelectorAll('[data-download-category]').forEach(button=>{
+    button.addEventListener('click',()=>requestCategoryZip(courseId,button.dataset.downloadCategory));
+  });
+  area.querySelectorAll('[data-download-individual]').forEach(button=>{
+    button.addEventListener('click',()=>downloadCategoryFilesSequentially(courseId,button.dataset.downloadIndividual));
+  });
+  area.querySelectorAll('[data-open-exam]').forEach(button=>{
+    button.addEventListener('click',()=>showExamPage(button.dataset.openExam,button.dataset.examName));
+  });
+}
+
+function loadJSZip(){
+  if(window.JSZip)return Promise.resolve(window.JSZip);
+  if(JSZIP_PROMISE)return JSZIP_PROMISE;
+  JSZIP_PROMISE=new Promise((resolve,reject)=>{
+    const script=document.createElement('script');
+    script.src='https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js';
+    script.onload=()=>window.JSZip?resolve(window.JSZip):reject(new Error('لم يتم تحميل مكتبة ZIP.'));
+    script.onerror=()=>{JSZIP_PROMISE=null;reject(new Error('تعذر تحميل مكتبة ZIP من CDN.'));};
+    document.head.appendChild(script);
+  });
+  return JSZIP_PROMISE;
+}
+
+function setCourseDownloadStatus(message){
+  const status=document.getElementById('courseDownloadStatus');
+  if(status)status.textContent=message;
+}
+
+function requestCategoryZip(courseId,type){
+  const files=(FILES[courseId]||[]).filter(file=>file.type===type);
+  if(!files.length)return;
+  const totalSize=files.reduce((sum,file)=>sum+(Number(file.size)||0),0);
+  if(totalSize>50*1024*1024){
+    PENDING_BULK_DOWNLOAD={courseId,type};
+    document.getElementById('examWarningMessage').textContent=`حجم الملفات ${formatSize(totalSize)} وقد يستغرق إنشاء ZIP وقتاً. متابعة؟`;
+    document.getElementById('examWarningModal').hidden=false;
+    return;
+  }
+  createCategoryZip(courseId,type);
+}
+
+async function createCategoryZip(courseId,type){
+  const files=(FILES[courseId]||[]).filter(file=>file.type===type);
+  if(!files.length)return;
+  const courseName=(COURSES[courseId]||{name:courseId}).name;
+  setCourseDownloadStatus('جارٍ تجهيز ملف ZIP...');
+  try{
+    const JSZip=await loadJSZip();
+    const zip=new JSZip();
+    for(let index=0;index<files.length;index++){
+      const file=files[index];
+      setCourseDownloadStatus(`جارٍ تحميل الملف ${index+1} من ${files.length}...`);
+      const response=await fetch(encodeFilePath(file.path),{cache:'no-store'});
+      if(!response.ok)throw new Error(`تعذر تحميل ${file.name||file.rel||file.path}: HTTP ${response.status}`);
+      const safePath=String(file.rel||file.name||'file').split('/').filter(part=>part&&part!=='.'&&part!=='..').join('/');
+      zip.file(safePath||`file-${index+1}`,await response.blob());
+    }
+    const blob=await zip.generateAsync({type:'blob'},progress=>{
+      setCourseDownloadStatus(`جارٍ إنشاء ZIP... ${Math.round(progress.percent)}%`);
+    });
+    const url=URL.createObjectURL(blob);
+    const link=document.createElement('a');
+    link.href=url;
+    link.download=`${courseName}-${TYPE_LABELS[type]?.label||type}.zip`;
+    document.body.appendChild(link);
+    link.click();
+    link.remove();
+    setTimeout(()=>URL.revokeObjectURL(url),1000);
+    setCourseDownloadStatus(`تم تجهيز ZIP ويحتوي على ${files.length} ملف.`);
+  }catch(error){
+    console.error('تعذر إنشاء ملف ZIP:',error);
+    setCourseDownloadStatus(`تعذر إنشاء ZIP: ${error.message}`);
+  }
+}
+
+async function downloadCategoryFilesSequentially(courseId,type){
+  const files=(FILES[courseId]||[]).filter(file=>file.type===type);
+  for(let index=0;index<files.length;index++){
+    const file=files[index];
+    downloadFile(encodeFilePath(file.path),file.name||file.rel||'download');
+    setCourseDownloadStatus(`أُرسل الملف ${index+1} من ${files.length}...`);
+    if(index<files.length-1)await new Promise(resolve=>setTimeout(resolve,500));
+  }
+  if(files.length)setCourseDownloadStatus(`أُرسلت ${files.length} طلبات تنزيل إلى المتصفح.`);
+}
+
+function setupBulkDownloadModal(){
+  const modal=document.getElementById('examWarningModal');
+  document.getElementById('examWarningCancel').addEventListener('click',()=>{
+    PENDING_BULK_DOWNLOAD=null;
+    modal.hidden=true;
+  });
+  document.getElementById('examWarningContinue').addEventListener('click',()=>{
+    const pending=PENDING_BULK_DOWNLOAD;
+    PENDING_BULK_DOWNLOAD=null;
+    modal.hidden=true;
+    if(pending)createCategoryZip(pending.courseId,pending.type);
+  });
+  modal.addEventListener('click',event=>{
+    if(event.target===modal){
+      PENDING_BULK_DOWNLOAD=null;
+      modal.hidden=true;
+    }
+  });
+}
+
 function renderCourses(filter){
   const area=document.getElementById('coursesArea');
   let html='';
   const sorted=Object.entries(COURSES).sort((a,b)=>a[1].semester-b[1].semester||a[1].name.localeCompare(b[1].name,'ar'));
-
-  for(const [cid,course] of sorted){
-    const isMakeup=MAKEUP_COURSES.has(cid);
+  for(const [courseId,course] of sorted){
+    const isMakeup=MAKEUP_COURSES.has(courseId);
     if(filter==='makeup'&&!isMakeup)continue;
-    const files=FILES[cid]||[];
-    html+=`<details class="course-card">
-      <summary class="course-header">
-        <h3>${escapeHTML(course.name)}${isMakeup?' <span class="makeup-badge">ملحق/رسوب</span>':''}</h3>
-        <span class="course-file-count">${files.length} ملف</span>
-        <span class="sem-badge">فصل ${course.semester}</span>
-      </summary><div class="course-content">`;
-
-    if(!files.length){
-      html+='<div class="course-empty">لا توجد ملفات لهذه المادة حالياً</div>';
-    }else{
-      html+=`<button class="dl-mini course-download-all" type="button" data-download-course="${cid}">⬇ تحميل كل ملفات المادة (${files.length})</button>`;
-      const groups={};
-      for(const f of files)(groups[f.type]=groups[f.type]||[]).push(f);
-      const orderedTypes=TYPE_ORDER.filter(t=>groups[t]);
-      Object.keys(groups).forEach(t=>{if(!orderedTypes.includes(t))orderedTypes.push(t);});
-
-      for(const type of orderedTypes){
-        const t=TYPE_LABELS[type]||TYPE_LABELS.other;
-        const items=groups[type];
-        html+=`<div class="file-group">
-          <div class="file-group-header">
-            <span class="file-group-icon">${t.icon}</span>
-            <span class="file-group-title">${t.label}</span>
-            <span class="file-group-count">${items.length}</span>
-          </div>
-          <ul class="course-files">`;
-        for(const f of items){
-          const fileName=escapeHTML(f.rel||f.name||'ملف');
-          const filePath=escapeHTML(f.path||'');
-          html+=`<li>
-            <div class="file-info">
-              <span class="file-title">${fileName}</span>
-              <span class="file-size">${formatSize(f.size)}</span>
-            </div>
-            <button type="button" class="file-preview-btn" data-preview-file="${filePath}" data-preview-name="${escapeHTML(f.name||f.rel||'ملف')}" data-preview-size="${Number(f.size)||0}">👁 معاينة</button>
-            <a href="${escapeHTML(encodeFilePath(f.path))}" download="${escapeHTML(f.name||f.rel||'download')}" class="dl-mini" target="_blank" rel="noopener">⬇ تحميل</a>
-          </li>`;
-        }
-        html+='</ul></div>';
-      }
-    }
-    html+='</div></details>';
+    const files=FILES[courseId]||[];
+    html+=`<a class="course-link-card" href="#/course/${encodeURIComponent(courseId)}">
+      <h3>${escapeHTML(course.name)}${isMakeup?' <span class="makeup-badge">ملحق/رسوب</span>':''}</h3>
+      <span class="course-file-count">${files.length} ملف</span>
+      <span class="sem-badge">فصل ${escapeHTML(course.semester)}</span>
+    </a>`;
   }
   area.innerHTML=html||'<p class="empty-state">لا توجد مواد لعرضها.</p>';
-  area.querySelectorAll('[data-download-course]').forEach(button=>{
-    button.addEventListener('click',()=>{
-      const courseId=button.dataset.downloadCourse;
-      downloadFiles(FILES[courseId]||[],`تنزيل ملفات مادة ${(COURSES[courseId]||{name:courseId}).name}`);
-    });
-  });
 }
 
 document.querySelectorAll('input[name="filter"]').forEach(radio=>{
@@ -1908,6 +2172,7 @@ window.addEventListener('DOMContentLoaded',async()=>{
   await loadData();
   setupChatUI();
   setupFilePreviewUI();
+  setupBulkDownloadModal();
   setupTicker();
   document.getElementById('downloadMakeupFiles')?.addEventListener('click',()=>{
     const files=[...MAKEUP_COURSES].flatMap(courseId=>FILES[courseId]||[]);

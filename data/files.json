@@ -27,6 +27,13 @@
       "rel": "6.pdf",
       "size": 3182448,
       "type": "pdf"
+    },
+    {
+      "path": "sem3/اساليب_برمجة/Programming.html",
+      "name": "امتحانات البرمجة 2.html",
+      "rel": "امتحانات البرمجة 2.html",
+      "size": 108556,
+      "type": "exam"
     }
   ],
   "ihsaa": [
@@ -113,6 +120,13 @@
       "rel": "Level3/9.pptx",
       "size": 18653107,
       "type": "ppt"
+    },
+    {
+      "path": "sem3/الاحصاء_الاحتمالات/Statistics.html",
+      "name": "امتحانات الإحصاء والاحتمالات.html",
+      "rel": "امتحانات الإحصاء والاحتمالات.html",
+      "size": 79061,
+      "type": "exam"
     }
   ],
   "jabr_khati": [
@@ -150,6 +164,13 @@
       "rel": "voice/الجبر الخطي. الباب الثاني.m4a",
       "size": 17298271,
       "type": "audio"
+    },
+    {
+      "path": "sem3/الجبر_الخطي/linear_algebra.html",
+      "name": "امتحانات الجبر الخطي.html",
+      "rel": "امتحانات الجبر الخطي.html",
+      "size": 97870,
+      "type": "exam"
     }
   ],
   "hasban2": [
@@ -173,6 +194,13 @@
       "rel": "كورس حسبان2 دمحمد إسحق-1_251127_024507.pdf",
       "size": 240352,
       "type": "pdf"
+    },
+    {
+      "path": "sem3/الحسبان/Calculation.html",
+      "name": "امتحانات الحسبان 2.html",
+      "rel": "امتحانات الحسبان 2.html",
+      "size": 102443,
+      "type": "exam"
     }
   ],
   "tahlil1": [
@@ -364,6 +392,13 @@
       "rel": "8/Record 2.m4a",
       "size": 3298129,
       "type": "audio"
+    },
+    {
+      "path": "sem3/تحليل_تصميم_النظم/analysis.html",
+      "name": "امتحانات تحليل وتصميم النظم 1.html",
+      "rel": "امتحانات تحليل وتصميم النظم 1.html",
+      "size": 116501,
+      "type": "exam"
     }
   ],
   "mabadi": [
@@ -464,6 +499,13 @@
       "rel": "تنزيل_copy.pdf",
       "size": 141601,
       "type": "pdf"
+    },
+    {
+      "path": "sem3/مبادئ_تقنية_معلومات/Technical_principles.html",
+      "name": "امتحانات مبادئ تقنية المعلومات.html",
+      "rel": "امتحانات مبادئ تقنية المعلومات.html",
+      "size": 111236,
+      "type": "exam"
     }
   ],
   "maharat": [
@@ -578,6 +620,13 @@
       "rel": "Voice/Audio7_.ogg",
       "size": 2522182,
       "type": "audio"
+    },
+    {
+      "path": "sem3/مهارات_اتصال/skills.html",
+      "name": "امتحانات مهارات الاتصال.html",
+      "rel": "امتحانات مهارات الاتصال.html",
+      "size": 113519,
+      "type": "exam"
     }
   ],
   "buhooth": [
