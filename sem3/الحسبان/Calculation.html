@@ -1,0 +1,689 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<title>امتحانات حسبان 2</title>
+<meta name="claude:search" content="امتحانات تدريبية تفاعلية بالعربية في حسبان 2 (التفاضل والتكامل): المشتقات العليا والجزئية، التكامل بالتعويض والتجزئة، الدوال الزائدية والعكسية، الكسور الجزئية، وامتحان نهائي شامل. 6 نماذج لكل جزء وامتحان عشوائي بأرقام جديدة، مع تصحيح تلقائي للدوال وخطوات الحل. Interactive Arabic calculus 2 practice exams: derivatives, integration, partial fractions.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alexandria:wght@500;700&family=IBM+Plex+Sans+Arabic:wght@400;600&family=JetBrains+Mono:wght@400;600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#15131c);--ink:light-dark(#171a2b,#eceef8);--mut:light-dark(#596080,#a6acc8);--blue:light-dark(#43307a,#35265f);--link:light-dark(#43307a,#c3b3ff);--soft:light-dark(#f2effb,#282338);--line:light-dark(#cfc6ea,#4a4266);--cta:light-dark(#1558a6,#8fc3ff);--red:light-dark(#c8371b,#ff8a6b);--redbg:light-dark(#fff0eb,#3a221b);--ok:light-dark(#0b7a45,#5fd79a);--okbg:light-dark(#e6f7ee,#16342a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 "IBM Plex Sans Arabic",Tahoma,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Alexandria,Tahoma,sans-serif;line-height:1.25;margin:0}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer;min-height:44px}
+:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+code,pre,.mono{font-family:"JetBrains Mono",Consolas,monospace;font-size:14.5px}
+code{direction:ltr;unicode-bidi:isolate;background:var(--soft);border-radius:4px;padding:1px 5px;overflow-wrap:anywhere}
+pre{direction:ltr;text-align:left;overflow-x:auto;margin:10px 0;padding:14px;background:var(--soft);border-radius:8px;line-height:1.75;white-space:pre}
+.w{max-width:860px;margin:auto;padding-inline:16px}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>
+header{background:var(--blue);color:#fff;padding-top:24px;overflow:hidden}
+header svg{display:block;width:100%;height:clamp(110px,28vw,170px)}
+.fr{display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;line-height:1.35;margin:0 3px;font-size:.94em}
+.fr>span:first-child{border-bottom:1.5px solid currentColor;padding:0 4px 1px}.fr>span:last-child{padding:1px 4px 0}
+sup,sub{font-size:.74em;line-height:0}sup sup{font-size:.85em}sup .fr{font-size:.9em}
+.big-ex{font-family:"JetBrains Mono",Consolas,monospace;font-size:18px;line-height:2;padding:8px 14px;background:var(--soft);border-radius:8px}
+.int{display:inline-flex;align-items:center;vertical-align:middle;margin-right:6px}.int b{font:400 34px/1 "Times New Roman",serif}.int span{display:flex;flex-direction:column;justify-content:space-between;height:46px;font-size:13px;line-height:1.2}
+.exr{direction:ltr;display:flex;align-items:center;gap:8px;font-family:"JetBrains Mono",Consolas,monospace}.exr input{flex:1;direction:ltr;text-align:left;font-family:inherit}
+.keys{direction:ltr;display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}.keys button{min-width:44px;border:1.5px solid var(--line);border-radius:8px;background:var(--soft);font:15px "JetBrains Mono",monospace;padding:0 9px}
+.vis{direction:ltr;display:flex;flex-wrap:wrap;gap:12px 22px;align-items:center;margin:10px 0;overflow-x:auto}
+.mw{display:inline-flex;align-items:center;gap:8px;font-family:"JetBrains Mono",Consolas,monospace;font-size:16px}
+.mx{display:inline-grid;gap:4px 14px;padding:5px 12px;text-align:center;font-family:"JetBrains Mono",Consolas,monospace;font-size:16px;color:inherit;border-inline:2.5px solid currentColor}
+.mx.r{border-radius:16px}.mx.n{border-color:transparent}
+.mx .vb{border-left:1.5px dashed var(--mut);padding-left:12px}
+.mx input{width:3.7em;padding:7px 2px;text-align:center;direction:ltr}
+.mw>bdi,.mw>span:first-child:not(.mx){white-space:nowrap}
+code{display:inline-block;max-width:100%;line-height:1.5}
+.vis pre{margin:0;padding:10px 16px;flex:0 1 auto}
+.fig{display:block;width:100%;max-width:340px;margin:6px auto 12px;direction:ltr}
+.tw{overflow-x:auto;margin:10px 0}
+table{border-collapse:collapse;width:100%;font-size:16px}
+td,th{border:1px solid var(--line);padding:7px 5px;text-align:center}
+tr:first-child td{background:var(--soft);font-weight:600}
+td input{width:3.9em;padding:6px 2px;text-align:center;direction:ltr}
+.part{display:grid;grid-template-columns:minmax(0,1fr) 8em;gap:10px;align-items:center;margin-bottom:8px}
+.part input,.numin{direction:ltr;text-align:center}
+.numin{max-width:14em}
+.lines.steps{direction:rtl;font:inherit}.lines.steps button{white-space:normal;text-align:start;width:100%}.lines.steps>div{width:auto}
+details.law{margin-top:14px;border:1.5px solid var(--line);border-radius:10px;padding:0 14px}
+.law summary{padding:10px 0;font-weight:600;color:var(--link);cursor:pointer}
+.law dl{margin:0 0 12px;display:grid;gap:8px}.law dt{font-weight:600;font-size:15px}.law dd{margin:0}
+header h1{font-size:clamp(30px,7vw,44px)}
+header p{margin:6px 0 18px;max-width:60ch}
+.tabs{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}
+.tabs button{flex:none;border:0;background:none;color:#fff;padding:8px 14px;border-radius:10px 10px 0 0;font-weight:600}
+.tabs button[aria-selected=true]{background:var(--bg);color:var(--link)}
+</style>
+<header><div class="w"><h1>امتحانات حسبان 2</h1>
+<p>6 نماذج لكل جزء، وامتحان عشوائي بأرقام جديدة في كل مرة، مع خطوات الحل.</p></div>
+<svg viewBox="0 0 400 130" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><path d="M110 130V73C150 34 190 26 230 52C252 66 266 72 285 66V130Z" fill="#ffc9a8"/><path d="M-60 120C10 125 60 118 110 73C150 34 190 26 230 52C290 92 330 60 470 -10" fill="none" stroke="#fff" stroke-width="4"/><path d="M110 73V130M285 66V130" stroke="#fff" stroke-width="2" stroke-dasharray="5 5"/><text x="198" y="104" text-anchor="middle" font-size="27" font-family="Times New Roman,serif" font-style="italic" fill="#43307a" direction="ltr">∫ f(x) dx</text></svg><div class="w">
+<div class="tabs" role="tablist" id="tabs"></div></div></header>
+<style>
+.head{padding-block:22px 6px}
+.head h2{font-size:26px}.head p{margin:4px 0 14px;color:var(--mut)}
+.forms button:last-child{grid-column:span 2}
+.forms{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}
+.forms button{border:1.5px solid var(--line);background:none;border-radius:8px;padding:6px 2px;line-height:1.3;font-size:15px}
+.forms small{display:block;font-size:13px;color:var(--mut)}
+.forms [aria-pressed=true]{background:var(--soft);border-color:var(--link);color:var(--link);font-weight:600}
+.big{border:0;border-radius:10px;background:var(--cta);color:light-dark(#fff,#06203d);font-weight:600;padding:10px 20px}
+.alt{border:1.5px solid var(--link);border-radius:10px;background:none;color:var(--link);font-weight:600;padding:9px 18px}
+.score{display:flex;flex-wrap:wrap;gap:12px 22px;align-items:center;margin-top:20px;padding:18px;background:var(--redbg);border-radius:12px}
+.score b{font:700 34px/1.5 Alexandria,sans-serif;color:var(--red);border:4px solid var(--red);border-radius:52% 48% 55% 45%/50% 56% 44% 50%;padding:8px 22px;transform:rotate(-4deg);direction:ltr}
+.score p{margin:0;flex:1 1 220px}
+.score div{display:flex;flex-wrap:wrap;gap:8px}
+</style>
+<main class="w">
+<section class="head"><h2 id="title"></h2><p id="info"></p><div class="forms" id="forms"></div>
+<details class="law"><summary>ورقة القوانين</summary><dl id="law"></dl></details>
+<div class="score" id="score" hidden></div></section>
+<style>
+.g{margin-top:30px}
+.g>h3{font-size:20px;color:var(--link);border-bottom:2px solid var(--link);padding-bottom:8px;display:flex;justify-content:space-between;gap:10px}
+.g>h3 span{font-size:15px;font-weight:500;flex:none}
+.q{padding:18px 0;border-bottom:1px solid var(--line)}
+.q>p{margin:0 0 10px}
+.q>p>b{color:var(--link)}
+.opts{display:grid;gap:8px}
+.opts.two{grid-template-columns:1fr 1fr}
+.opts button{text-align:start;border:1.5px solid var(--line);background:none;border-radius:8px;padding:9px 14px}
+.opts [aria-pressed=true]{border-color:var(--link);background:var(--soft);box-shadow:inset 0 0 0 1px var(--link)}
+.opts .good{border-color:var(--ok)!important;background:var(--okbg)!important;box-shadow:none}
+.opts .bad{border-color:var(--red)!important;background:var(--redbg)!important;box-shadow:none}
+input,textarea,select{font-size:16px;border:1.5px solid var(--line);border-radius:8px;background:var(--bg);padding:9px 12px;width:100%}
+textarea{display:block;resize:vertical;line-height:1.7}
+textarea.mono{direction:ltr;text-align:left;font-size:16px}
+pre input{display:inline-block;width:7em;padding:3px 8px;font:600 16px "JetBrains Mono",monospace;border-color:var(--link);text-align:left}
+input.good{border-color:var(--ok)}input.bad{border-color:var(--red)}
+.lines{direction:ltr;overflow-x:auto;background:var(--soft);border-radius:8px;padding:6px}
+.lines>div{width:max-content;min-width:100%;display:grid}
+.lines button{display:flex;gap:12px;text-align:left;border:0;background:none;border-radius:6px;padding:4px 8px;white-space:pre;align-items:center;min-height:44px}
+.lines i{font-style:normal;color:var(--mut);width:1.6em;flex:none;text-align:center}
+.lines [aria-pressed=true]{background:light-dark(#d9cff5,#4b3f75)}
+.lines .good{background:var(--okbg)!important;color:var(--ok)}.lines .bad{background:var(--redbg)!important;color:var(--red)}
+.lines [data-used=true] i{color:#fff;background:light-dark(#43307a,#7560b8);border-radius:50%;line-height:1.6em}
+.pair{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);gap:8px;align-items:center;margin-bottom:8px}
+.fb{margin-top:12px;border-radius:8px;padding:10px 14px;background:var(--redbg)}
+.fb.good{background:var(--okbg)}.fb.self{background:var(--soft)}
+.fb p{margin:0 0 4px}.fb pre{background:var(--bg)}
+.marks{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.marks button{border:1.5px solid var(--red);background:none;color:var(--red);border-radius:50%;width:44px;font-weight:600;padding:0}
+.marks [aria-pressed=true]{background:var(--red);color:light-dark(#fff,#2a0d05)}
+.hint{color:var(--mut);font-size:15px;margin:6px 0 0}
+.fb ul{margin:4px 0;padding-inline-start:22px}
+.bar{position:sticky;bottom:0;background:var(--bg);border-top:1px solid var(--line);padding-block:10px max(10px,env(safe-area-inset-bottom,0px));margin-top:24px;z-index:2}
+.bar .w{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.bar span{flex:1 1 90px;color:var(--mut);font-size:15px}
+footer{padding:22px 0 40px;color:var(--mut);font-size:15px}
+@media(max-width:420px){.bar span{flex-basis:100%}.bar button{flex:1}}
+</style>
+<div id="exam"></div></main>
+<div class="bar"><div class="w"><span id="count" aria-live="polite"></span><button class="alt" id="change">غيّر الامتحان</button><button class="big" id="submit">صحّح الامتحان</button></div></div>
+<footer class="w">أسئلة تدريبية مبنية على مذكرة المقرر وليست امتحانات رسمية. تُقبل أي صورة مكافئة للدالة، ولا يشترط كتابة c.</footer>
+<script>
+{
+const BANK=[{"mcq": [
+{"t": "mcq", "q": "المشتقة الثانية للدالة هي:", "o": ["مشتقة المشتقة الأولى", "مربع المشتقة الأولى", "ضعف المشتقة الأولى", "تكامل المشتقة الأولى"]}, 
+{"t": "mcq", "q": "عند إيجاد `f_x` للدالة `f(x,y)` نعتبر y:", "o": ["ثابتاً", "متغيراً", "صفراً", "دالة في x"]}, 
+{"t": "mcq", "q": "السرعة هي:", "o": ["المشتقة الأولى للمسافة", "المشتقة الثانية للمسافة", "تكامل المسافة", "مشتقة العجلة"]}, 
+{"t": "mcq", "q": "العجلة هي:", "o": ["المشتقة الثانية للمسافة", "المشتقة الأولى للمسافة", "المشتقة الثالثة للمسافة", "تكامل السرعة"]}, 
+{"t": "mcq", "q": "في المقرر، الرمز U يساوي:", "o": ["`f_x + f_y`", "`f_x - f_y`", "`f_{xx} + f_{yy}`", "`f_x × f_y`"]}, 
+{"t": "mcq", "q": "مشتقة `sin(x)` هي:", "o": ["`cos(x)`", "`-cos(x)`", "`-sin(x)`", "`sec(x)`"]}, 
+{"t": "mcq", "q": "مشتقة `ln(cos(x))` هي:", "o": ["`-tan(x)`", "`tan(x)`", "`sec(x)`", "`-cot(x)`"]}, 
+{"t": "mcq", "q": "المشتقة الثالثة لكثيرة حدود من الدرجة الثانية هي:", "o": ["صفر", "عدد ثابت غير صفري", "دالة خطية في x", "نفس الدالة الأصلية"]}, 
+{"t": "mcq", "q": "الرمز `f_{xy}` يعني:", "o": ["نشتق بالنسبة إلى x ثم y", "نشتق بالنسبة إلى x مرتين", "نضرب f في x وفي y", "نشتق بالنسبة إلى y مرتين"]}, 
+{"t": "mcq", "q": "مشتقة `e^{u}` بالنسبة إلى x هي:", "o": ["`u' × e^{u}`", "`e^{u}`", "`u × e^{u-1}`", "`e^{u'}`"]}, 
+{"t": "mcq", "q": "مشتقة خارج القسمة `u ÷ v` مقامها:", "o": ["`v^2`", "`v`", "`2v`", "`u^2`"]}, 
+{"t": "mcq", "q": "وحدة العجلة إذا كانت المسافة بالمتر والزمن بالثانية هي:", "o": ["متر ÷ ثانية تربيع", "متر ÷ ثانية", "متر × ثانية", "ثانية ÷ متر"]}], "tf": [
+{"t": "tf", "q": "`f_{xy} = f_{yx}` للدوال المستخدمة في المقرر.", "a": true}, 
+{"t": "tf", "q": "مشتقة العدد الثابت تساوي 1.", "a": false, "x": "تساوي صفراً."}, 
+{"t": "tf", "q": "مشتقة `cos(x)` هي `-sin(x)`.", "a": true}, 
+{"t": "tf", "q": "المشتقة الثانية للدالة `x^3` هي `3x^2`.", "a": false, "x": "هذه الأولى، والثانية `6x`."}, 
+{"t": "tf", "q": "المشتقة الرابعة للدالة `sin(x)` هي `sin(x)`.", "a": true}, 
+{"t": "tf", "q": "عند إيجاد `f_y` للدالة `3x^2` نحصل على `6x`.", "a": false, "x": "لا يوجد y فالناتج صفر."}, 
+{"t": "tf", "q": "نحصل على العجلة باشتقاق السرعة بالنسبة إلى الزمن.", "a": true}, 
+{"t": "tf", "q": "مشتقة حاصل ضرب دالتين هي حاصل ضرب مشتقتيهما.", "a": false, "x": "`(uv)' = uv' + vu'`"}, 
+{"t": "tf", "q": "المشتقة الثالثة للدالة `2x^3` هي 12.", "a": true}, 
+{"t": "tf", "q": "مشتقة `ln(x)` هي `e^x`.", "a": false, "x": "هي `1/x`."}, 
+{"t": "tf", "q": "إذا كانت `f = xy^2` فإن `f_x = y^2`.", "a": true}, 
+{"t": "tf", "q": "السرعة عند `t = 0` تساوي صفراً دائماً.", "a": false, "x": "نعوض بالصفر في دالة السرعة وقد يكون الناتج غير صفري."}, 
+{"t": "tf", "q": "كل مشتقات `e^x` تساوي `e^x`.", "a": true}, 
+{"t": "tf", "q": "مشتقة `sin(2x^2+5)` هي `cos(2x^2+5)`.", "a": false, "x": "نضرب في مشتقة الزاوية `4x`."}, 
+{"t": "tf", "q": "مشتقة `tan(x)` هي `sec^2(x)`.", "a": true}, 
+{"t": "tf", "q": "الدالة `f(x,y)` لها مشتقة جزئية ثانية واحدة فقط.", "a": false, "x": "لها `f_{xx}` و `f_{yy}` و `f_{xy}` و `f_{yx}`."}, 
+{"t": "tf", "q": "إذا كانت السرعة ثابتة فإن العجلة تساوي صفراً.", "a": true}, 
+{"t": "tf", "q": "المشتقة الثانية للدالة `e^{3x}` هي `3e^{3x}`.", "a": false, "x": "هي `9e^{3x}`."}], "fill": [
+{"t": "fill", "q": "مشتقة المسافة بالنسبة إلى الزمن تسمى ___", "a": ["السرعة", "سرعة", "velocity"]}, 
+{"t": "fill", "q": "مشتقة السرعة بالنسبة إلى الزمن تسمى ___", "a": ["العجلة", "عجلة", "التسارع", "تسارع"]}, 
+{"t": "fill", "q": "اشتقاق دالة في متغيرين بالنسبة لأحدهما مع تثبيت الآخر يسمى الاشتقاق ___", "a": ["الجزئي", "جزئي"]}, 
+{"t": "fill", "q": "المشتقات من الثانية فما فوق تسمى المشتقات ___", "a": ["العليا", "عليا"]}, 
+{"t": "fill", "q": "المشتقة الرابعة للدالة `x^3` تساوي ___", "a": ["0", "صفر"]}, 
+{"t": "fill", "q": "المشتقة الثانية للدالة `5x^2` تساوي ___", "a": ["10", "عشرة"]}], "match": [
+{"t": "match", "q": "صِل كل دالة بمشتقتها الأولى:", "p": [["`sin(x)`", "cos(x)"], ["`cos(x)`", "-sin(x)"], ["`tan(x)`", "sec²(x)"], ["`ln(x)`", "1/x"]]}, 
+{"t": "match", "q": "إذا كانت `f = x^2y^3` صِل كل مشتقة بقيمتها:", "p": [["`f_x`", "2xy³"], ["`f_y`", "3x²y²"], ["`f_{xx}`", "2y³"], ["`f_{xy}`", "6xy²"]]}, 
+{"t": "match", "q": "صِل كل رمز بمعناه:", "p": [["`f_{xx}`", "الاشتقاق مرتين بالنسبة إلى x"], ["`f_{yy}`", "الاشتقاق مرتين بالنسبة إلى y"], ["U", "مجموع المشتقتين الجزئيتين الأوليين"], ["`y'''`", "المشتقة الثالثة"]]}], "order": [
+{"t": "order", "q": "رتّب خطوات إيجاد العجلة عند زمن معين من دالة المسافة:", "l": ["كتابة دالة المسافة S", "اشتقاق S لنحصل على السرعة", "اشتقاق السرعة لنحصل على العجلة", "التعويض بالزمن المعطى"]}, 
+{"t": "order", "q": "رتّب مشتقات الدالة `x^4` من الأولى إلى الخامسة:", "l": ["`4x^3`", "`12x^2`", "`24x`", "`24`", "`0`"]}, 
+{"t": "order", "q": "رتّب خطوات إيجاد `f_{xy}`:", "l": ["كتابة الدالة `f(x,y)`", "تثبيت y والاشتقاق بالنسبة إلى x", "تبسيط `f_x`", "تثبيت x والاشتقاق بالنسبة إلى y"]}], "short": [
+{"t": "short", "q": "ما الفرق بين الاشتقاق العادي والاشتقاق الجزئي؟", "s": ["العادي: لدالة في متغير واحد.", "الجزئي: لدالة في أكثر من متغير، نشتق بالنسبة لمتغير ونعتبر البقية ثوابت."]}, 
+{"t": "short", "q": "عرّف السرعة والعجلة بدلالة المشتقات.", "s": ["السرعة: `v = dS/dt` وهي المشتقة الأولى للمسافة.", "العجلة: `a = dv/dt` وهي المشتقة الثانية للمسافة."]}, 
+{"t": "short", "q": "اكتب قاعدتي اشتقاق حاصل الضرب وخارج القسمة.", "s": ["`(uv)' = uv' + vu'`", "`(u ÷ v)' = (vu' - uv') ÷ v^2`"]}, 
+{"t": "short", "q": "ما المقصود بالمشتقات العليا؟ أعط مثالاً.", "s": ["تكرار الاشتقاق أكثر من مرة: `y'' ، y''' ، ...`", "مثال: `y = x^3` إذن `y' = 3x^2 ، y'' = 6x ، y''' = 6`"]}, 
+{"t": "short", "q": "كيف نشتق الدالة `sin(u)` حيث u دالة في x؟", "s": ["`cos(u) × u'` أي نشتق الدالة الخارجية ثم نضرب في مشتقة الزاوية."]}, 
+{"t": "short", "q": "كيف نستفيد من `f_{xy} = f_{yx}` في مراجعة الحل؟", "s": ["نحسب المشتقة المختلطة بالترتيبين، فإذا اختلف الناتجان فهناك خطأ في إحدى الخطوات."]}]}, {"mcq": [
+{"t": "mcq", "q": "التكامل هو العملية العكسية لـ:", "o": ["التفاضل", "الضرب", "الجذر", "القسمة"]}, 
+{"t": "mcq", "q": "قانون `∫u^{n}du` لا يستخدم عندما:", "o": ["`n = -1`", "`n = 0`", "`n = 1`", "`n = 2`"]}, 
+{"t": "mcq", "q": "`∫«1//x»dx` يساوي:", "o": ["`ln|x| + c`", "`x^{-2} + c`", "`-«1//x^2» + c`", "`e^x + c`"]}, 
+{"t": "mcq", "q": "`∫sin(x)dx` يساوي:", "o": ["`-cos(x) + c`", "`cos(x) + c`", "`sin(x) + c`", "`-sin(x) + c`"]}, 
+{"t": "mcq", "q": "نضيف الثابت c في:", "o": ["التكامل غير المحدد", "التكامل المحدد", "التفاضل", "المشتقات العليا"]}, 
+{"t": "mcq", "q": "`∫sec^2(x)dx` يساوي:", "o": ["`tan(x) + c`", "`sec(x) + c`", "`cot(x) + c`", "`2sec(x) + c`"]}, 
+{"t": "mcq", "q": "`∫e^x dx` يساوي:", "o": ["`e^x + c`", "`xe^{x-1} + c`", "`ln(x) + c`", "`«e^x//x» + c`"]}, 
+{"t": "mcq", "q": "في التكامل المحدد من a إلى b نحسب:", "o": ["`F(b) - F(a)`", "`F(a) - F(b)`", "`F(a) + F(b)`", "`F(a) × F(b)`"]}, 
+{"t": "mcq", "q": "`∫csc(x)cot(x)dx` يساوي:", "o": ["`-csc(x) + c`", "`-cot(x) + c`", "`csc(x) + c`", "`sec(x) + c`"], "x": "المذكرة كتبت `-cot(x)` في القانون 12، وللتأكد: مشتقة `-csc(x)` هي `csc(x)cot(x)`."}, 
+{"t": "mcq", "q": "`∫tan(x)dx` يساوي:", "o": ["`-ln|cos(x)| + c`", "`ln|cos(x)| + c`", "`sec^2(x) + c`", "`ln|sin(x)| + c`"]}, 
+{"t": "mcq", "q": "في التكامل بالتعويض إذا كان `u = 2x + 3` فإن dx يساوي:", "o": ["`du ÷ 2`", "`2du`", "`du`", "`du ÷ 3`"]}, 
+{"t": "mcq", "q": "`∫a^u du` يساوي:", "o": ["`«a^u//ln(a)» + c`", "`a^u ln(a) + c`", "`a^u + c`", "`«a^{u+1}//u+1» + c`"]}], "tf": [
+{"t": "tf", "q": "`∫cos(x)dx = sin(x) + c`", "a": true}, 
+{"t": "tf", "q": "`∫ln(x)dx = «1//x» + c`", "a": false, "x": "`1/x` هي مشتقة `ln(x)`، أما التكامل فهو `x ln(x) - x + c`."}, 
+{"t": "tf", "q": "`∫5dx = 5x + c`", "a": true}, 
+{"t": "tf", "q": "ناتج التكامل المحدد يحتوي على الثابت c.", "a": false}, 
+{"t": "tf", "q": "يمكن التأكد من التكامل باشتقاق الناتج.", "a": true}, 
+{"t": "tf", "q": "`∫x^{-1}dx = «x^0//0»`", "a": false, "x": "الناتج `ln|x| + c`."}, 
+{"t": "tf", "q": "إذا بدلنا حدي التكامل المحدد تتغير إشارة الناتج.", "a": true}, 
+{"t": "tf", "q": "تكامل حاصل ضرب دالتين يساوي حاصل ضرب تكامليهما.", "a": false}, 
+{"t": "tf", "q": "`√x` تكتب `x^{1/2}` قبل التكامل.", "a": true}, 
+{"t": "tf", "q": "`∫e^{sin(x)}dx = «e^{sin(x)}//cos(x)» + c`", "a": false, "x": "لا يجوز القسمة على مشتقة الأس إذا لم تكن عدداً ثابتاً."}, 
+{"t": "tf", "q": "`∫cot(x)dx = ln|sin(x)| + c`", "a": true}, 
+{"t": "tf", "q": "`∫csc^2(x)dx = cot(x) + c`", "a": false, "x": "الناتج سالب: `-cot(x) + c`."}, 
+{"t": "tf", "q": "`∫` من a إلى a لأي دالة يساوي صفراً.", "a": true}, 
+{"t": "tf", "q": "`∫sin(3x)dx = -cos(3x) + c`", "a": false, "x": "ينقص الضرب في `1/3`."}, 
+{"t": "tf", "q": "`∫e^{2x}dx = «1//2»e^{2x} + c`", "a": true}, 
+{"t": "tf", "q": "في التعويض نترك x و u معاً في التكامل النهائي.", "a": false}, 
+{"t": "tf", "q": "`∫sec(x)tan(x)dx = sec(x) + c`", "a": true}, 
+{"t": "tf", "q": "`∫(x^2 + 1)^2 dx = «(x^2+1)^3//3» + c`", "a": false, "x": "مشتقة ما بداخل القوس `2x` غير موجودة."}], "fill": [
+{"t": "fill", "q": "الثابت c الذي نضيفه يسمى ثابت ___", "a": ["التكامل", "تكامل"]}, 
+{"t": "fill", "q": "التكامل الذي له حد أعلى وحد أدنى يسمى التكامل ___", "a": ["المحدد", "محدد"]}, 
+{"t": "fill", "q": "طريقة استبدال جزء من الدالة بالمتغير u تسمى التكامل ب___", "a": ["التعويض", "بالتعويض"]}, 
+{"t": "fill", "q": "`∫2x dx` من 0 إلى 3 يساوي ___", "a": ["9", "تسعة"]}, 
+{"t": "fill", "q": "التكامل الذي ليس له حدود يسمى التكامل ___ المحدد", "a": ["غير", "الغير"]}, 
+{"t": "fill", "q": "قانون القوى: نزيد الأس بمقدار ___ ثم نقسم على الأس الجديد", "a": ["1", "واحد", "واحداً"]}], "match": [
+{"t": "match", "q": "صِل كل دالة بتكاملها:", "p": [["`cos(x)`", "sin(x)"], ["`sin(x)`", "-cos(x)"], ["`sec^2(x)`", "tan(x)"], ["`1/x`", "ln|x|"]]}, 
+{"t": "match", "q": "صِل كل دالة بتكاملها:", "p": [["`tan(x)`", "-ln|cos(x)|"], ["`cot(x)`", "ln|sin(x)|"], ["`sec(x)`", "ln|sec(x)+tan(x)|"], ["`csc^2(x)`", "-cot(x)"]]}, 
+{"t": "match", "q": "صِل كل تكامل بالتعويض المناسب:", "p": [["`∫(x^2-3x)^8(2x-3)dx`", "u = x² - 3x"], ["`∫sin(x)cos(x)dx`", "u = sin(x)"], ["`∫cos(4x-1)dx`", "u = 4x - 1"], ["`∫2xe^{x^2}dx`", "u = x²"]]}], "order": [
+{"t": "order", "q": "رتّب خطوات التكامل بالتعويض:", "l": ["اختيار u", "إيجاد du", "كتابة التكامل كله بدلالة u", "إجراء التكامل", "إرجاع u إلى x وإضافة c"]}, 
+{"t": "order", "q": "رتّب خطوات التكامل المحدد:", "l": ["إيجاد الدالة الأصلية F", "التعويض بالحد الأعلى", "التعويض بالحد الأدنى", "طرح الثاني من الأول"]}, 
+{"t": "order", "q": "رتّب خطوات `∫√x dx`:", "l": ["كتابة الجذر على الصورة `x^{1/2}`", "إضافة 1 إلى الأس ليصبح `3/2`", "القسمة على `3/2`", "الناتج `«2//3»x^{3/2} + c`"]}], "short": [
+{"t": "short", "q": "ما الفرق بين التكامل المحدد وغير المحدد؟", "s": ["غير المحدد: بدون حدود وناتجه دالة + c.", "المحدد: له حدان وناتجه قيمة `F(b) - F(a)`."]}, 
+{"t": "short", "q": "متى نستخدم التكامل بالتعويض؟", "s": ["عندما يحتوي التكامل على دالة ومشتقتها (أو مضاعف ثابت لمشتقتها)."]}, 
+{"t": "short", "q": "اكتب قانون تكامل القوى وشرطه.", "s": ["`∫u^{n}du = «u^{n+1}//n+1» + c` بشرط `n ≠ -1`", "وعندما `n = -1` الناتج `ln|u| + c`"]}, 
+{"t": "short", "q": "كيف نثبت أن `∫tan(x)dx = -ln|cos(x)| + c`؟", "s": ["نكتب `tan(x) = sin(x)/cos(x)` ونضع `u = cos(x)` فيكون `du = -sin(x)dx`", "يصبح التكامل `-∫«du//u» = -ln|u| + c`"]}, 
+{"t": "short", "q": "لماذا نضيف ثابت التكامل c؟", "s": ["لأن مشتقة أي ثابت تساوي صفراً، فتوجد دوال كثيرة لها المشتقة نفسها."]}, 
+{"t": "short", "q": "لماذا لا يصح `∫e^{x^2}dx = «e^{x^2}//2x» + c`؟", "s": ["لأن القسمة على `2x` لا تجوز فهي متغيرة وليست ثابتاً.", "وباشتقاق الناتج لا نحصل على `e^{x^2}`."]}]}, {"mcq": [
+{"t": "mcq", "q": "قانون التكامل بالتجزئة هو:", "o": ["`∫u dv = uv - ∫v du`", "`∫u dv = uv + ∫v du`", "`∫u dv = ∫u × ∫dv`", "`∫u dv = u'v - ∫v du`"]}, 
+{"t": "mcq", "q": "في `∫x sin(x)dx` نختار u:", "o": ["`x`", "`sin(x)`", "`dx`", "`cos(x)`"]}, 
+{"t": "mcq", "q": "في `∫ln(x)dx` نختار:", "o": ["`u = ln(x)` و `dv = dx`", "`u = 1` و `dv = ln(x)dx`", "`u = x` و `dv = ln(x)dx`", "`u = dx` و `dv = x`"]}, 
+{"t": "mcq", "q": "`∫sinh(x)dx` يساوي:", "o": ["`cosh(x) + c`", "`-cosh(x) + c`", "`sinh(x) + c`", "`tanh(x) + c`"]}, 
+{"t": "mcq", "q": "`∫cosh(x)dx` يساوي:", "o": ["`sinh(x) + c`", "`-sinh(x) + c`", "`cosh(x) + c`", "`coth(x) + c`"]}, 
+{"t": "mcq", "q": "`∫sech^2(x)dx` يساوي:", "o": ["`tanh(x) + c`", "`-tanh(x) + c`", "`coth(x) + c`", "`sech(x) + c`"]}, 
+{"t": "mcq", "q": "مشتقة `sin^{-1}(x)` هي:", "o": ["`«1//√(1-x^2)»`", "`«1//1+x^2»`", "`«-1//√(1-x^2)»`", "`cos^{-1}(x)`"]}, 
+{"t": "mcq", "q": "مشتقة `tan^{-1}(x)` هي:", "o": ["`«1//1+x^2»`", "`«1//1-x^2»`", "`«1//√(1+x^2)»`", "`sec^2(x)`"]}, 
+{"t": "mcq", "q": "كم مرة نستخدم التجزئة لحل `∫x^2e^x dx`؟", "o": ["مرتين", "مرة واحدة", "ثلاث مرات", "أربع مرات"]}, 
+{"t": "mcq", "q": "`∫ln(x)dx` يساوي:", "o": ["`x ln(x) - x + c`", "`x ln(x) + x + c`", "`«1//x» + c`", "`«ln(x)//x» + c`"]}, 
+{"t": "mcq", "q": "`∫sech(x)tanh(x)dx` يساوي:", "o": ["`-sech(x) + c`", "`sech(x) + c`", "`tanh(x) + c`", "`-tanh(x) + c`"]}, 
+{"t": "mcq", "q": "`∫x^2e^x dx` يساوي:", "o": ["`e^x(x^2 - 2x + 2) + c`", "`e^x(x^2 - 2x - 2) + c`", "`e^x(x^2 + 2x + 2) + c`", "`«x^3//3»e^x + c`"], "x": "المذكرة كتبت `-2e^x` في الحد الأخير، والصحيح `+2e^x`."}], "tf": [
+{"t": "tf", "q": "نستخدم التجزئة لإيجاد `∫sin^{-1}(x)dx`.", "a": true}, 
+{"t": "tf", "q": "في التجزئة نختار دائماً `u = e^x`.", "a": false}, 
+{"t": "tf", "q": "`∫x sin(x)dx = -x cos(x) + sin(x) + c`", "a": true}, 
+{"t": "tf", "q": "`∫sinh(x)dx = -cosh(x) + c`", "a": false, "x": "الإشارة موجبة في الدوال الزائدية."}, 
+{"t": "tf", "q": "`cosh(0) = 1` و `sinh(0) = 0`", "a": true}, 
+{"t": "tf", "q": "`∫csch^2(x)dx = coth(x) + c`", "a": false, "x": "الناتج سالب: `-coth(x) + c`."}, 
+{"t": "tf", "q": "`∫tanh(x)dx = ln(cosh(x)) + c`", "a": true}, 
+{"t": "tf", "q": "`∫x cos(x)dx = x sin(x) + sin(x) + c`", "a": false, "x": "الناتج `x sin(x) + cos(x) + c`."}, 
+{"t": "tf", "q": "إذا كان `dv = e^x dx` فإن `v = e^x`.", "a": true}, 
+{"t": "tf", "q": "`sin^{-1}(x)` هي نفسها `«1//sin(x)»`.", "a": false, "x": "هي الدالة العكسية arcsin."}, 
+{"t": "tf", "q": "`∫tan^{-1}(x)dx = x tan^{-1}(x) - «1//2»ln(1+x^2) + c`", "a": true}, 
+{"t": "tf", "q": "`∫sinh(5x-3)dx = 5cosh(5x-3) + c`", "a": false, "x": "نقسم على 5 ولا نضرب."}, 
+{"t": "tf", "q": "`cosh^2(x) - sinh^2(x) = 1`", "a": true}, 
+{"t": "tf", "q": "`∫x tan(x)dx = -x ln(cos(x)) - tan(x) + c`", "a": false, "x": "تكامل `ln(cos(x))` ليس `-tan(x)`، وهذا التكامل لا يحل بالدوال الأولية."}, 
+{"t": "tf", "q": "مشتقة `sec^{-1}(x)` عندما `x > 1` هي `«1//x√(x^2-1)»`.", "a": true}, 
+{"t": "tf", "q": "في `∫x e^x dx` إذا اخترنا `u = e^x` يصبح التكامل أبسط.", "a": false, "x": "تزيد قوة x فيصبح أصعب."}, 
+{"t": "tf", "q": "`sinh(x) = «e^x - e^{-x}//2»`", "a": true}, 
+{"t": "tf", "q": "مشتقة `cosh(x)` هي `-sinh(x)`.", "a": false}], "fill": [
+{"t": "fill", "q": "طريقة `∫u dv = uv - ∫v du` تسمى التكامل ب___", "a": ["التجزئة", "بالتجزئة", "التجزيء", "الأجزاء"]}, 
+{"t": "fill", "q": "الدوال `sinh` و `cosh` تسمى الدوال ___", "a": ["الزائدية", "زائدية", "القطعية الزائدية"]}, 
+{"t": "fill", "q": "الدالة `sin^{-1}(x)` تسمى أيضاً arc___", "a": ["sin"]}, 
+{"t": "fill", "q": "إذا كان `u = x^2` فإن `du = ` ___ `x dx`", "a": ["2", "اثنان"]}, 
+{"t": "fill", "q": "قيمة `cosh(0)` تساوي ___", "a": ["1", "واحد"]}, 
+{"t": "fill", "q": "الدوال `sin^{-1}` و `tan^{-1}` تسمى الدوال ___", "a": ["العكسية", "عكسية", "المثلثية العكسية"]}], "match": [
+{"t": "match", "q": "صِل كل دالة زائدية بتكاملها:", "p": [["`sinh(x)`", "cosh(x)"], ["`cosh(x)`", "sinh(x)"], ["`sech^2(x)`", "tanh(x)"], ["`csch^2(x)`", "-coth(x)"]]}, 
+{"t": "match", "q": "صِل كل تكامل باختيار u المناسب:", "p": [["`∫x^2e^x dx`", "u = x²"], ["`∫ln(x)dx`", "u = ln(x)"], ["`∫x cos(x)dx`", "u = x"], ["`∫tan^{-1}(x)dx`", "u = arctan(x)"]]}, 
+{"t": "match", "q": "صِل كل دالة بمشتقتها:", "p": [["`sinh(x)`", "cosh(x)"], ["`sin^{-1}(x)`", "1/√(1-x²)"], ["`tan^{-1}(x)`", "1/(1+x²)"], ["`tanh(x)`", "sech²(x)"]]}], "order": [
+{"t": "order", "q": "رتّب خطوات التكامل بالتجزئة:", "l": ["اختيار u و dv", "اشتقاق u لإيجاد du", "تكامل dv لإيجاد v", "التعويض في القانون", "حل التكامل المتبقي وإضافة c"]}, 
+{"t": "order", "q": "رتّب خطوات إيجاد `∫tan^{-1}(x)dx`:", "l": ["نختار `u = tan^{-1}(x)` و `dv = dx`", "نوجد `du = «dx//1+x^2»` و `v = x`", "نطبق القانون: `x tan^{-1}(x) - ∫«x//1+x^2»dx`", "نعوض `w = 1 + x^2` في التكامل المتبقي", "الناتج `x tan^{-1}(x) - «1//2»ln(1+x^2) + c`"]}, 
+{"t": "order", "q": "رتّب خطوات `∫x^2e^x dx`:", "l": ["نختار `u = x^2` و `dv = e^x dx`", "نحصل على `x^2e^x - 2∫xe^x dx`", "نطبق التجزئة مرة ثانية على `∫xe^x dx`", "الناتج `x^2e^x - 2xe^x + 2e^x + c`"]}], "short": [
+{"t": "short", "q": "كيف نختار u و dv في التجزئة؟", "s": ["نختار u الدالة التي تصبح أبسط عند الاشتقاق (اللوغريتم ثم العكسية ثم كثيرة الحدود).", "ونختار dv الجزء الذي يسهل تكامله مثل `e^x` و `sin(x)`."]}, 
+{"t": "short", "q": "اكتب قانون التكامل بالتجزئة ومتى نستخدمه.", "s": ["`∫u dv = uv - ∫v du`", "نستخدمه مع حاصل ضرب دالتين مختلفتين، ومع `ln(x)` والدوال العكسية."]}, 
+{"t": "short", "q": "قارن بين تكامل `sin(x)` وتكامل `sinh(x)`.", "s": ["`∫sin(x)dx = -cos(x) + c` بإشارة سالبة.", "`∫sinh(x)dx = cosh(x) + c` بإشارة موجبة."]}, 
+{"t": "short", "q": "كيف نوجد `∫ln(x)dx`؟", "s": ["`u = ln(x) ، dv = dx ، du = dx/x ، v = x`", "`x ln(x) - ∫x·«1//x»dx = x ln(x) - x + c`"]}, 
+{"t": "short", "q": "عرّف `sinh(x)` و `cosh(x)` بدلالة الدالة الأسية.", "s": ["`sinh(x) = «e^x - e^{-x}//2»`", "`cosh(x) = «e^x + e^{-x}//2»`"]}, 
+{"t": "short", "q": "كيف تتأكد من صحة ناتج التكامل بالتجزئة؟", "s": ["نشتق الناتج، ويجب أن نحصل على الدالة الأصلية داخل التكامل."]}]}, {"mcq": [
+{"t": "mcq", "q": "`∫«dx//√(a^2-x^2)»` يساوي:", "o": ["`sin^{-1}(«x//a») + c`", "`tan^{-1}(«x//a») + c`", "`ln|x+a| + c`", "`sec^{-1}(«x//a») + c`"]}, 
+{"t": "mcq", "q": "`∫«dx//x^2+a^2»` يساوي:", "o": ["`«1//a»tan^{-1}(«x//a») + c`", "`tan^{-1}(«x//a») + c`", "`«1//a»sin^{-1}(«x//a») + c`", "`ln(x^2+a^2) + c`"]}, 
+{"t": "mcq", "q": "`∫«dx//x^2-a^2»` يساوي:", "o": ["`«1//2a»ln|«x-a//x+a»| + c`", "`«1//2a»ln|«x+a//x-a»| + c`", "`«1//a»tan^{-1}(«x//a») + c`", "`ln|x^2-a^2| + c`"]}, 
+{"t": "mcq", "q": "نستخدم القسمة المطولة عندما تكون درجة البسط:", "o": ["أكبر من أو تساوي درجة المقام", "أصغر من درجة المقام", "تساوي صفراً", "تساوي واحداً فقط"]}, 
+{"t": "mcq", "q": "الصورة الصحيحة للكسر `«x-5//(x-2)^2»` هي:", "o": ["`«A//x-2» + «B//(x-2)^2»`", "`«A//x-2» + «B//x-2»`", "`«A//(x-2)^2»`", "`«A//x-2» + «B//x+2»`"]}, 
+{"t": "mcq", "q": "إذا كان في المقام عامل تربيعي لا يتحلل فإن بسطه يكون:", "o": ["`Bx + C`", "`B`", "`Bx^2`", "صفر"]}, 
+{"t": "mcq", "q": "`∫«A//x-a»dx` يساوي:", "o": ["`A ln|x-a| + c`", "`«-A//x-a» + c`", "`A(x-a)^2 + c`", "`«A//(x-a)^2» + c`"]}, 
+{"t": "mcq", "q": "`∫«B//(x-a)^2»dx` يساوي:", "o": ["`«-B//x-a» + c`", "`B ln|x-a| + c`", "`«B//x-a» + c`", "`«-B//(x-a)^3» + c`"]}, 
+{"t": "mcq", "q": "`∫«dx//x√(x^2-a^2)»` يساوي:", "o": ["`«1//a»sec^{-1}(«x//a») + c`", "`«1//a»tan^{-1}(«x//a») + c`", "`sin^{-1}(«x//a») + c`", "`ln|x^2-a^2| + c`"]}, 
+{"t": "mcq", "q": "أول خطوة في الكسور الجزئية عندما تكون درجة البسط أصغر هي:", "o": ["تحليل المقام", "القسمة المطولة", "اشتقاق البسط", "تربيع المقام"]}, 
+{"t": "mcq", "q": "تحليل `x^2 - 3x + 2` هو:", "o": ["`(x-1)(x-2)`", "`(x+1)(x+2)`", "`(x-1)(x+2)`", "`(x-3)(x+2)`"]}, 
+{"t": "mcq", "q": "`∫√(a^2-x^2)dx` يحتوي ناتجه على:", "o": ["`«a^2//2»sin^{-1}(«x//a»)`", "`«a^2//2»tan^{-1}(«x//a»)`", "`«1//a»sec^{-1}(«x//a»)`", "`«a^2//2»ln|x-a|`"]}], "tf": [
+{"t": "tf", "q": "`x^2 + 3` لا يمكن تحليله إلى عوامل حقيقية.", "a": true}, 
+{"t": "tf", "q": "`∫«dx//x^2+9» = tan^{-1}(«x//3») + c`", "a": false, "x": "ينقص الضرب في `1/3`."}, 
+{"t": "tf", "q": "`∫«dx//√(4-x^2)» = sin^{-1}(«x//2») + c`", "a": true}, 
+{"t": "tf", "q": "الكسر `«2x^2+5x-4//x^2-3x+2»` نحله مباشرة بدون قسمة مطولة.", "a": false, "x": "درجة البسط تساوي درجة المقام فنقسم أولاً."}, 
+{"t": "tf", "q": "في الكسور الجزئية نوجد A و B بمساواة المعاملات.", "a": true}, 
+{"t": "tf", "q": "`∫«dx//(x-2)^2» = ln|(x-2)^2| + c`", "a": false, "x": "الناتج `-1/(x-2) + c`."}, 
+{"t": "tf", "q": "`x^2 - 4x + 4 = (x-2)^2`", "a": true}, 
+{"t": "tf", "q": "العامل المكرر `(x-a)^2` نكتب له كسراً واحداً فقط.", "a": false, "x": "نكتب كسرين: `A/(x-a)` و `B/(x-a)^2`."}, 
+{"t": "tf", "q": "`∫«dx//√(x^2+a^2)» = ln|x + √(x^2+a^2)| + c`", "a": true}, 
+{"t": "tf", "q": "في `∫«dx//x^2+3»` قيمة a هي 3.", "a": false, "x": "قيمة a هي `√3`."}, 
+{"t": "tf", "q": "في القسمة المطولة: البسط = الناتج × المقام + الباقي.", "a": true}, 
+{"t": "tf", "q": "`∫«dx//x+1» = «1//(x+1)^2» + c`", "a": false}, 
+{"t": "tf", "q": "يمكن إيجاد A بالتعويض بقيمة x التي تصفّر العامل الآخر.", "a": true}, 
+{"t": "tf", "q": "`∫√(25-x^2)dx = sin^{-1}(«x//5») + c`", "a": false, "x": "هذا تكامل `1/√(25-x²)`."}, 
+{"t": "tf", "q": "`∫«2x//x^2+3»dx = ln(x^2+3) + c`", "a": true}, 
+{"t": "tf", "q": "المقام `x^2 - 9` لا يمكن تحليله.", "a": false, "x": "يساوي `(x-3)(x+3)`."}, 
+{"t": "tf", "q": "`sin^{-1}(«x//a») + c` و `-cos^{-1}(«x//a») + c` إجابتان صحيحتان لنفس التكامل.", "a": true}, 
+{"t": "tf", "q": "إذا كانت درجة البسط 5 ودرجة المقام 2 فإن درجة ناتج القسمة 2.", "a": false, "x": "درجته `5 - 2 = 3`."}], "fill": [
+{"t": "fill", "q": "إذا كانت درجة البسط أكبر من درجة المقام نبدأ بالقسمة ___", "a": ["المطولة", "مطولة"]}, 
+{"t": "fill", "q": "تجزئة الكسر إلى مجموع كسور أبسط تسمى طريقة الكسور ___", "a": ["الجزئية", "جزئية", "الجزيئية"]}, 
+{"t": "fill", "q": "في `√(49-x^2)` قيمة a هي ___", "a": ["7", "سبعة"]}, 
+{"t": "fill", "q": "المقام `(x-2)^2` يسمى مقاماً ___", "a": ["مكرراً", "مكرر", "المكرر"]}, 
+{"t": "fill", "q": "`x^2 - 5x + 6 = (x-2)(x-` ___ `)`", "a": ["3", "ثلاثة"]}, 
+{"t": "fill", "q": "في `∫«dx//x^2+16»` العدد الذي نقسم عليه خارج الدالة العكسية هو ___", "a": ["4", "أربعة"]}], "match": [
+{"t": "match", "q": "صِل كل تكامل بدالته:", "p": [["`∫«dx//√(a^2-x^2)»`", "sin⁻¹"], ["`∫«dx//x^2+a^2»`", "tan⁻¹"], ["`∫«dx//x√(x^2-a^2)»`", "sec⁻¹"], ["`∫«dx//x-a»`", "ln"]]}, 
+{"t": "match", "q": "صِل كل مقام بحالته:", "p": [["`(x-1)(x-2)`", "عوامل مختلفة"], ["`(x-2)^2`", "عامل مكرر"], ["`(x+1)(x^2+3)`", "عامل تربيعي لا يتحلل"], ["درجة البسط أكبر من درجة المقام", "قسمة مطولة"]]}, 
+{"t": "match", "q": "صِل كل كسر بتكامله:", "p": [["`1/(x-3)`", "ln|x-3|"], ["`1/(x-3)^2`", "-1/(x-3)"], ["`1/(x^2+9)`", "(1/3) tan⁻¹(x/3)"], ["`2x/(x^2+9)`", "ln(x²+9)"]]}], "order": [
+{"t": "order", "q": "رتّب خطوات التكامل بالكسور الجزئية:", "l": ["التأكد أن درجة البسط أصغر من درجة المقام", "تحليل المقام", "كتابة الكسر على صورة كسور جزئية", "إيجاد الثوابت A و B", "تكامل كل كسر على حدة"]}, 
+{"t": "order", "q": "رتّب خطوات التكامل بالقسمة المطولة:", "l": ["قسمة البسط على المقام", "كتابة الناتج + الباقي على المقام", "تجزئة كسر الباقي", "تكامل الناتج والكسور"]}, 
+{"t": "order", "q": "رتّب خطوات إيجاد A و B بمساواة المعاملات:", "l": ["الضرب في المقام المشترك", "فك الأقواس", "تجميع معاملات كل قوة من x", "مساواة معاملات الطرفين", "حل المعادلات الناتجة"]}], "short": [
+{"t": "short", "q": "اذكر الحالات الأربع للتكامل بالكسور الجزئية.", "s": ["1) المقام يتحلل إلى عوامل مختلفة. 2) المقام مكرر.", "3) أحد عوامل المقام لا يتحلل. 4) درجة البسط أكبر من أو تساوي درجة المقام (قسمة مطولة)."]}, 
+{"t": "short", "q": "اكتب التكاملات القياسية للكسور `«1//x^2+a^2»` و `«1//√(a^2-x^2)»`.", "s": ["`«1//a»tan^{-1}(«x//a») + c`", "`sin^{-1}(«x//a») + c`"]}, 
+{"t": "short", "q": "لماذا يختلف تكامل `1/(x-a)` عن تكامل `1/(x-a)^2`؟", "s": ["الأول أسه -1 فتكامله `ln|x-a|`.", "الثاني أسه -2 فنستخدم قانون القوى ويعطي `«-1//x-a»`."]}, 
+{"t": "short", "q": "كيف نكتب الكسر الجزئي إذا كان المقام `(x+1)(x^2+3)`؟", "s": ["`«A//x+1» + «Bx+C//x^2+3»`"]}, 
+{"t": "short", "q": "متى نحتاج القسمة المطولة قبل الكسور الجزئية؟", "s": ["عندما تكون درجة البسط أكبر من أو تساوي درجة المقام.", "انتبه: مثال المذكرة الأول في الكسور الجزئية تتساوى فيه الدرجتان ويحتاج قسمة."]}, 
+{"t": "short", "q": "كيف نوجد `∫«dx//x^2-a^2»` بالكسور الجزئية؟", "s": ["نحلل المقام `(x-a)(x+a)` فنجد `A = «1//2a»` و `B = -«1//2a»`", "الناتج `«1//2a»ln|«x-a//x+a»| + c`"]}]}];
+const{sameEx,readable}=(()=>{
+// قارئ التعابير الرياضية: يحول ما يكتبه الطالب إلى دالة عددية
+const FN={sinh:Math.sinh,cosh:Math.cosh,tanh:Math.tanh,sech:x=>1/Math.cosh(x),csch:x=>1/Math.sinh(x),coth:x=>1/Math.tanh(x),
+ arcsin:Math.asin,arccos:Math.acos,arctan:Math.atan,arcsec:x=>Math.acos(1/x),asin:Math.asin,acos:Math.acos,atan:Math.atan,asec:x=>Math.acos(1/x),
+ sin:Math.sin,cos:Math.cos,tan:Math.tan,sec:x=>1/Math.cos(x),csc:x=>1/Math.sin(x),cot:x=>1/Math.tan(x),sqrt:Math.sqrt,ln:Math.log,log:Math.log,exp:Math.exp};
+const FI={sin:Math.asin,cos:Math.acos,tan:Math.atan,sec:FN.arcsec,csc:x=>Math.asin(1/x),cot:x=>Math.PI/2-Math.atan(x)};
+const NAMES=Object.keys(FN).sort((a,b)=>b.length-a.length);
+const SUP="⁰¹²³⁴⁵⁶⁷⁸⁹⁻⁺";
+function parseEx(src){
+  let s=String(src).replace(/[٠-٩]/g,d=>"٠١٢٣٤٥٦٧٨٩".indexOf(d)).replace(/[\u200e\u200f]/g,"").replace(/[⁰¹²³⁴⁵⁶⁷⁸⁹⁻⁺]+/g,m=>"^("+[...m].map(c=>"0123456789-+"[SUP.indexOf(c)]).join("")+")")
+   .replace(/«/g,"((").replace(/\/\//g,")/(").replace(/»/g,"))").replace(/[{[]/g,"(").replace(/[}\]]/g,")").replace(/[−–]/g,"-").replace(/[×·]/g,"*").replace(/÷/g,"/").replace(/٫/g,".").replace(/√/g,"sqrt").replace(/π/g,"pi").replace(/\*\*/g,"^").toLowerCase().replace(/\s+/g," ");
+  s=s.replace(/^\s*(y|f|u|v)?('*)\s*=\s*/,"");
+  let i=0,abs=0;const ws=()=>{while(s[i]===" ")i++},pk=()=>{ws();return s[i]},bad=()=>{throw Error("parse")};
+  const num=()=>{const m=/^(\d+\.?\d*|\.\d+)/.exec(s.slice(i));if(!m)return null;i+=m[0].length;const v=+m[0];return()=>v};
+  const add=()=>{let l=mulx();for(;;){const c=pk();if(c==="+"||c==="-"){i++;const a=l,b=mulx();l=c==="+"?e=>a(e)+b(e):e=>a(e)-b(e)}else return l}};
+  const starts=()=>{const c=pk();return c!==undefined&&(/[\d.a-z(]/.test(c)||(c==="|"&&!abs))};
+  const mulx=()=>{let l=un();for(;;){const c=pk();if(c==="*"||c==="/"){i++;const a=l,b=un();l=c==="*"?e=>a(e)*b(e):e=>a(e)/b(e)}else if(starts()){const a=l,b=pow();l=e=>a(e)*b(e)}else return l}};
+  const un=()=>{const c=pk();if(c==="-"){i++;const a=un();return e=>-a(e)}if(c==="+"){i++;return un()}return pow()};
+  const ex=()=>{const c=pk();if(c==="-"){i++;const a=ex();return e=>-a(e)}return pow()};
+  const pow=()=>{const b=prim();if(pk()==="^"){i++;const p=ex();return e=>Math.pow(b(e),p(e))}return b};
+  const arg=()=>{if(pk()==="("||pk()==="|")return prim();let l=pow();while(/[\d.xyt]/.test(pk()||"")){const a=l,b=pow();l=e=>a(e)*b(e)}return l};
+  const prim=()=>{const c=pk();if(c===undefined)bad();
+    if(c==="("){i++;const k=abs;abs=0;const a=add();if(pk()!==")")bad();i++;abs=k;return a}
+    if(c==="|"){i++;abs++;const a=add();if(pk()!=="|")bad();i++;abs--;return e=>Math.abs(a(e))}
+    const n=num();if(n)return n;
+    const r=s.slice(i),f=NAMES.find(k=>r.startsWith(k));
+    if(f){i+=f.length;let p=null,F=FN[f];if(pk()==="^"){i++;const m=/^\s*(\(\s*-\s*1\s*\)|-\s*1)/.exec(s.slice(i));if(m&&FI[f]){i+=m[0].length;F=FI[f]}else p=ex()}
+      const a=arg();return p?e=>Math.pow(F(a(e)),p(e)):e=>F(a(e))}
+    if(r.startsWith("pi")){i+=2;return()=>Math.PI}
+    if(/[xyt]/.test(c)){i++;return e=>e[c]}if(c==="e"){i++;return()=>Math.E}if(c==="c"){i++;return()=>0}bad()};
+  const f=add();if(pk()!==undefined)bad();return f}
+const PTS=[.04,.11,.17,-.09,.2,.45,.7,.93,1.3,1.8,2.6,3.7,4.9,6.3,8.1,-.35,-1.4,-2.7,-6.6].map((x,k)=>({x,t:x,y:.6+.23*k}));
+// anti = true: نقبل اختلافاً ثابتاً (تكامل غير محدد)
+function sameEx(ref,ans,anti){let f,g;try{f=parseEx(ref);g=parseEx(ans)}catch(e){return false}
+  let base=null,n=0;for(const p of PTS){const a=f(p),b=g(p);if(!isFinite(a)||Math.abs(a)>1e9)continue;if(!isFinite(b))continue;const d=a-b;if(base===null)base=anti?d:0;if(Math.abs(d-base)>1e-7*(1+Math.abs(a)+Math.abs(b)+Math.abs(base)))return false;n++}
+  return n>=3}
+const readable=s=>{try{const f=parseEx(s);return PTS.some(p=>isFinite(f(p)))}catch(e){return false}};
+
+return{sameEx,readable}})();
+const mkGen=(()=>{
+const gcd=(a,b)=>b?gcd(b,a%b):Math.abs(a);
+const Q=(n,d=1)=>{if(d<0){n=-n;d=-d}const g=gcd(n,d)||1;return[n/g||0,d/g]};
+const q=v=>Array.isArray(v)?v:Q(v);
+const qa=(a,b)=>{a=q(a);b=q(b);return Q(a[0]*b[1]+b[0]*a[1],a[1]*b[1])},qm=(a,b)=>{a=q(a);b=q(b);return Q(a[0]*b[0],a[1]*b[1])};
+const qs=a=>{a=q(a);return a[1]===1?""+a[0]:a[0]+"/"+a[1]};
+const par=n=>+n<0?`(${n})`:""+n;
+// مجموع حدود: [معامل, جسم]
+const sum=l=>{let s="";for(let[c,b]of l){c=q(c);if(!c[0])continue;const n=Math.abs(c[0]),m=c[1]===1?(n===1&&b?"":""+n):`«${n}//${c[1]}»`;s+=s?(c[0]<0?" - ":" + "):(c[0]<0?"-":"");s+=m+(b||"")}return s||"0"};
+const X=(n,v="x")=>n===0?"":n===1?v:`${v}^{${Array.isArray(n)?qs(n):n}}`;
+const poly=(c,v="x")=>sum(c.map((a,i)=>[a,X(i,v)]).reverse());
+const dp=c=>c.slice(1).map((a,i)=>a*(i+1));
+const ip=c=>[0,...c.map((a,i)=>Q(q(a)[0],q(a)[1]*(i+1)))];
+const ev=(c,x)=>c.reduce((s,a,i)=>qa(s,qm(a,Q(x**i))),[0,1]);
+const evS=(c,x)=>{const l=c.map((a,i)=>[a,i]).filter(([a])=>q(a)[0]).reverse();return l.map(([a,i])=>i===0?par(qs(a)):`${par(qs(a))}×${par(x)}${i>1?`^{${i}}`:""}`).join(" + ")||"0"};
+const lin=(a,b,v="x")=>poly([b,a],v);
+const m2=(c,a,b)=>sum([[c,X(a)+X(b,"y")]]);
+const mkGen=(rng,shuf)=>{
+const ri=(r,a,b)=>a+Math.floor(r()*(b-a+1)),nz=(r,a,b)=>{let x;do x=ri(r,a,b);while(!x);return x},pick=(r,l)=>l[Math.floor(r()*l.length)];
+const O=(c,l)=>{const o=[c];for(const x of l)if(o.length<4&&!o.includes(x))o.push(x);return o.map(x=>"`"+x+"`")};
+const on=(c,l)=>{const o=[""+c];for(const x of l)if(o.length<4&&!o.includes(""+x))o.push(""+x);let k=1;while(o.length<4){if(!o.includes(""+(c+k)))o.push(""+(c+k));k=k>0?-k:1-k}return o.map(x=>"`"+x+"`")};
+const F=s=>[{ex:s}];
+const pf2=r=>{let a,b,A,B;do{a=ri(r,-4,4);b=ri(r,-4,4)}while(a===b);A=nz(r,-5,5);do B=nz(r,-5,5);while(A+B===0);return{a,b,A,B,num:lin(A+B,-(A*b+B*a)),den:`(${lin(1,-a)})(${lin(1,-b)})`,den2:poly([a*b,-(a+b),1]),n:x=>(A+B)*x-(A*b+B*a)}};
+const lnx=a=>`ln|${lin(1,-a)}|`;
+const fr=(n,d)=>`«${n}//${d}»`;
+const I=(f,d="dx")=>`∫${f}${d}`;
+
+return[{ // ================= المشتقات
+mcq:[
+ r=>{const c=[ri(r,-6,6),nz(r,-6,6),nz(r,-5,5),nz(r,-4,4),nz(r,1,3)],d3=dp(dp(dp(c)));return{q:"المشتقة الثالثة للدالة التالية هي:",v:F("y = "+poly(c)),o:O(poly(d3),[poly(dp(dp(c))),poly([d3[0],d3[1]/2]),poly([-d3[0],d3[1]]),poly(dp(c))]),x:`\`y' = ${poly(dp(c))} ، y'' = ${poly(dp(dp(c)))}\``}},
+ r=>{const a=nz(r,2,5),m=ri(r,2,4),n=ri(r,2,4)+0;return{q:"إذا كانت الدالة كما يلي فإن `f_{xy}` تساوي:",v:F("f(x,y) = "+m2(a,m,n)),o:O(m2(a*m*n,m-1,n-1),[m2(a*m,m-1,n),m2(a*n,m,n-1),m2(a*m*(m-1),m-2,n),m2(a*m*n,m,n)]),x:`\`f_x = ${m2(a*m,m-1,n)}\` ثم نشتق بالنسبة إلى y.`}},
+ r=>{const k=ri(r,2,6),s=pick(r,["sin","cos"]);return{q:"المشتقة الثانية للدالة التالية هي:",v:F(`y = ${s}(${k}x)`),o:O(`-${k*k}${s}(${k}x)`,[`${k*k}${s}(${k}x)`,`-${k}${s}(${k}x)`,`${k*k}${s==="sin"?"cos":"sin"}(${k}x)`]),x:`نضرب في ${k} مرتين، والإشارة سالبة بعد اشتقاقين.`}},
+],
+num:[
+ r=>{const c=[ri(r,-6,6),nz(r,-6,6),nz(r,-5,5),nz(r,-4,4)],a=nz(r,-3,3),d=dp(dp(c));return{q:`أوجد \`y''\` عند \`x = ${a}\``,v:F("y = "+poly(c)),a:qs(ev(d,a)),s:[`\`y' = ${poly(dp(c))}\``,`\`y'' = ${poly(d)}\``,`\`y''(${a}) = ${evS(d,a)} = ${qs(ev(d,a))}\``],ck:["der",poly(c),2,a]}},
+ r=>{const c=[ri(r,-6,6),nz(r,-6,6),nz(r,-5,5),nz(r,-4,4),nz(r,-2,2)],a=nz(r,-2,2),d=dp(dp(dp(c)));return{q:`أوجد \`y'''\` عند \`x = ${a}\``,v:F("y = "+poly(c)),a:qs(ev(d,a)),s:[`\`y' = ${poly(dp(c))}\``,`\`y'' = ${poly(dp(dp(c)))}\``,`\`y''' = ${poly(d)}\``,`\`y'''(${a}) = ${evS(d,a)} = ${qs(ev(d,a))}\``],ck:["der",poly(c),3,a]}},
+ r=>{const c=[ri(r,1,9),nz(r,-6,6),nz(r,-5,5),nz(r,1,4)],t=ri(r,1,4),d=dp(c);return{q:`تحركت سيارة وقطعت المسافة التالية بالمتر. أوجد السرعة بعد ${t} ثوانٍ (م/ث)`,v:F("S = "+poly(c,"t")),a:qs(ev(d,t)),s:[`\`v = dS/dt = ${poly(d,"t")}\``,`\`v(${t}) = ${evS(d,t)} = ${qs(ev(d,t))}\``],ck:["der",poly(c),1,t]}},
+ r=>{const c=[ri(r,1,9),nz(r,-6,6),nz(r,-5,5),nz(r,1,4)],t=ri(r,1,5),d=dp(dp(c));return{q:`جسم مسافته بالمتر كما يلي. أوجد العجلة بعد ${t} ثوانٍ (م/ث²)`,v:F("S = "+poly(c,"t")),a:qs(ev(d,t)),s:[`\`v = ${poly(dp(c),"t")}\``,`\`a = dv/dt = ${poly(d,"t")}\``,`\`a(${t}) = ${evS(d,t)} = ${qs(ev(d,t))}\``],ck:["der",poly(c),2,t]}},
+ r=>{const a=nz(r,-4,4),m=ri(r,2,3),n=ri(r,2,3),b=nz(r,-5,5),x=nz(r,-2,2),y=nz(r,-2,2),v=a*m*n*x**(m-1)*y**(n-1);return{q:`أوجد \`f_{xy}\` عند النقطة \`(${x} , ${y})\``,v:F(`f(x,y) = ${sum([[a,X(m)+X(n,"y")],[b,"x^2"]])}`),a:""+v,s:[`\`f_x = ${sum([[a*m,X(m-1)+X(n,"y")],[2*b,"x"]])}\``,`\`f_{xy} = ${m2(a*m*n,m-1,n-1)}\``,`بالتعويض: \`${v}\``]}},
+ r=>{const a=nz(r,-3,3),b=nz(r,-4,4),x=nz(r,-2,3),y=nz(r,-2,3),fx=3*a*x*x+b*y*y,fy=2*b*x*y;return{q:`أوجد \`U = f_x + f_y\` عند النقطة \`(${x} , ${y})\``,v:F(`f(x,y) = ${sum([[a,"x^3"],[b,"xy^2"]])}`),a:""+(fx+fy),s:[`\`f_x = ${sum([[3*a,"x^2"],[b,"y^2"]])}\` وقيمتها \`${fx}\``,`\`f_y = ${sum([[2*b,"xy"]])}\` وقيمتها \`${fy}\``,`\`U = ${fx} + ${par(fy)} = ${fx+fy}\``]}},
+ r=>{const a=nz(r,1,3),t=ri(r,2,6),b=-2*a*t;return{q:"بعد كم ثانية يتوقف الجسم (السرعة = صفر)؟",v:F("S = "+poly([ri(r,1,9),b,a],"t")),a:""+t,s:[`\`v = ${poly([b,2*a],"t")}\``,`\`${2*a}t = ${-b}\` إذن \`t = ${t}\``]}},
+],
+ex:[
+ r=>{const c=[ri(r,-6,6),nz(r,-6,6),nz(r,-5,5),nz(r,-4,4),nz(r,-3,3)];return{q:"أوجد المشتقة الثانية `y''`",v:F("y = "+poly(c)),n:"y''",a:poly(dp(dp(c))),s:[`\`y' = ${poly(dp(c))}\``,`\`y'' = ${poly(dp(dp(c)))}\``],ck:["dn",poly(c),2]}},
+ r=>{const k=ri(r,2,4),b=nz(r,-5,5),u=lin(k,b),a=nz(r,2,4);return{q:"أوجد المشتقة الثالثة `y'''`",v:F(`y = ${a}e^{${u}}`),n:"y'''",a:`${a*k**3}e^{${u}}`,s:[`في كل اشتقاق نضرب في ${k}`,`\`y' = ${a*k}e^{${u}} ، y'' = ${a*k*k}e^{${u}}\``,`\`y''' = ${a*k**3}e^{${u}}\``],ck:["dn",`${a}e^{${u}}`,3]}},
+ r=>{const a=nz(r,1,4),b=nz(r,-6,6),u=poly([b,0,a]),s=pick(r,["sin","cos"]);const o=s==="sin"?"cos":"sin",g=s==="sin"?1:-1;return{q:"أوجد المشتقة الأولى `y'`",v:F(`y = ${s}(${u})`),n:"y'",a:sum([[2*a*g,`x ${o}(${u})`]]),s:[`مشتقة الزاوية: \`${2*a}x\``,`\`y' = ${sum([[2*a*g,`x ${o}(${u})`]])}\``],ck:["dn",`${s}(${u})`,1]}},
+ r=>{const a=nz(r,-4,4),m=ri(r,2,4),n=ri(r,1,3),b=nz(r,-5,5);return{q:"أوجد `f_{xx}`",v:F(`f(x,y) = ${sum([[a,X(m)+X(n,"y")],[b,"xy^2"]])}`),n:"f_{xx}",a:m2(a*m*(m-1),m-2,n),s:[`\`f_x = ${sum([[a*m,X(m-1)+X(n,"y")],[b,"y^2"]])}\``,`\`f_{xx} = ${m2(a*m*(m-1),m-2,n)}\``],ck:["dn",sum([[a,X(m)+X(n,"y")],[b,"xy^2"]]),2]}},
+ r=>{const a=nz(r,1,4),b=nz(r,-4,4);const f=sum([[a,"x^3"],[b,"xy^2"]]);return{q:"أوجد `U = f_x + f_y`",v:F("f(x,y) = "+f),n:"U",a:sum([[3*a,"x^2"],[b,"y^2"],[2*b,"xy"]]),s:[`\`f_x = ${sum([[3*a,"x^2"],[b,"y^2"]])}\``,`\`f_y = ${sum([[2*b,"xy"]])}\``,`\`U = ${sum([[3*a,"x^2"],[b,"y^2"],[2*b,"xy"]])}\``]}},
+ r=>{const c=[ri(r,1,9),nz(r,-6,6),nz(r,-5,5),nz(r,1,4)];return{q:"أوجد دالة السرعة `v` من دالة المسافة",v:F("S = "+poly(c,"t")),n:"v",a:poly(dp(c),"t"),s:[`\`v = dS/dt = ${poly(dp(c),"t")}\``]}},
+ r=>{const k=ri(r,2,4);return{q:"أوجد المشتقة الثانية `y''`",v:F(`y = x e^{${k}x}`),n:"y''",a:`e^{${k}x}(${lin(k*k,2*k)})`,s:[`\`y' = e^{${k}x} + ${k}x e^{${k}x}\``,`\`y'' = ${k}e^{${k}x} + ${k}e^{${k}x} + ${k*k}x e^{${k}x}\``,`\`y'' = e^{${k}x}(${lin(k*k,2*k)})\``],ck:["dn",`x e^{${k}x}`,2]}},
+],
+err:[
+ r=>{const a=ri(r,2,4),b=nz(r,-6,6),u=poly([b,0,a]);return{q:"أين الخطأ في إيجاد مشتقة الدالة؟",v:F(`y = sin(${u})`),l:[`نضع \`u = ${u}\``,`مشتقة الزاوية: \`u' = ${2*a}x\``,`مشتقة sin(u) بالنسبة إلى u هي \`cos(u)\``,`\`y' = cos(${u})\``],n:3,fix:`\`y' = ${2*a}x cos(${u})\``,x:"نضرب في مشتقة الزاوية (قاعدة السلسلة)."}},
+ r=>{const a=ri(r,2,4),b=ri(r,2,5);return{q:"أين الخطأ في إيجاد المشتقات الجزئية؟",v:F(`f(x,y) = ${a}x^3 + ${b}xy^2`),l:[`\`f_x = ${3*a}x^2 + ${b}y^2\``,`\`f_y = ${3*a}x^2 + ${2*b}xy\``,`\`f_{xx} = ${6*a}x\``,`\`f_{xy} = ${2*b}y\``],n:1,fix:`\`f_y = ${2*b}xy\``,x:"عند الاشتقاق بالنسبة إلى y يعتبر حد x³ ثابتاً ومشتقته صفر."}},
+],
+prob:[
+ r=>{const c=[ri(r,1,9),nz(r,-6,6),nz(r,-5,5),nz(r,1,4)],t=ri(r,1,4),v=dp(c),a=dp(v);return{q:`تحرك جسم وقطع المسافة التالية بالمتر. أوجد المطلوب عند \`t = ${t}\``,v:F("S = "+poly(c,"t")),p:[["المسافة S",qs(ev(c,t))],["السرعة v",qs(ev(v,t))],["العجلة a",qs(ev(a,t))],["السرعة الابتدائية عند `t = 0`",""+v[0]]],s:[`\`S(${t}) = ${evS(c,t)} = ${qs(ev(c,t))}\``,`\`v = ${poly(v,"t")}\``,`\`v(${t}) = ${evS(v,t)} = ${qs(ev(v,t))}\``,`\`a = ${poly(a,"t")}\``,`\`a(${t}) = ${evS(a,t)} = ${qs(ev(a,t))}\``,`\`v(0) = ${v[0]}\``],ckp:[["der",poly(c),0,t],["der",poly(c),1,t],["der",poly(c),2,t],["der",poly(c),1,0]]}},
+ r=>{const a=nz(r,-3,4),b=nz(r,-4,4),x=nz(r,-2,2),y=nz(r,-2,3),fx=2*a*x*y+3*b*x*x,fy=a*x*x;const f=sum([[a,"x^2y"],[b,"x^3"]]);return{q:`أوجد المطلوب عند النقطة \`(${x} , ${y})\``,v:F("f(x,y) = "+f),p:[["`f_x`",""+fx],["`f_y`",""+fy],["U",""+(fx+fy)],["`f_{xx}`",""+(2*a*y+6*b*x)],["`f_{xy}`",""+2*a*x],["`f_{yy}`","0"]],s:[`\`f_x = ${sum([[2*a,"xy"],[3*b,"x^2"]])}\` وقيمتها \`${fx}\``,`\`f_y = ${sum([[a,"x^2"]])}\` وقيمتها \`${fy}\``,`\`U = ${fx} + ${par(fy)} = ${fx+fy}\``,`\`f_{xx} = ${sum([[2*a,"y"],[6*b,"x"]])}\` وقيمتها \`${2*a*y+6*b*x}\``,`\`f_{xy} = ${sum([[2*a,"x"]])}\` وقيمتها \`${2*a*x}\``,"`f_{yy} = 0`"]}},
+ r=>{const c=[ri(r,-6,6),nz(r,-6,6),nz(r,-5,5),nz(r,-4,4),nz(r,-2,2)],a=nz(r,-2,2);const D=[c];for(let i=0;i<4;i++)D.push(dp(D[i]));return{q:`أوجد المشتقات العليا عند \`x = ${a}\``,v:F("y = "+poly(c)),p:["y'","y''","y'''","y^{(4)}"].map((n,i)=>["`"+n+"`",qs(ev(D[i+1],a))]),s:["y'","y''","y'''","y^{(4)}"].flatMap((n,i)=>[`\`${n} = ${poly(D[i+1])}\``,`قيمتها: \`${evS(D[i+1],a)} = ${qs(ev(D[i+1],a))}\``]),ckp:[1,2,3].map(n=>["der",poly(c),n,a])}},
+ r=>{const k=ri(r,2,5),a=nz(r,1,4);return{q:"أوجد قيم المشتقات عند `x = 0`",v:F(`y = ${sum([[a,`sin(${k}x)`]])}`),p:[["`y'(0)`",""+a*k],["`y''(0)`","0"],["`y'''(0)`",""+(-a*k**3)]],s:[`\`y' = ${sum([[a*k,`cos(${k}x)`]])}\``,`\`y'' = ${sum([[-a*k*k,`sin(${k}x)`]])}\``,`\`y''' = ${sum([[-a*k**3,`cos(${k}x)`]])}\``,`نعوض \`cos(0) = 1\` و \`sin(0) = 0\` فنحصل على \`${a*k} ، 0 ، ${-a*k**3}\``],ckp:[1,2,3].map(n=>["der",`${a}sin(${k}x)`,n,0])}},
+]},{ // ================= التكامل الأساسي والتعويض
+mcq:[
+ r=>{const n=ri(r,2,6),a=nz(r,2,7);const R=(p,e)=>sum([[p,X(e)]])+" + c";return{q:"ناتج التكامل التالي:",v:F(I(sum([[a,X(n)]])+" ")),o:O(R(Q(a,n+1),n+1),[R(a*n,n-1),R(a,n+1),R(Q(a,n),n+1),R(a*(n+1),n+1)]),x:"نزيد الأس واحداً ونقسم على الأس الجديد."}},
+ r=>{const k=ri(r,2,7),b=nz(r,-6,6),u=lin(k,b),s=pick(r,[["sin","-","cos"],["cos","","sin"]]);return{q:"ناتج التكامل التالي:",v:F(I(`${s[0]}(${u})`)),o:O(`${s[1]}«1//${k}»${s[2]}(${u}) + c`,[`${s[1]?"":"-"}«1//${k}»${s[2]}(${u}) + c`,`${s[1]}${k}${s[2]}(${u}) + c`,`${s[1]}${s[2]}(${u}) + c`]),x:`نضع \`u = ${u}\` فيكون \`dx = du/${k}\``}},
+ r=>{const a=nz(r,-6,6),n=ri(r,4,9);return{q:"أفضل تعويض لحل التكامل التالي هو:",v:F(I(`(${poly([0,a,1])})^{${n}}(${lin(2,a)})`)),o:O(`u = ${poly([0,a,1])}`,[`u = ${lin(2,a)}`,"u = x",`u = (${lin(2,a)})^{${n}}`]),x:`لأن مشتقته \`${lin(2,a)}\` موجودة في التكامل.`}},
+],
+num:[
+ r=>{const c=[nz(r,-5,5),2*nz(r,-3,3),3*nz(r,-2,2)],a=ri(r,-1,1),b=a+ri(r,1,2),P=ip(c),v=qa(ev(P,b),qm(-1,ev(P,a)));return{q:"أوجد قيمة التكامل المحدد",v:[{ex:I(`(${poly(c)})`),lo:a,hi:b}],a:qs(v),s:[`\`F(x) = ${poly(P)}\``,`\`F(${b}) = ${evS(P,b)} = ${qs(ev(P,b))}\``,`\`F(${a}) = ${evS(P,a)} = ${qs(ev(P,a))}\``,`\`${qs(ev(P,b))} - ${par(qs(ev(P,a)))} = ${qs(v)}\``],ck:["def",poly(c),a,b]}},
+ r=>{const a=ri(r,2,4),b=nz(r,-3,3),n=ri(r,2,4);const k=a*(n+1);return{q:"أوجد قيمة k إذا كان:",v:F(`∫(${lin(a,b)})^{${n}}dx = «1//k»(${lin(a,b)})^{${n+1}} + c`),a:""+k,s:[`\`u = ${lin(a,b)}\` و \`dx = du/${a}\``,`\`k = ${a}×(${n}+1) = ${k}\``]}},
+ r=>{const n=ri(r,2,6),a=nz(r,-6,7);return{q:`ما معامل \`x^{${n+1}}\` في ناتج التكامل؟`,v:F(I(`(${sum([[a,X(n)],[nz(r,-5,5),"x"],[nz(r,-5,5),""]])})`)),a:qs(Q(a,n+1)),s:[`\`«${a}//${n}+1»\` = \`${qs(Q(a,n+1))}\``]}},
+ r=>{const b=ri(r,2,6),m=pick(r,[1,2,3]);return{q:"أوجد قيمة b الموجبة إذا كان:",v:[{ex:`∫${2*m}x dx = ${m*b*b}`,lo:0,hi:"b"}],a:""+b,s:[`\`F(b) - F(0) = ${m===1?"":m}b^2\``,`\`b^2 = ${m*b*b} ÷ ${m} = ${b*b}\` إذن \`b = ${b}\``]}},
+ r=>{const a=ri(r,1,3),b=ri(r,-1,2),n=ri(r,2,3),h=1,F1=(a+b)**(n+1),F0=b**(n+1),v=Q(F1-F0,a*(n+1));return{q:"أوجد قيمة التكامل بالتعويض",v:[{ex:I(`(${lin(a,b)})^{${n}}`),lo:0,hi:h}],a:qs(v),s:[`\`u = ${lin(a,b)}\`، والحدود الجديدة من \`${b}\` إلى \`${a+b}\``,`\`F(u) = «1//${a*(n+1)}»u^{${n+1}}\``,`\`(${par(a+b)}^{${n+1}} - ${par(b)}^{${n+1}}) ÷ ${a*(n+1)} = ${qs(v)}\``],ck:["def",`(${lin(a,b)})^{${n}}`,0,1]}},
+ r=>{const a=ri(r,2,5),k=nz(r,1,6);return{q:"أوجد قيمة التكامل المحدد",v:[{ex:I(`«${k}//x^2»`),lo:1,hi:a}],a:qs(Q(k*(a-1),a)),s:[`\`∫${k===1?"":k}x^{-2}dx = -«${k}//x»\``,`\`-${k}/${a} + ${k} = ${qs(Q(k*(a-1),a))}\``],ck:["def",`${k}/x^2`,1,a]}},
+],
+ex:[
+ r=>{const c=[nz(r,-7,7),nz(r,-6,6),nz(r,-6,6),nz(r,-5,5)];if(r()<.5)c.push(nz(r,-4,4));return{q:"أوجد التكامل",v:F(I(`(${poly(c)})`)),n:"الناتج",a:poly(ip(c)),i:1,s:["نزيد كل أس واحداً ونقسم على الأس الجديد.",`\`${poly(ip(c))} + c\``],ck:["int",poly(c)]}},
+ r=>{const[p,d]=pick(r,[[1,2],[3,2],[2,3],[1,3],[4,3],[5,2]]),a=nz(r,1,5),rt=d===2?`√(${X(p)})`:`x^{${p}/${d}}`,e=Q(p+d,d),co=qm(a,Q(d,p+d));const f=sum([[a,rt]]);return{q:"أوجد التكامل",v:F(I(f+" ")),n:"الناتج",a:sum([[co,X(e)]]),i:1,s:[`نكتب الدالة على الصورة \`${sum([[a,`x^{${p}/${d}}`]])}\``,`الأس الجديد \`${p}/${d} + 1 = ${qs(e)}\``,`\`${sum([[co,X(e)]])} + c\``],ck:["int",f]}},
+ r=>{const a=nz(r,-5,5),b=nz(r,1,7),n=ri(r,3,8);const f=`(${lin(a,b)})^{${n}}`;const A=sum([[Q(1,a*(n+1)),`(${lin(a,b)})^{${n+1}}`]]);return{q:"أوجد التكامل بالتعويض",v:F(I(f)),n:"الناتج",a:A,i:1,s:[`\`u = ${lin(a,b)} ، du = ${a===1?"":a===-1?"-":a}dx\``,`\`${sum([[Q(1,a),`∫u^{${n}}du`]])}\``,`\`${A} + c\``],ck:["int",f]}},
+ r=>{const k=nz(r,2,7),b=nz(r,-6,6),u=lin(k,b),[f,g,s]=pick(r,[["sin","cos",-1],["cos","sin",1],["sec^2","tan",1],["csc^2","cot",-1]]);const A=sum([[Q(s,k),`${g}(${u})`]]);return{q:"أوجد التكامل بالتعويض",v:F(I(`${f}(${u})`)),n:"الناتج",a:A,i:1,s:[`\`u = ${u} ، dx = du/${k}\``,`\`${A} + c\``],ck:["int",`${f}(${u})`]}},
+ r=>{const a=nz(r,-6,6),b=nz(r,-6,6),n=ri(r,3,9),u=poly([b,a,1]);const A=`«1//${n+1}»(${u})^{${n+1}}`;const f=`(${u})^{${n}}(${lin(2,a)})`;return{q:"أوجد التكامل بالتعويض",v:F(I(f)),n:"الناتج",a:A,i:1,s:[`\`u = ${u} ، du = (${lin(2,a)})dx\``,`\`∫u^{${n}}du\``,`\`${A} + c\``],ck:["int",f]}},
+ r=>{const k=nz(r,2,6),b=nz(r,-6,6),a=nz(r,1,5),u=lin(k,b),A=sum([[Q(a,k),`e^{${u}}`]]),f=sum([[a,`e^{${u}}`]]);return{q:"أوجد التكامل بالتعويض",v:F(I(f)),n:"الناتج",a:A,i:1,s:[`\`u = ${u} ، dx = du/${k}\``,`\`${A} + c\``],ck:["int",f]}},
+ r=>{const n=ri(r,2,5),[g,d,s]=pick(r,[["sin","cos",1],["cos","sin",-1]]);const f=`${g}^{${n}}(x)${d}(x)`,A=sum([[Q(s,n+1),`${g}^{${n+1}}(x)`]]);return{q:"أوجد التكامل بالتعويض",v:F(I(f)),n:"الناتج",a:A,i:1,s:[`\`u = ${g}(x) ، du = ${s<0?"-":""}${d}(x)dx\``,`\`${A} + c\``],ck:["int",f]}},
+],
+err:[
+ r=>{const a=ri(r,2,6),b=nz(r,-5,5),n=ri(r,3,7),u=lin(a,b);return{q:"أين الخطأ في التكامل بالتعويض؟",v:F(I(`(${u})^{${n}}`)),l:[`نضع \`u = ${u}\``,`\`du = ${a}dx\``,`\`dx = ${a}du\``,`نكامل \`u^{${n}}\` ونضيف c`],n:2,fix:`\`dx = du/${a}\` والناتج \`«1//${a*(n+1)}»(${u})^{${n+1}} + c\``,x:"نقسم على مشتقة u ولا نضرب فيها."}},
+ r=>{const b=ri(r,2,4),a=1,k=ri(r,2,5);const f=[k,2];return{q:"أين الخطأ في حساب التكامل المحدد؟",v:[{ex:I(`(${poly(f)})`),lo:a,hi:b}],l:[`\`F(x) = ${poly([0,k,1])}\``,`\`F(${b}) = ${b*b+k*b}\``,`\`F(${a}) = ${1+k}\``,`الناتج: \`${b*b+k*b} + ${1+k} = ${b*b+k*b+1+k}\``],n:3,fix:`\`F(${b}) - F(${a}) = ${b*b+k*b} - ${1+k} = ${b*b+k*b-1-k}\``,x:"نطرح قيمة الحد الأدنى من قيمة الحد الأعلى."}},
+],
+prob:[
+ r=>{const c=[nz(r,-5,5),2*nz(r,-3,3),3*nz(r,-2,3)],a=ri(r,-1,1),b=a+ri(r,1,3),P=ip(c),v=qa(ev(P,b),qm(-1,ev(P,a)));return{q:"أوجد التكامل المحدد بالخطوات",v:[{ex:I(`(${poly(c)})`),lo:a,hi:b}],p:[["معامل `x^3` في F(x)",qs(P[3])],["معامل `x^2` في F(x)",qs(P[2])],[`قيمة \`F(${b})\` (بدون c)`,qs(ev(P,b))],[`قيمة \`F(${a})\` (بدون c)`,qs(ev(P,a))],["قيمة التكامل",qs(v)]],s:[`\`F(x) = ${poly(P)}\``,`\`F(${b}) = ${evS(P,b)} = ${qs(ev(P,b))}\``,`\`F(${a}) = ${evS(P,a)} = ${qs(ev(P,a))}\``,`\`${qs(ev(P,b))} - ${par(qs(ev(P,a)))} = ${qs(v)}\``],ckp:[0,0,0,0,["def",poly(c),a,b]]}},
+ r=>{const m=ri(r,1,3),k=ri(r,1,3),n=ri(r,1,3),b=ri(r,1,2),u0=k,u1=b*b+k,v=Q(m*(u1**(n+1)-u0**(n+1)),n+1);const f=`${2*m}x(x^2 + ${k})^{${n}}`;return{q:"أوجد التكامل المحدد بالتعويض",v:[{ex:I(f),lo:0,hi:b}],p:[[`الحد الأدنى الجديد إذا كان \`u = x^2 + ${k}\``,""+u0],["الحد الأعلى الجديد",""+u1],["العدد المضروب في `∫u^{n}du` بعد التعويض",""+m],["قيمة التكامل",qs(v)]],s:[`\`u = x^2 + ${k} ، du = 2x dx\``,`عند \`x = 0\` : \`u = ${u0}\` وعند \`x = ${b}\` : \`u = ${u1}\``,`التكامل يصبح \`${m===1?"":m}∫u^{${n}}du\``,`\`${m}×(${u1}^{${n+1}} - ${u0}^{${n+1}}) ÷ ${n+1} = ${qs(v)}\``],ckp:[0,0,0,["def",f,0,b]]}},
+ r=>{const a=nz(r,-6,6),b=nz(r,-6,6),c=nz(r,-6,6),k=ri(r,2,5);const f=sum([[a,"x^3"],[b,"sin(x)"],[c,`e^{${k}x}`]]);return{q:"في ناتج التكامل، أوجد معامل كل حد",v:F(I(`(${f})`)),p:[["معامل `x^4`",qs(Q(a,4))],["معامل `cos(x)`",""+-b],[`معامل \`e^{${k}x}\``,qs(Q(c,k))]],s:[`\`${sum([[Q(a,4),"x^4"],[-b,"cos(x)"],[Q(c,k),`e^{${k}x}`]])} + c\``,`المعاملات: \`${qs(Q(a,4))} ، ${-b} ، ${qs(Q(c,k))}\``],ckf:[f,sum([[Q(a,4),"x^4"],[-b,"cos(x)"],[Q(c,k),`e^{${k}x}`]])]}},
+ r=>{const a=ri(r,2,4),b=nz(r,-3,3),n=ri(r,2,3),h=ri(r,1,2),u0=b,u1=a*h+b,v=Q(u1**(n+1)-u0**(n+1),a*(n+1));return{q:"أوجد التكامل المحدد بالتعويض",v:[{ex:I(`(${lin(a,b)})^{${n}}`),lo:0,hi:h}],p:[[`\`du/dx\` إذا كان \`u = ${lin(a,b)}\``,""+a],["الحد الأدنى الجديد",""+u0],["الحد الأعلى الجديد",""+u1],["قيمة التكامل",qs(v)]],s:[`\`u = ${lin(a,b)} ، du = ${a}dx\``,`الحدود الجديدة: من \`${u0}\` إلى \`${u1}\``,`\`(${par(u1)}^{${n+1}} - ${par(u0)}^{${n+1}}) ÷ ${a*(n+1)} = ${qs(v)}\``],ckp:[0,0,0,["def",`(${lin(a,b)})^{${n}}`,0,h]]}},
+]},{ // ================= التجزئة والزائدية والعكسية
+mcq:[
+ r=>{const[f,u,dv]=pick(r,[["x cos(x)","x","cos(x)dx"],["x^2e^x","x^2","e^x dx"],["x^3ln(x)","ln(x)","x^3dx"],["x sin(x)","x","sin(x)dx"],["x tan^{-1}(x)","tan^{-1}(x)","x dx"]]);const a=ri(r,2,6);const parts=dv.replace(/ ?dx$/,"");return{q:"في التكامل التالي بالتجزئة، الاختيار المناسب هو:",v:F(I(`${a}${f} `)),o:O(`u = ${u} ، dv = ${dv}`,[`u = ${parts} ، dv = ${u} dx`,"u = 1 ، dv = dx",`u = ${a} ، dv = ${u} dx`]),x:"نختار u الجزء الذي يصبح أبسط عند الاشتقاق، ونخرج الثابت خارج التكامل."}},
+ r=>{const k=ri(r,2,7),b=nz(r,-6,6),u=lin(k,b),[f,g]=pick(r,[["sinh","cosh"],["cosh","sinh"]]);return{q:"ناتج التكامل التالي:",v:F(I(`${f}(${u})`)),o:O(`«1//${k}»${g}(${u}) + c`,[`-«1//${k}»${g}(${u}) + c`,`${k}${g}(${u}) + c`,`«1//${k}»${f}(${u}) + c`]),x:"في الدوال الزائدية لا تظهر إشارة سالبة هنا، ونقسم على معامل x."}},
+ r=>{const k=ri(r,2,6);return{q:"ناتج التكامل التالي:",v:F(I(`x e^{${k}x}`)),o:O(`«x//${k}»e^{${k}x} - «1//${k*k}»e^{${k}x} + c`,[`«x//${k}»e^{${k}x} + «1//${k*k}»e^{${k}x} + c`,`«x//${k}»e^{${k}x} - «1//${k}»e^{${k}x} + c`,`«x^2//2»e^{${k}x} + c`]),x:`\`u = x ، v = «1//${k}»e^{${k}x}\``}},
+],
+num:[
+ r=>{const k=ri(r,2,6),a=nz(r,-5,6);return{q:`إذا كان ناتج التكامل على الصورة \`e^{${k}x}(Ax + B) + c\` أوجد B`,v:F(I(`${sum([[a,"x"]])}e^{${k}x}`)),a:qs(Q(-a,k*k)),s:[`\`A = ${a}/${k}\``,`\`B = -A/${k}\` = \`${qs(Q(-a,k*k))}\``],ckf:[`${sum([[a,"x"]])}e^{${k}x}`,`e^{${k}x}(${sum([[Q(a,k),"x"],[Q(-a,k*k),""]])})`]}},
+ r=>{const n=ri(r,1,5);return{q:`ما معامل \`${X(n+1)}\` (بدون ln) في ناتج التكامل؟`,v:F(I(`${X(n)}ln(x)`)),a:qs(Q(-1,(n+1)**2)),s:[`\`u = ln(x) ، dv = ${X(n)}dx ، v = «${X(n+1)}//${n+1}»\``,`\`«${X(n+1)}//${n+1}»ln(x) - «${X(n+1)}//${(n+1)**2}» + c\``,`المعامل: \`${qs(Q(-1,(n+1)**2))}\``],ckf:[`${X(n)}ln(x)`,`«${X(n+1)}//${n+1}»ln(x) - «${X(n+1)}//${(n+1)**2}»`]}},
+ r=>{const m=ri(r,2,6),f=pick(r,["sinh","cosh"]),v=f==="sinh"?qa(Q(m*m+1,2*m),-1):Q(m*m-1,2*m);return{q:"أوجد قيمة التكامل المحدد",v:[{ex:I(`${f}(x)`),lo:0,hi:`ln(${m})`}],a:qs(v),s:[f==="sinh"?`\`cosh(ln(${m})) - cosh(0)\``:`\`sinh(ln(${m})) - sinh(0)\``,f==="sinh"?`\`(${m} + 1/${m})/2 - 1 = ${qs(v)}\``:`\`(${m} - 1/${m})/2 - 0 = ${qs(v)}\``],ck:["def",`${f}(x)`,0,Math.log(m)]}},
+ r=>{const k=nz(r,-8,9),b=nz(r,-6,6),f=pick(r,["cosh","sinh"]);return{q:`ما العدد المضروب في \`${f==="cosh"?"sinh":"cosh"}(${lin(k,b)})\` في ناتج التكامل؟`,v:F(I(`${f}(${lin(k,b)})`)),a:qs(Q(1,k)),s:[`\`u = ${lin(k,b)} ، dx = du/${par(k)}\``,`المعامل: \`${qs(Q(1,k))}\``]}},
+ r=>{const a=nz(r,1,6),b=ri(r,0,5);return{q:"ناتج التكامل المحدد على الصورة `A e + B`. أوجد B",v:[{ex:I(`(${lin(a,b)})e^x `),lo:0,hi:1}],a:""+(a-b),s:[`بالتجزئة: \`F(x) = (${lin(a,b-a)})e^x\``,`\`F(1) = ${b}e\` و \`F(0) = ${b-a}\``,`\`B = -F(0) = ${a-b}\``],ckv:["def",`(${lin(a,b)})e^x`,0,1,b*Math.E+a-b]}},
+ r=>{const m=ri(r,2,7),f=pick(r,["sinh","cosh"]),v=Q(f==="sinh"?m*m-1:m*m+1,2*m);return{q:`أوجد قيمة \`${f}(ln(${m}))\``,a:qs(v),s:[`\`${f}(x) = «e^x ${f==="sinh"?"-":"+"} e^{-x}//2»\``,`\`(${m} ${f==="sinh"?"-":"+"} 1/${m})/2 = ${qs(v)}\``]}},
+],
+ex:[
+ r=>{const k=ri(r,2,5),[f,A]=pick(r,[["sin",`-«x//${k}»cos(${k}x) + «1//${k*k}»sin(${k}x)`],["cos",`«x//${k}»sin(${k}x) + «1//${k*k}»cos(${k}x)`]]);const v=f==="sin"?`-«1//${k}»cos(${k}x)`:`«1//${k}»sin(${k}x)`;return{q:"أوجد التكامل بالتجزئة",v:F(I(`x ${f}(${k}x)`)),n:"الناتج",a:A,i:1,s:[`\`u = x ، dv = ${f}(${k}x)dx ، v = ${v}\``,"`uv - ∫v du`",`\`${A} + c\``],ck:["int",`x ${f}(${k}x)`]}},
+ r=>{const k=ri(r,1,5),a=nz(r,1,4),b=nz(r,-5,5),e=k===1?"e^x":`e^{${k}x}`,A=`${e}(${sum([[Q(a,k),"x"],[qa(Q(b,k),Q(-a,k*k)),""]])})`;const f=`(${lin(a,b)})${e} `;return{q:"أوجد التكامل بالتجزئة",v:F(I(f)),n:"الناتج",a:A,i:1,s:[`\`u = ${lin(a,b)} ، dv = ${e} dx ، v = ${k===1?"":`«1//${k}»`}${e}\``,`\`${A} + c\``],ck:["int",f]}},
+ r=>{const n=ri(r,1,5),A=`«${X(n+1)}//${n+1}»ln(x) - «${X(n+1)}//${(n+1)**2}»`;return{q:"أوجد التكامل بالتجزئة",v:F(I(`${X(n)}ln(x)`)),n:"الناتج",a:A,i:1,s:[`\`u = ln(x) ، du = dx/x ، v = «${X(n+1)}//${n+1}»\``,`\`${A} + c\``],ck:["int",`${X(n)}ln(x)`]}},
+ r=>{const k=nz(r,-6,8),b=nz(r,-6,6),u=lin(k,b),[f,g,s]=pick(r,[["sinh","cosh",1],["cosh","sinh",1],["sech^2","tanh",1],["csch^2","coth",-1]]),A=sum([[Q(s,k),`${g}(${u})`]]);return{q:"أوجد التكامل",v:F(I(`${f}(${u})`)),n:"الناتج",a:A,i:1,s:[`\`u = ${u} ، dx = du/${par(k)}\``,`\`${A} + c\``],ck:["int",`${f}(${u})`]}},
+ r=>{const a=nz(r,1,4);const A=`e^x(${poly([2*a,-2*a,a])})`,f=`${sum([[a,"x^2"]])}e^x `;return{q:"أوجد التكامل بالتجزئة مرتين",v:F(I(f)),n:"الناتج",a:A,i:1,s:[`المرة الأولى: \`${sum([[a,"x^2"]])}e^x - ${2*a}∫x e^x dx\``,"المرة الثانية: `∫x e^x dx = x e^x - e^x`",`\`${A} + c\``],ck:["int",f]}},
+ r=>{const k=ri(r,1,4),t=k===1?"x":k+"x",[f,A,d]=pick(r,[[`tan^{-1}(${t})`,`x tan^{-1}(${t}) - «1//${2*k}»ln(1 + ${k===1?"":k*k}x^2)`,`du = «${k}//1 + ${k===1?"":k*k}x^2»dx`],[`sin^{-1}(${t})`,`x sin^{-1}(${t}) + ${k===1?"":`«1//${k}»`}√(1 - ${k===1?"":k*k}x^2)`,`du = «${k}//√(1 - ${k===1?"":k*k}x^2)»dx`]]);return{q:"أوجد تكامل الدالة العكسية",v:F(I(f)),n:"الناتج",a:A,i:1,s:[`\`u = ${f} ، ${d} ، v = x\``,`\`${A} + c\``],ck:["int",f]}},
+ r=>{const n=ri(r,1,4),[g,d]=pick(r,[["sinh","cosh"],["cosh","sinh"]]);const f=`${n===1?g:`${g}^{${n}}`}(x)${d}(x)`,A=`«1//${n+1}»${g}^{${n+1}}(x)`;return{q:"أوجد التكامل بالتعويض",v:F(I(f)),n:"الناتج",a:A,i:1,s:[`\`u = ${g}(x) ، du = ${d}(x)dx\``,`\`${A} + c\``],ck:["int",f]}},
+],
+err:[
+ r=>{const k=ri(r,2,5);return{q:"أين الخطأ في التكامل بالتجزئة؟",v:F(I(`x e^{${k}x}`)),l:["`u = x ، du = dx`",`\`dv = e^{${k}x}dx ، v = «1//${k}»e^{${k}x}\``,`\`uv + ∫v du = «x//${k}»e^{${k}x} + ∫«1//${k}»e^{${k}x}dx\``,"نكمل التكامل الأخير ونضيف c"],n:2,fix:`\`uv - ∫v du\` والناتج \`«x//${k}»e^{${k}x} - «1//${k*k}»e^{${k}x} + c\``,x:"القانون uv ناقص تكامل v du."}},
+ r=>{const a=ri(r,2,6);return{q:"أين الخطأ في التكامل التالي؟",v:F(I(`${a}x^2e^x `)),l:[`\`= ${a}x^2e^x - ${2*a}∫x e^x dx\``,"`∫x e^x dx = x e^x - e^x`",`\`= ${a}x^2e^x - ${2*a}x e^x - ${2*a}e^x + c\``],n:2,fix:`\`${a}x^2e^x - ${2*a}x e^x + ${2*a}e^x + c\``,x:"السالب خارج القوس يغير إشارة الحد الأخير (نفس الخطأ في مثال المذكرة صفحة 9)."}},
+],
+prob:[
+ r=>{const k=ri(r,2,4),a=nz(r,-5,5),b=nz(r,-5,5),A=Q(a,k),Bv=qa(Q(b,k),Q(-a,k*k));const f=`(${lin(a,b)})e^{${k}x}`;return{q:`الناتج على الصورة \`e^{${k}x}(Ax + B) + c\`. أوجد المطلوب`,v:F(I(f)),p:[[`معامل \`e^{${k}x}\` في v إذا كان \`dv = e^{${k}x}dx\``,qs(Q(1,k))],["`du/dx`",""+a],["A",qs(A)],["B",qs(Bv)]],s:[`\`u = ${lin(a,b)} ، du = ${a}dx\``,`\`v = «1//${k}»e^{${k}x}\``,`\`A = ${a}/${k}\` = \`${qs(A)}\``,`\`B = ${b}/${k} - ${par(a)}/${k*k} = ${qs(Bv)}\``],ckf:[f,`e^{${k}x}(${sum([[A,"x"],[Bv,""]])})`]}},
+ r=>{const a=nz(r,-4,4),b=nz(r,-5,5),c=nz(r,-5,5),B1=b-2*a,C1=c-B1;const f=`(${poly([c,b,a])})e^x `;return{q:"الناتج على الصورة `e^x(Ax^2 + Bx + C)`. أوجد الثوابت",v:F(I(f)),p:[["A",""+a],["B",""+B1],["C",""+C1]],s:[`\`A = ${a}\``,`\`B = ${b} - 2×${par(a)} = ${B1}\``,`\`C = ${c} - ${par(B1)} = ${C1}\``,`\`e^x(${poly([C1,B1,a])}) + c\``],ckf:[f,`e^x(${poly([C1,B1,a])})`]}},
+ r=>{const a=nz(r,-5,5),b=nz(r,-5,5),s=pick(r,[0,1]);const f=`(${lin(a,b)})${s?"cos":"sin"}(x)`;const p=s?[["معامل `x sin(x)`",""+a],["معامل `sin(x)`",""+b],["معامل `cos(x)`",""+a]]:[["معامل `x cos(x)`",""+-a],["معامل `cos(x)`",""+-b],["معامل `sin(x)`",""+a]];const A=s?sum([[a,"x sin(x)"],[b,"sin(x)"],[a,"cos(x)"]]):sum([[-a,"x cos(x)"],[-b,"cos(x)"],[a,"sin(x)"]]);return{q:"أوجد التكامل بالتجزئة ثم اكتب المعاملات",v:F(I(f)),p,s:[`\`u = ${lin(a,b)} ، dv = ${s?"cos":"sin"}(x)dx ، v = ${s?"sin(x)":"-cos(x)"}\``,`\`${A} + c\``,`المعاملات: \`${p.map(z=>z[1]).join(" ، ")}\``],ckf:[f,A]}},
+ r=>{const m=ri(r,2,6),a=nz(r,1,4),ch=Q(m*m+1,2*m),sh=Q(m*m-1,2*m),v=qm(a,qa(ch,-1));return{q:"أوجد التكامل المحدد للدالة الزائدية",v:[{ex:I(`${a===1?"":a}sinh(x)`),lo:0,hi:`ln(${m})`}],p:[[`\`cosh(ln(${m}))\``,qs(ch)],["`cosh(0)`","1"],["قيمة التكامل",qs(v)],[`\`sinh(ln(${m}))\``,qs(sh)]],s:[`\`cosh(ln(${m})) = (${m} + 1/${m})/2 = ${qs(ch)}\``,"`cosh(0) = 1`",`\`${a}×(${qs(ch)} - 1) = ${qs(v)}\``,`\`sinh(ln(${m})) = (${m} - 1/${m})/2 = ${qs(sh)}\``],ckp:[0,0,["def",`${a}sinh(x)`,0,Math.log(m)],0]}},
+]},{ // ================= القياسية والكسور الجزئية
+mcq:[
+ r=>{const a=ri(r,2,9);return{q:"ناتج التكامل التالي:",v:F(I(`«1//√(${a*a} - x^2)»`)),o:O(`sin^{-1}(«x//${a}») + c`,[`«1//${a}»sin^{-1}(«x//${a}») + c`,`sin^{-1}(«x//${a*a}») + c`,`«1//${a}»tan^{-1}(«x//${a}») + c`]),x:`\`a^2 = ${a*a}\` إذن \`a = ${a}\``}},
+ r=>{const a=ri(r,2,9);return{q:"ناتج التكامل التالي:",v:F(I(`«1//x^2 + ${a*a}»`)),o:O(`«1//${a}»tan^{-1}(«x//${a}») + c`,[`tan^{-1}(«x//${a}») + c`,`«1//${a*a}»tan^{-1}(«x//${a*a}») + c`,`sin^{-1}(«x//${a}») + c`]),x:`\`a = ${a}\` ولا ننسى القسمة على a.`}},
+ r=>{let a,b;do{a=nz(r,-5,5);b=nz(r,-5,5)}while(a===b);const k=ri(r,0,2),n=lin(nz(r,2,5),nz(r,-6,6)),A=lin(1,-a),Bb=lin(1,-b),K=ri(r,2,7);const c=[`«A//${A}» + «B//${Bb}»`,`«A//${A}» + «B//(${A})^2»`,`«A//${A}» + «Bx + C//x^2 + ${K}»`],d=[`(${A})(${Bb})`,`(${A})^2`,`(${A})(x^2 + ${K})`];return{q:"الصورة الصحيحة للكسور الجزئية للكسر التالي:",v:F(`«${n}//${d[k]}»`),o:O(c[k],[k===0?`«A//(${A})(${Bb})» + B`:k===1?`«A//${A}» + «B//${A}»`:`«A//${A}» + «B//x^2 + ${K}»`,k===0?`«Ax + B//${A}»`:k===1?`«A//(${A})^2»`:`«Ax + B//${A}»`,k===0?`«A//${A}» - «A//${Bb}»`:`A + «B//${A}»`]),x:["عاملان مختلفان: كسر لكل عامل.","عامل مكرر: كسر للقوة الأولى وكسر للقوة الثانية.","عامل تربيعي لا يتحلل: بسطه Bx + C."][k]}},
+ r=>{const a=ri(r,2,4),b=ri(r,1,3),c=nz(r,-6,6);const n=poly([c,nz(r,-5,5),nz(r,1,4),nz(r,1,3)]),d=poly([ri(r,1,6),-a-b,1]);return{q:"أول خطوة لحل التكامل التالي هي:",v:F(I(`«${n}//${d}»`)),o:["القسمة المطولة","التعويض بالمقام مباشرة","كتابة الكسور الجزئية مباشرة","التكامل بالتجزئة"],x:"درجة البسط 3 أكبر من درجة المقام 2."}},
+],
+num:[
+ r=>{const p=pf2(r);return{q:`في الكسور الجزئية \`«A//${lin(1,-p.a)}» + «B//${lin(1,-p.b)}»\` أوجد A`,v:F(`«${p.num}//${p.den}»`),a:""+p.A,s:[`نعوض \`x = ${p.a}\` في \`${p.num} = A(${lin(1,-p.b)}) + B(${lin(1,-p.a)})\``,`\`${p.n(p.a)} = ${p.a-p.b}A\` إذن \`A = ${p.A}\``]}},
+ r=>{const p=pf2(r);return{q:`في الكسور الجزئية \`«A//${lin(1,-p.a)}» + «B//${lin(1,-p.b)}»\` أوجد B`,v:F(`«${p.num}//${p.den}»`),a:""+p.B,s:[`نعوض \`x = ${p.b}\` في \`${p.num} = A(${lin(1,-p.b)}) + B(${lin(1,-p.a)})\``,`\`${p.n(p.b)} = ${p.b-p.a}B\` إذن \`B = ${p.B}\``]}},
+ r=>{const a=nz(r,-5,5),A=nz(r,-5,5),B1=nz(r,-7,7);return{q:`في الكسور الجزئية \`«A//${lin(1,-a)}» + «B//(${lin(1,-a)})^2»\` أوجد B`,v:F(`«${lin(A,B1-A*a)}//(${lin(1,-a)})^2»`),a:""+B1,s:[`\`${lin(A,B1-A*a)} = A(${lin(1,-a)}) + B\``,`بالتعويض \`x = ${a}\` : \`B = ${par(A)}×${par(a)} + ${par(B1-A*a)} = ${B1}\``]}},
+ r=>{const a=ri(r,2,8);return{q:"قيمة التكامل المحدد تساوي `kπ`. أوجد k",v:[{ex:I(`«1//x^2 + ${a*a}»`),lo:0,hi:a}],a:qs(Q(1,4*a)),s:[`\`«1//${a}»tan^{-1}(«x//${a}»)\` من 0 إلى ${a}`,`\`tan^{-1}(1) = π/4\` إذن \`k = 1/(4×${a})\` = \`${qs(Q(1,4*a))}\``],ckv:["def",`1/(x^2+${a*a})`,0,a,Math.PI/(4*a)]}},
+ r=>{const c=[nz(r,-6,6),nz(r,-5,5),nz(r,1,4)],a=nz(r,-3,3),R=qs(ev(c,a));return{q:"أوجد باقي القسمة المطولة",v:F(`«${poly(c)}//${lin(1,-a)}»`),a:R,s:[`ناتج القسمة: \`${lin(c[2],c[1]+c[2]*a)}\``,`الباقي: \`${evS(c,a)} = ${R}\` (قيمة البسط عند \`x = ${a}\`)`]}},
+ r=>{const a=ri(r,2,9);return{q:`ما العدد المضروب في \`ln|«x - ${a}//x + ${a}»|\` في ناتج التكامل؟`,v:F(I(`«1//x^2 - ${a*a}»`)),a:qs(Q(1,2*a)),s:[`\`a = ${a}\` والمعامل \`1/(2a) = 1/${2*a}\``]}},
+],
+ex:[
+ r=>{const a=ri(r,2,9),k=nz(r,1,5);const f=`«${k}//x^2 + ${a*a}»`,A=sum([[Q(k,a),`tan^{-1}(«x//${a}»)`]]);return{q:"أوجد التكامل",v:F(I(f)),n:"الناتج",a:A,i:1,s:[`\`a = ${a}\` والقانون \`«1//a»tan^{-1}(«x//a»)\``,`\`${A} + c\``],ck:["int",f]}},
+ r=>{const a=ri(r,2,9),k=nz(r,1,6);const f=`«${k}//√(${a*a} - x^2)»`,A=sum([[k,`sin^{-1}(«x//${a}»)`]]);return{q:"أوجد التكامل",v:F(I(f)),n:"الناتج",a:A,i:1,s:[`\`a = ${a}\` والقانون \`sin^{-1}(«x//a»)\``,`\`${A} + c\``],ck:["int",f]}},
+ r=>{const a=ri(r,2,7),f=`«1//x^2 - ${a*a}»`,A=`«1//${2*a}»ln|«x - ${a}//x + ${a}»|`;return{q:"أوجد التكامل",v:F(I(f)),n:"الناتج",a:A,i:1,s:[`\`a = ${a}\` والقانون \`«1//2a»ln|«x-a//x+a»|\``,`\`${A} + c\``],ck:["int",f]}},
+ r=>{const p=pf2(r),f=`«${p.num}//${p.den2}»`,A=sum([[p.A,lnx(p.a)],[p.B,lnx(p.b)]]);return{q:"أوجد التكامل بالكسور الجزئية",v:F(I(f)),n:"الناتج",a:A,i:1,s:[`المقام: \`${p.den}\``,`\`A = ${p.A} ، B = ${p.B}\``,`\`${A} + c\``],ck:["int",f]}},
+ r=>{const a=nz(r,-5,5),A=nz(r,-5,5),B1=nz(r,-7,7),f=`«${lin(A,B1-A*a)}//(${lin(1,-a)})^2»`,R=sum([[A,lnx(a)],[-B1,`«1//${lin(1,-a)}»`]]);return{q:"أوجد التكامل (المقام مكرر)",v:F(I(f)),n:"الناتج",a:R,i:1,s:[`\`A = ${A} ، B = ${B1}\``,`\`∫«B//(x-a)^2»dx = «-B//x-a»\``,`\`${R} + c\``],ck:["int",f]}},
+ r=>{const a=nz(r,-4,4),m=2*nz(r,1,3),b=nz(r,-5,5),R=nz(r,-7,7),n=[R-b*a,b-m*a,m],f=`«${poly(n)}//${lin(1,-a)}»`,A=sum([[m/2,"x^2"],[b,"x"],[R,lnx(a)]]);return{q:"أوجد التكامل بالقسمة المطولة",v:F(I(f)),n:"الناتج",a:A,i:1,s:[`ناتج القسمة \`${lin(m,b)}\` والباقي \`${R}\``,`\`∫(${lin(m,b)})dx + ${par(R)}∫«dx//${lin(1,-a)}»\``,`\`${A} + c\``],ck:["int",f]}},
+ r=>{const K=ri(r,2,9),a=nz(r,1,5),f=`«${2*a}x//x^2 + ${K}»`,A=sum([[a,`ln(x^2 + ${K})`]]);return{q:"أوجد التكامل",v:F(I(f)),n:"الناتج",a:A,i:1,s:[`البسط مضاعف لمشتقة المقام \`2x\``,`\`${A} + c\``],ck:["int",f]}},
+],
+err:[
+ r=>{const a=nz(r,-5,5),B1=ri(r,2,7);const u=lin(1,-a);return{q:"أين الخطأ في التكامل التالي؟",v:F(I(`«${sum([[1,"x"],[B1-a,""]])}//(${u})^2»`)),l:[`نكتب \`«A//${u}» + «B//(${u})^2»\``,`\`A = 1 ، B = ${B1}\``,`\`∫«A//${u}»dx = ln|${u}|\``,`\`∫«B//(${u})^2»dx = ${B1}ln|(${u})^2|\``],n:3,fix:`\`∫«${B1}//(${u})^2»dx = «-${B1}//${u}» + c\``,x:"الأس -2 فنستخدم قانون القوى، ولا نستخدم ln إلا مع الأس -1."}},
+ r=>{const a=ri(r,2,9);return{q:"أين الخطأ في التكامل التالي؟",v:F(I(`«1//x^2 + ${a*a}»`)),l:["نقارن مع `«1//x^2 + a^2»`",`\`a^2 = ${a*a}\``,`\`a = ${a*a}\``,"نعوض في `«1//a»tan^{-1}(«x//a»)`"],n:2,fix:`\`a = √${a*a} = ${a}\` والناتج \`«1//${a}»tan^{-1}(«x//${a}») + c\``,x:"العدد في المقام هو a² فنأخذ جذره."}},
+],
+prob:[
+ r=>{const p=pf2(r);const f=`«${p.num}//${p.den2}»`;return{q:`أوجد التكامل بالكسور الجزئية، حيث \`«A//${lin(1,-p.a)}» + «B//${lin(1,-p.b)}»\``,v:F(I(f)),p:[["مجموع المعاملين `A + B`",""+(p.A+p.B)],["A",""+p.A],["B",""+p.B],[`معامل \`${lnx(p.b)}\` في الناتج`,""+p.B]],s:[`\`${p.num} = A(${lin(1,-p.b)}) + B(${lin(1,-p.a)})\``,`معامل x: \`A + B = ${p.A+p.B}\``,`عند \`x = ${p.a}\` : \`A = ${p.A}\``,`عند \`x = ${p.b}\` : \`B = ${p.B}\``,`\`${sum([[p.A,lnx(p.a)],[p.B,lnx(p.b)]])} + c\``],ckf:[f,sum([[p.A,lnx(p.a)],[p.B,lnx(p.b)]])]}},
+ r=>{const a=nz(r,-3,3),K=ri(r,1,5),A=nz(r,-4,4),B1=nz(r,-4,4),C1=nz(r,-4,4);// A(x²+K)+(Bx+C)(x-a)
+  const n=[A*K-C1*a,C1-B1*a,A+B1];const den=`(${lin(1,-a)})(x^2 + ${K})`,f=`«${poly(n)}//${den}»`;return{q:`أوجد ثوابت الكسور الجزئية \`«A//${lin(1,-a)}» + «Bx + C//x^2 + ${K}»\``,v:F(f),p:[["A",""+A],["B",""+B1],["C",""+C1]],s:[`\`${poly(n)} = A(x^2 + ${K}) + (Bx + C)(${lin(1,-a)})\``,`عند \`x = ${a}\` : \`${a*a+K}A = ${qs(ev(n,a))}\` إذن \`A = ${A}\``,`معامل \`x^2\` : \`A + B = ${n[2]}\` إذن \`B = ${B1}\``,`معامل x : \`C - ${par(a)}B = ${n[1]}\` إذن \`C = ${C1}\``],cke:[f,`«${A}//${lin(1,-a)}» + «${lin(B1,C1)}//x^2 + ${K}»`]}},
+ r=>{const p=pf2(r),m=nz(r,-3,4),d=[p.a*p.b,-(p.a+p.b),1],R=[-(p.A*p.b+p.B*p.a),p.A+p.B],n=[m*d[0]+R[0],m*d[1]+R[1],m];const f=`«${poly(n)}//${poly(d)}»`,A=sum([[m,"x"],[p.A,lnx(p.a)],[p.B,lnx(p.b)]]);return{q:`درجة البسط تساوي درجة المقام، فابدأ بالقسمة ثم جزّئ كسر الباقي إلى \`«A//${lin(1,-p.a)}» + «B//${lin(1,-p.b)}»\``,v:F(I(f)),p:[["ناتج القسمة",""+m],["معامل x في الباقي",""+R[1]],["الحد المطلق في الباقي",""+R[0]],["A",""+p.A],["B",""+p.B]],s:[`ناتج القسمة: \`${m}\``,`الباقي: \`${lin(R[1],R[0])}\` أي معامل x هو \`${R[1]}\` والحد المطلق \`${R[0]}\``,`\`A = ${p.A} ، B = ${p.B}\``,`\`${A} + c\``],ckf:[f,A]}},
+ r=>{const a=nz(r,-4,4),A=nz(r,-5,5),B1=nz(r,-7,7),f=`«${lin(A,B1-A*a)}//${poly([a*a,-2*a,1])}»`,R=sum([[A,lnx(a)],[-B1,`«1//${lin(1,-a)}»`]]);return{q:`المقام مكرر \`(${lin(1,-a)})^2\`. أوجد \`«A//${lin(1,-a)}» + «B//(${lin(1,-a)})^2»\` ثم التكامل`,v:F(I(f)),p:[["A",""+A],["B",""+B1],[`معامل \`${lnx(a)}\` في الناتج`,""+A],[`معامل \`«1//${lin(1,-a)}»\` في الناتج`,""+-B1]],s:[`\`${lin(A,B1-A*a)} = A(${lin(1,-a)}) + B\``,`معامل x: \`A = ${A}\``,`عند \`x = ${a}\` : \`B = ${B1}\``,`\`${R} + c\` ومعامل الحد الثاني \`${-B1}\``],ckf:[f,R]}},
+]}]};
+
+return mkGen})();
+const UNITS=[["derivatives","المشتقات","العليا والجزئية وتطبيقات التفاضل"],["integration","التكامل","المحدد وغير المحدد والتعويض"],["parts","التجزئة والزائدية","التجزئة والدوال الزائدية والعكسية"],["fractions","الكسور الجزئية","الدوال القياسية والكسور الجزئية"],["final","النهائي","شامل لكل المقرر"]];
+const LAW=[[["السرعة والعجلة","v = dS/dt ، a = dv/dt"],["مجموع الجزئيتين","U = f_x + f_y"],["المختلطة","f_{xy} = f_{yx}"],["الضرب","(uv)' = uv' + vu'"],["قاعدة السلسلة","sin(u) ← cos(u)·u' ، e^u ← e^u·u' ، ln(u) ← u'/u"]],
+[["القوى","∫u^{n}du = «u^{n+1}//n+1» (n ≠ -1)"],["اللوغريتم","∫«du//u» = ln|u|"],["المثلثية","∫sin(u) = -cos(u) ، ∫cos(u) = sin(u)"],["المثلثية 2","∫sec^2(u) = tan(u) ، ∫csc^2(u) = -cot(u)"],["الأسية","∫e^u du = e^u"],["المحدد","F(b) - F(a)"]],
+[["التجزئة","∫u dv = uv - ∫v du"],["الزائدية","∫sinh(u) = cosh(u) ، ∫cosh(u) = sinh(u)"],["الزائدية 2","∫sech^2(u) = tanh(u) ، ∫csch^2(u) = -coth(u)"],["مشتقات عكسية","sin^{-1}(x) ← «1//√(1-x^2)» ، tan^{-1}(x) ← «1//1+x^2»"]],
+[["sin⁻¹","∫«du//√(a^2-u^2)» = sin^{-1}(«u//a»)"],["tan⁻¹","∫«du//u^2+a^2» = «1//a»tan^{-1}(«u//a»)"],["ln","∫«du//u^2-a^2» = «1//2a»ln|«u-a//u+a»|"],["عوامل مختلفة","«A//x-a» + «B//x-b»"],["عامل مكرر","«A//x-a» + «B//(x-a)^2»"],["عامل لا يتحلل","«A//x-a» + «Bx+C//x^2+k»"]]];
+const T={mcq:["اختر الإجابة الصحيحة",1],tf:["ضع صح أو خطأ",1],fill:["أكمل الفراغ",1],num:["احسب",2],ex:["اكتب الدالة الناتجة",3],err:["استخرج الخطوة الخطأ",2],match:["صِل بين العمودين",2],order:["رتّب الخطوات",2],short:["أجب باختصار",2],prob:["حل المسائل",6]};
+const NF=6;
+const ORD=["الأول","الثاني","الثالث","الرابع","الخامس","السادس","السابع","الثامن","التاسع","العاشر"];
+const $=i=>document.getElementById(i);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>"&#"+c.charCodeAt(0)+";");
+const LTR=/[A-Za-z0-9|(][A-Za-z0-9ₓᵧᵗ⁻¹²³₀-₉|()=+\-.<>×÷\s]*[A-Za-z0-9ₓᵧᵗ¹²³₀-₉|)]/g;
+const mk=s=>{s=esc(s);let p;do{p=s;s=s.replace(/«([^«»]*?)\/\/([^«»]*)»/g,'<span class="fr"><span>$1</span><span>$2</span></span>').replace(/([\^_])\{([^{}]*)\}/g,(m,a,b)=>a==="^"?`<sup>${b}</sup>`:`<sub>${b}</sub>`)}while(s!==p);
+  return s.replace(/\^(-?\d+|[a-z])/gi,"<sup>$1</sup>").replace(/_([a-z])/gi,"<sub>$1</sub>")};
+const plain=s=>{let h="",e=0;for(const m of s.matchAll(LTR)){while(/\)$/.test(m[0])&&m[0].split(")").length>m[0].split("(").length)m[0]=m[0].slice(0,-1).trimEnd();while(m[0][0]==="("&&m[0].split("(").length>m[0].split(")").length){m[0]=m[0].slice(1);m.index++}h+=esc(s.slice(e,m.index))+`<bdi dir="ltr">${esc(m[0])}</bdi>`;e=m.index+m[0].length}return h+esc(s.slice(e))};
+const fmt=s=>s.split("`").map((p,i)=>i%2?`<code>${mk(p)}</code>`:plain(p)).join("");
+const lat=s=>/[\u0600-\u06ff]/.test(s)||s.includes("`")?fmt(s):`<code>${mk(s)}</code>`;
+const rng=s=>()=>{s|=0;s=s+0x6D2B79F5|0;let t=Math.imul(s^s>>>15,1|s);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296};
+const hash=s=>[...s].reduce((h,c)=>Math.imul(h,31)+c.charCodeAt(0)|0,7);
+const shuf=(a,r)=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=r()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
+const num=s=>s.replace(/[٠-٩]/g,d=>"٠١٢٣٤٥٦٧٨٩".indexOf(d));
+const nc=s=>num(s||"").replace(/\s+/g,"");
+const nt=s=>nc(s).toLowerCase().replace(/[\u064b-\u0652ـ]/g,"").replace(/[أإآ]/g,"ا").replace(/ة/g,"ه").replace(/ى/g,"ي").replace(/(.)[;.]$/,"$1");
+const pts=n=>n===1?"درجة واحدة":n===2?"درجتان":n<=10?n+" درجات":n+" درجة";
+
+let S={u:0,f:0,ex:{}};
+const KEY="calc2-exams";
+try{S=Object.assign(S,JSON.parse(localStorage.getItem(KEY)||"{}"))}catch(e){}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
+const id=(u=S.u,f=S.f)=>u+"-"+f;
+const st=()=>S.ex[id()]||(S.ex[id()]={a:{},m:{},done:false,seed:Math.random()*1e9|0});
+
+const GEN=mkGen(rng,shuf);
+const th=(c,t,f,n=1)=>Array.from({length:n},(_,j)=>{const l=BANK[c][t];return l[(f*n+j)%l.length]});
+const gens=(c,t,f,n,r)=>{const l=GEN[c][t],o=shuf([...l.keys()],rng(hash("g"+c+t)));return Array.from({length:n},(_,j)=>({...l[o[(f*n+j)%l.length]](r),t}))};
+function build(u,f,seed){
+  const fx=f<NF,r=rng(fx?hash("exam"+u+"-"+f):seed),qs=[],k=(c,t)=>fx?f:r()*999|0;
+  if(!fx)for(let i=0;i<5;i++)r();
+  if(u<4){
+    const c=u;
+    for(const[t,n]of[["mcq",2],["tf",3],["fill",1],["short",1]])qs.push(...(fx?th(c,t,f,n):shuf(BANK[c][t],r).slice(0,n)));
+    const p=fx?f%2:r()<.5?0:1;qs.push(th(c,p?"order":"match",fx?f>>1:r()*3|0)[0]);
+    for(const[t,n]of[["mcq",2],["num",4],["ex",2],["err",1],["prob",2]])qs.push(...gens(c,t,k(),n,r));
+  }else{
+    for(let c=0;c<4;c++)qs.push(th(c,"mcq",fx?f*2+c:k())[0],th(c,"tf",fx?f*3+c:k())[0],...gens(c,"prob",fx?f+c:k(),1,r));
+    const a=fx?f%4:r()*4|0;
+    qs.push(th(a,"fill",k()+1)[0],th((a+2)%4,"fill",k()+3)[0],th((a+1)%4,"short",k()+2)[0],th((a+3)%4,(fx?f%2:r()<.5)?"order":"match",fx?f>>1:k())[0]);
+    for(const c of[0,1,2,3].filter(c=>c!==a))qs.push(...gens(c,"num",k(),1,r));
+    qs.push(...gens(1+f%2,"ex",k(),1,r),...gens(f%2?0:3,"ex",k(),1,r));
+  }
+  return Object.keys(T).flatMap(t=>{const l=qs.filter(q=>q.t===t);return t==="tf"||t==="mcq"?shuf(l,r):l});
+}
+const vals=s=>{s=num(String(s||"")).replace(/[\s\u200e\u200f]/g,"").replace(/[٫،,]/g,".").replace(/[−–]/g,"-").replace(/٪/g,"%");
+  const m=s.match(/^([+-]?(?:\d+\.?\d*|\.\d+))(?:[\/÷](\d+\.?\d*|\.\d+))?(%?)$/);if(!m)return[];const v=m[1]/(m[2]||1);return m[3]?[v,v/100]:[v]};
+const okNum=(v,s)=>{const a=Math.abs(v),tol=a===0?1e-3:a<.01?6e-5:a<.1?12e-4:Math.max(.0051,Math.min(a*.005,.06));return vals(s).some(x=>Math.abs(x-v)<=tol+1e-9)};
+const okA=(a,v)=>okNum(vals(a)[0],v);
+const vis=v=>`<div class="vis">${[v].flat().map(b=>`<div class="big-ex">${b.lo!==undefined?`<span class="int"><b>∫</b><span><i>${esc(b.hi)}</i><i>${esc(b.lo)}</i></span></span>${mk(b.ex.replace(/^∫/,""))}`:mk(b.ex)}</div>`).join("")}</div>`;
+const step=s=>typeof s==="string"?`<p>${fmt(s)}</p>`:vis(s);
+const perm=(q,n)=>shuf([...Array(n).keys()],rng(hash(q.q+q.t)));
+const linePerm=q=>{const p=perm(q,q.l.length);return p.every((x,i)=>x===i)?p.reverse():p};
+const max=q=>T[q.t][1];
+const self=q=>q.t==="short";
+function mark(q,a,m){
+  switch(q.t){
+    case"mcq":return a===0?1:0;
+    case"tf":return a===q.a?1:0;
+    case"fill":return a&&q.a.some(x=>nt(x)===nt(a))?1:0;
+    case"num":return okA(q.a,a)?2:0;
+    case"err":return a===q.n?2:0;
+    case"ex":return a&&sameEx(q.a,a,q.i)?3:0;
+    case"prob":return Math.round(24*q.p.filter((p,i)=>okA(p[1],(a||[])[i])).length/q.p.length)/4;
+    case"match":return Math.round(4*q.p.filter((p,i)=>a&&a[i]!=null&&a[i]!==""&&q.p[a[i]][1]===p[1]).length/q.p.length)/2;
+    case"order":return a&&a.length===q.l.length&&a.every((x,i)=>q.l[x]===q.l[i])?2:0;
+    default:return m??0;
+  }
+}
+const answered=(q,a)=>Array.isArray(a)?a.some(x=>x!=null&&x!=="")&&(q.t!=="order"||a.length===q.l.length):a!=null&&a!=="";
+const box=(i,k,v,done,ok,lab,cls="")=>`<input id="q${i}${k==null?"":"-"+k}" data-q="${i}" ${k==null?"":`data-k="${k}"`} class="${cls} ${done?(ok?"good":"bad"):""}" aria-label="${esc(lab)}" autocomplete="off" autocorrect="off" spellcheck="false" value="${esc(v||"")}" ${done?"disabled":""}>`;
+const extra=q=>(q.v||[]).map(vis).join("");
+const hintEx=a=>!a?"مثال للكتابة: <code>(2/3)x^6 - 5x + ln|x-2|</code>":readable(a)?"تمت قراءة الإجابة.":"لم أستطع قراءة الإجابة بعد، راجع الأقواس.";
+function body(q,i,a,done){
+  const dis=done?"disabled":"",b=(v,on,cls,txt)=>`<button data-q="${i}" data-v="${v}" aria-pressed="${on}" class="${cls}" ${dis}>${txt}</button>`;
+  switch(q.t){
+    case"mcq":return`<div class="opts">${perm(q,4).map(k=>b(k,a===k,done?(k===0?"good":a===k?"bad":""):"",lat(q.o[k]))).join("")}</div>`;
+    case"tf":return`<div class="opts two">${[[true,"صح"],[false,"خطأ"]].map(([v,t])=>b(v,a===v,done?(v===q.a?"good":a===v?"bad":""):"",t)).join("")}</div>`;
+    case"fill":return`<input id="q${i}" data-q="${i}" aria-label="إجابتك" placeholder="اكتب الإجابة" autocomplete="off" autocapitalize="off" spellcheck="false" value="${esc(a||"")}" ${dis}>`;
+    case"num":return box(i,null,a,done,done&&okA(q.a,a),"الناتج","numin")+(done?"":'<p class="hint">اكتب عدداً أو كسراً مثل <code>3/8</code></p>');
+    case"ex":return`<div class="exr"><span>${mk(q.n==="الناتج"?"":q.n+" =")}</span>${box(i,null,a,done,done&&mark(q,a),"الدالة الناتجة").replace("<input",'<input autocapitalize="off" dir="ltr"')}</div>${done?"":`<div class="keys">${["x",...(/y/.test((q.v[0]||{}).ex||"")&&/f\(x,y\)/.test(q.v[0].ex)?["y"]:[]),...(/^S/.test(q.v[0].ex)?["t"]:[]),"^","(",")","/","e^","ln","sin","cos","√","|"].map(k=>`<button type="button" data-ins="${k}" data-for="q${i}">${k}</button>`).join("")}</div><p class="hint" id="h${i}">${hintEx(a)}</p>`}`;
+    case"prob":return q.p.map((p,k)=>`<div class="part"><label for="q${i}-${k}">${k+1}) ${fmt(p[0])}</label>${box(i,k,(a||[])[k],done,done&&okA(p[1],(a||[])[k]),p[0].replace(/[`{}«»]/g,""))}</div>`).join("");
+    case"err":return`<div class="lines steps"><div>${q.l.map((l,k)=>b(k,a===k,done?(k===q.n?"good":a===k?"bad":""):"",`<i>${k+1}</i><span>${fmt(l)}</span>`)).join("")}</div></div>${done?"":'<p class="hint">اضغط على الخطوة الخطأ.</p>'}`;
+    case"match":return q.p.map((p,k)=>`<div class="pair"><div>${lat(p[0])}</div><select id="q${i}-${k}" data-q="${i}" data-k="${k}" aria-label="مقابل ${esc(p[0].replace(/[`{}«»]/g,""))}" ${dis}><option value="">اختر</option>${perm(q,q.p.length).map(z=>`<option value="${z}" ${String((a||[])[k])===String(z)?"selected":""}>${/[؀-ۿ]/.test(q.p[z][1])?"":"&#8206;"}${esc(q.p[z][1].replace(/`/g,""))}${/[؀-ۿ]/.test(q.p[z][1])?"":"&#8206;"}</option>`).join("")}</select></div>`).join("");
+    case"order":{const s=a||[];return`<div class="lines steps"><div>${linePerm(q).map(k=>{const w=s.indexOf(k);return`<button data-q="${i}" data-v="${k}" data-used="${w>=0}" ${dis}><i>${w>=0?w+1:"·"}</i><span>${fmt(q.l[k])}</span></button>`}).join("")}</div></div>${done?"":'<p class="hint">اضغط الخطوات بالترتيب الصحيح، واضغط الخطوة مرة أخرى لإلغائها.</p>'}`}
+    case"short":return`<textarea rows="3" id="q${i}" data-q="${i}" aria-label="إجابتك" placeholder="اكتب إجابتك" ${dis}>${esc(a||"")}</textarea>`;
+  }
+}
+function feedback(q,i,a,m){
+  const x=q.x?`<p>${fmt(q.x)}</p>`:"";
+  const sol=q.s?`<p><b>الحل</b></p>${q.s.map(step).join("")}`:"";
+  if(self(q))return`<div class="fb self"><p><b>الإجابة النموذجية</b></p>${q.s.map(l=>`<p>${fmt(l)}</p>`).join("")}<div class="marks"><span>قيّم إجابتك:</span>${[0,1,2].map(v=>`<button data-m="${i}" data-v="${v}" aria-pressed="${m===v}">${v===.5?"½":v}</button>`).join("")}</div></div>`;
+  const g=mark(q,a),full=g===max(q);let r="";
+  if(q.t==="fill"&&!full)r=`<p>الإجابة: <b>${lat(q.a[0])}</b></p>`;
+  if(q.t==="num"&&!full)r=`<p>الناتج الصحيح: <code>${esc(q.a)}</code></p>`;
+  if(q.t==="err")r=`<p>الخطأ في الخطوة ${q.n+1}، والصحيح:</p><p>${fmt(q.fix)}</p>`;
+  if(q.t==="ex"&&!full)r=`<p>الناتج الصحيح: <code>${mk(q.a+(q.i?" + c":""))}</code></p>`;
+  if(q.t==="prob"&&!full)r=q.p.map((p,k)=>`<p>${k+1}) ${fmt(p[0])}: <code>${esc(p[1])}</code></p>`).join("");
+  if(q.t==="match"&&!full)r=q.p.map(p=>`<p>${lat(p[0])} ← ${lat(p[1])}</p>`).join("");
+  if(q.t==="order"&&!full)r=`<p>الترتيب الصحيح:</p>${q.l.map((l,k)=>`<p>${k+1}) ${fmt(l)}</p>`).join("")}`;
+  return`<div class="fb ${full?"good":""}"><p><b>${full?"إجابة صحيحة":g?"صحيحة جزئياً":answered(q,a)?"إجابة خاطئة":"لم تجب"}</b> (${g} من ${max(q)})</p>${r}${x}${sol}</div>`;
+}
+let Q=[];
+const total=()=>Q.reduce((s,q)=>s+max(q),0);
+const score=()=>{const e=st();return Q.reduce((s,q,i)=>s+mark(q,e.a[i],e.m[i]),0)};
+function qHtml(i){const q=Q[i],e=st();return`<p><b>${i+1}.</b> ${fmt(q.q)}</p>${extra(q)}${body(q,i,e.a[i],e.done)}${e.done?feedback(q,i,e.a[i],e.m[i]):""}`}
+function drawQ(i){const el=$("w"+i),l=el.querySelector(".lines"),x=l?l.scrollLeft:0;el.innerHTML=qHtml(i);const n=el.querySelector(".lines");if(n)n.scrollLeft=x}
+function top_(){
+  const e=st(),U=UNITS[S.u];
+  $("tabs").innerHTML=UNITS.map((u,i)=>`<button role="tab" data-u="${i}" aria-selected="${i===S.u}">${u[1]}</button>`).join("");
+  $("title").textContent=S.u===4?"الامتحان النهائي":U[1];
+  $("info").textContent=`${U[2]} · ${Q.length} سؤالاً · ${total()} درجة`;
+  $("forms").innerHTML=[0,1,2,3,4,5,6].map(f=>{const x=S.ex[id(S.u,f)];return`<button data-f="${f}" aria-pressed="${f===S.f}">${f<NF?"نموذج "+(f+1):"عشوائي"}<small>${x&&x.done?`${x.s}/${x.t}`:x&&Object.keys(x.a).length?"بدأت":f<NF?"جديد":"أرقام جديدة كل مرة"}</small></button>`}).join("");
+  const left=Q.filter((q,i)=>self(q)&&e.m[i]==null).length;
+  $("score").hidden=!e.done;
+  if(e.done){const s=score(),p=Math.round(s/total()*100);
+    $("score").innerHTML=`<b>${s}/${total()}</b><p>${left?`قيّم ${left===1?"سؤالاً واحداً":left===2?"سؤالين":left+" أسئلة"} من الأسئلة المقالية بنفسك لتكتمل الدرجة.`:`نسبتك ${p}%. ${p>=85?"ممتاز، أنت جاهز.":p>=60?"جيد، راجع الأسئلة الحمراء.":"راجع المحاضرة ثم جرّب نموذجاً آخر."}`}</p><div><button class="alt" id="redo">أعد هذا النموذج</button></div>`}
+  count();
+}
+function count(){const e=st(),n=Q.filter((q,i)=>answered(q,e.a[i])).length;$("count").textContent=e.done?"تم التصحيح":`أجبت ${n} من ${Q.length}`;$("submit").hidden=e.done}
+function draw(){
+  const e=st();Q=build(S.u,S.f,e.seed);let h="",g=0;
+  for(const t in T){const ix=Q.map((q,i)=>q.t===t?i:-1).filter(i=>i>=0);if(!ix.length)continue;
+    h+=`<section class="g"><h3>السؤال ${ORD[g++]}: ${T[t][0]}<span>${pts(ix.length*T[t][1])}</span></h3>${ix.map(i=>`<div class="q" id="w${i}">${qHtml(i)}</div>`).join("")}</section>`}
+  $("exam").innerHTML=h;$("law").innerHTML=(S.u===4?LAW.flat():LAW[S.u]).map(l=>`<div><dt>${l[0]}</dt><dd>${`<code>${mk(l[1])}</code>`}</dd></div>`).join("");top_();save();
+}
+const tag=()=>UNITS[S.u][0]+"-"+(S.f<NF?S.f+1:"random");
+function go(u,f){S.u=u;S.f=f;draw();try{history.replaceState(null,"","#"+tag())}catch(e){}scrollTo(0,0);const t=$("tabs"),b=t.children[u];b.scrollIntoView({block:"nearest",inline:"center"})}
+const fresh=()=>{delete S.ex[id()]};
+const upd=()=>{const e=st();if(e.done){e.s=score();e.t=total()}save();top_()};
+
+$("tabs").onclick=e=>{const b=e.target.closest("[data-u]");if(b){const u=+b.dataset.u;go(u,u===S.u?S.f:0)}};
+$("forms").onclick=e=>{const b=e.target.closest("[data-f]");if(!b)return;const f=+b.dataset.f;if(f===NF&&S.f===NF)fresh();go(S.u,f)};
+$("change").onclick=()=>{
+  if(S.f===NF){fresh();return go(S.u,NF)}
+  const n=[1,2,3,4,5].map(d=>(S.f+d)%NF).find(f=>!(S.ex[id(S.u,f)]||{}).done);
+  if(n==null){S.f=NF;fresh();return go(S.u,NF)}
+  go(S.u,n)};
+$("submit").onclick=()=>{const e=st();e.done=true;e.s=score();e.t=total();draw();$("score").scrollIntoView({block:"center"})};
+$("score").onclick=e=>{if(e.target.id==="redo"){const s=st().seed;S.ex[id()]={a:{},m:{},done:false,seed:s};go(S.u,S.f)}};
+$("exam").onclick=ev=>{
+  const b=ev.target.closest("button");if(!b)return;const e=st();
+  if(b.dataset.ins){const el=$(b.dataset.for),p=el.selectionStart??el.value.length,z=el.selectionEnd??p;el.focus();el.setRangeText(b.dataset.ins,p,z,"end");el.dispatchEvent(new Event("input",{bubbles:true}));return}
+  if(b.dataset.m!=null){const i=+b.dataset.m;e.m[i]=+b.dataset.v;drawQ(i);upd();return}
+  const i=+b.dataset.q,q=Q[i],v=b.dataset.v;if(e.done)return;
+  if(q.t==="tf")e.a[i]=v==="true";
+  else if(q.t==="order"){const s=[...(e.a[i]||[])],k=+v,w=s.indexOf(k);w>=0?s.splice(w,1):s.push(k);e.a[i]=s}
+  else e.a[i]=+v;
+  drawQ(i);const n=$("w"+i).querySelector(`[data-v="${v}"]`);if(n)n.focus({preventScroll:true});
+  count();save()};
+$("exam").addEventListener("pointerdown",e=>{if(e.target.closest("[data-ins]"))e.preventDefault()});
+$("exam").addEventListener("input",ev=>{const d=ev.target.dataset;if(d.q==null)return;const e=st(),i=+d.q;
+  if(d.k!=null){const s=[...(e.a[i]||[])];s[+d.k]=ev.target.value;e.a[i]=s}else e.a[i]=ev.target.value;if($("h"+i))$("h"+i).innerHTML=hintEx(e.a[i]);
+  count();save()});
+function route(){const m=location.hash.match(/^#([a-z]+)-(\d|random)$/);if(m){const u=UNITS.findIndex(x=>x[0]===m[1]),f=m[2]==="random"?NF:m[2]-1;if(u>=0&&f>=0&&f<=NF){S.u=u;S.f=f}}draw();$("tabs").children[S.u].scrollIntoView({block:"nearest",inline:"center"})}
+addEventListener("hashchange",route);
+window.claude?.hot?.snapshot?.(()=>S);
+const start=d=>{if(d&&d.ex)S=Object.assign(S,d);route()};
+window.claude?.hot?.ready?window.claude.hot.ready(start):start(window.claude?.hot?.data);
+}
+</script></body></html>
