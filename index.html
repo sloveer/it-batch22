@@ -637,6 +637,22 @@ const TYPE_LABELS={
 };
 const TYPE_ORDER=['exam','pdf','ppt','audio','video','zip','image','doc','other'];
 
+const SEM3_ALLPDF_FOLDERS={
+  ihsaa:'sem3/الاحصاء_الاحتمالات/Allpdf',
+  tahlil1:'sem3/تحليل_تصميم_النظم/Allpdf',
+  mabadi:'sem3/مبادئ_تقنية_معلومات/Allpdf'
+};
+const SEM3_ALLPDF_NUMBERS={
+  ihsaa:['1','2','3','4','5','10','11','12'],
+  tahlil1:['1','2','3','4','5','6','7','8'],
+  mabadi:['1','2','3','4','5','6','7']
+};
+const SEM3_ALLPDF_SIZES={
+  ihsaa:{1:611713,2:863547,3:540527,4:662755,5:604527,10:504562,11:471477,12:713442},
+  tahlil1:{1:616019,2:1595875,3:507520,4:582995,5:692514,6:1683920,7:1570484,8:1104255},
+  mabadi:{1:2947724,2:752463,3:3693985,4:847895,5:1856530,6:591909,7:396578}
+};
+
 const FEMALE_NAMES=['أمنية','امنية','أريج','اريج','زينب','شهد','هبة','جميلة','حسنة','ليندا','سوداد','سوسن','أسما','أسماء','اسراء','إسراء','تقيان','ريحانة','مودة','هيام','مريم','عائشة','فاطمة','سكينة','منى','فائزة','آمال','امال','لمياء','نور','نورة','سلمى','حنان','وفاء','سناء','هناء','نجاة','حياة','فاتن','هند','مها','رنا','رغد','أسيل','أماني','إيمان','ايمان','خلود','سعاد','سميرة','سمر','عبير','عزة','غادة','فريدة','كوثر','لبنى','ليلى','ماجدة','نادية','نوال','هدى','وداد','يسرى','آية','اية','بشرى','بثينة','تحرير','تغريد','تهاني','ثريا','حفيظة','خديجة','خولة','دلال','رشا','رقية','زهرة','ساهرة','سالي','سهام','شادية','شيماء','صابرين','صفاء','ضحى','عزيزة','عفاف','علياء','غالية','فايزة','فدوى','فردوس','فوزية','لطيفة','مروة','مسعودة','منال','مني','نجلاء','ندى','نسرين','نهى','هالة','هدية','هنادي','وفية','يارا','ريانة','أنفال','انفال','أميرة','اميرة'];
 
 function isFemale(name,studentId=''){
@@ -1539,7 +1555,7 @@ function renderProfile(studentId){
         }
       }
       if(remaining>0){
-        fHtml+=`<a href="#/courses/${encodeURIComponent(studentId)}" class="dl-mini" style="background:#475569">و ${remaining} ملف</a>`;
+        fHtml+=`<a href="#/course/${encodeURIComponent(fc.courseId)}" class="dl-mini" style="background:#475569">و ${remaining} ملف</a>`;
       }else if(!toShow.length){
         fHtml+='<span class="no-files">لا توجد ملفات</span>';
       }
@@ -1666,6 +1682,7 @@ function renderExamSession(studentId,courseId,tab='files'){
   area.querySelectorAll('[data-print-note]').forEach(button=>{
     button.addEventListener('click',()=>printImportantNote(courseId,button.dataset.printNote));
   });
+  hydrateSem3FallbackPdfSizes(courseId);
 }
 
 function renderReviewSheets(sheets){
@@ -1695,6 +1712,37 @@ function getExamFilesForCourse(courseId){
   return (FILES[courseId]||[]).filter(file=>file.type==='exam');
 }
 
+function getAllPdfFallbackFiles(courseId){
+  const folder=SEM3_ALLPDF_FOLDERS[courseId];
+  if(!folder)return [];
+  const numbers=SEM3_ALLPDF_NUMBERS[courseId]||[];
+  return numbers.map(number=>({
+    path:`${folder}/${number}.pdf`,
+    name:`${number}.pdf`,
+    rel:`Allpdf/${number}.pdf`,
+    size:(SEM3_ALLPDF_SIZES[courseId]||{})[number]||0,
+    type:'pdf',
+    sem3AllPdf:true
+  }));
+}
+
+function getPptxPdfFallback(courseId,file){
+  const folder=SEM3_ALLPDF_FOLDERS[courseId];
+  if(!folder)return null;
+  const match=getFileDisplayName(file).match(/(\d+)/);
+  if(!match)return null;
+  const number=match[1];
+  if(!(SEM3_ALLPDF_NUMBERS[courseId]||[]).includes(number))return null;
+  return {
+    path:`${folder}/${number}.pdf`,
+    name:`${number}.pdf`,
+    rel:`Allpdf/${number}.pdf`,
+    size:(SEM3_ALLPDF_SIZES[courseId]||{})[number]||0,
+    type:'pdf',
+    sem3AllPdf:true
+  };
+}
+
 function getFileDisplayName(file){
   const declaredName=String(file.name||'');
   const value=declaredName&&!declaredName.includes('/')?declaredName:(file.path||file.rel||declaredName||'ملف');
@@ -1706,8 +1754,55 @@ function sortCourseFiles(files){
   return [...files].sort((a,b)=>collator.compare(getFileDisplayName(a),getFileDisplayName(b)));
 }
 
+async function hydrateSem3FallbackPdfSizes(courseId){
+  const roots=[document.querySelector('.view.active')||document];
+  const fallbackFiles=getAllPdfFallbackFiles(courseId);
+  for(const file of fallbackFiles){
+    try{
+      const response=await fetch(encodeFilePath(file.path),{method:'HEAD',cache:'no-store'});
+      if(!response.ok)continue;
+      const length=Number(response.headers.get('content-length')||0);
+      if(!length)continue;
+      for(const root of roots){
+        root.querySelectorAll('[data-fallback-pdf]').forEach(row=>{
+          if(row.dataset.fallbackPdf!==file.path)return;
+          const size=row.querySelector('.file-size');
+          if(size)size.textContent=formatSize(length);
+        });
+        root.querySelectorAll('[data-preview-file]').forEach(button=>{
+          if(button.dataset.previewFile!==file.path)return;
+          button.dataset.previewSize=String(length);
+        });
+      }
+    }catch(error){
+      console.warn('تعذر قياس ملف PDF البديل:',file.path,error);
+    }
+  }
+  for(const root of roots){
+    const pdfSection=root.querySelector('#file-type-pdf');
+    if(!pdfSection)return;
+    let total=0;
+    pdfSection.querySelectorAll('.file-size').forEach(size=>{
+      const text=size.textContent.trim();
+      const match=text.match(/^([\d.]+)\s*(B|KB|MB)$/i);
+      if(!match)return;
+      const value=Number(match[1]);
+      total+=match[2].toUpperCase()==='MB'?value*1024*1024:match[2].toUpperCase()==='KB'?value*1024:value;
+    });
+    const metas=pdfSection.querySelectorAll('.file-type-meta');
+    if(metas.length)metas[metas.length-1].textContent=formatSize(total);
+  }
+}
+
 function renderCourseFileSections(courseId,onlyType=''){
-  const files=FILES[courseId]||[];
+  const files=[...(FILES[courseId]||[])];
+  if(!onlyType||onlyType==='pdf'){
+    for(const pdfFile of getAllPdfFallbackFiles(courseId)){
+      if(!files.some(file=>encodeFilePath(file.path)===encodeFilePath(pdfFile.path))){
+        files.push(pdfFile);
+      }
+    }
+  }
   const groups={};
   for(const file of files){
     const type=TYPE_LABELS[file.type]?file.type:'other';
@@ -1746,10 +1841,14 @@ function renderCourseFileSections(courseId,onlyType=''){
         </li>`;
         continue;
       }
-      html+=`<li>
+      html+=`<li${file.sem3AllPdf?` data-fallback-pdf="${escapeHTML(path)}"`:''}>
         <div class="file-info"><span class="file-title">${escapeHTML(name)}</span><span class="file-size">${formatSize(size)}</span></div>
         <div class="course-file-actions">
-          <button type="button" class="file-preview-btn" data-preview-file="${escapeHTML(path)}" data-preview-name="${escapeHTML(name)}" data-preview-size="${size}" data-preview-type="${escapeHTML(type)}">👁 معاينة</button>
+          ${type==='ppt'?(()=>{
+            const pdfFallback=getPptxPdfFallback(courseId,file);
+            return pdfFallback?`<button type="button" class="file-preview-btn" data-preview-file="${escapeHTML(pdfFallback.path)}" data-preview-name="${escapeHTML(pdfFallback.name)}" data-preview-size="${pdfFallback.size}" data-preview-type="pdf">👁 معاينة PDF</button>`:'';
+          })():''}
+          ${['ppt','zip','doc'].includes(type)?'':`<button type="button" class="file-preview-btn" data-preview-file="${escapeHTML(path)}" data-preview-name="${escapeHTML(name)}" data-preview-size="${size}" data-preview-type="${escapeHTML(type)}">👁 معاينة</button>`}
           <a class="dl-mini" href="${escapeHTML(encodeFilePath(path))}" download="${escapeHTML(name)}" target="_blank" rel="noopener">⬇ تحميل</a>
         </div>
       </li>`;
@@ -1826,6 +1925,7 @@ function renderCoursePage(courseId,type=''){
   if(type)html+=`<h2 class="courses-title">${(TYPE_LABELS[type]||TYPE_LABELS.other).icon} ${escapeHTML(type==='exam'?'الامتحانات':(TYPE_LABELS[type]||TYPE_LABELS.other).label)}</h2>`;
   html+=renderCourseFileSections(courseId,type);
   area.innerHTML=html;
+  hydrateSem3FallbackPdfSizes(courseId);
 }
 
 function loadJSZip(){
@@ -1846,8 +1946,18 @@ function setCourseDownloadStatus(message){
   if(status)status.textContent=message;
 }
 
+function getMergedCategoryFiles(courseId,type){
+  const files=[...(FILES[courseId]||[])].filter(file=>file.type===type);
+  if(type==='pdf'){
+    for(const pdfFile of getAllPdfFallbackFiles(courseId)){
+      if(!files.some(file=>encodeFilePath(file.path)===encodeFilePath(pdfFile.path)))files.push(pdfFile);
+    }
+  }
+  return sortCourseFiles(files);
+}
+
 function requestCategoryZip(courseId,type){
-  const files=(FILES[courseId]||[]).filter(file=>file.type===type);
+  const files=getMergedCategoryFiles(courseId,type);
   if(!files.length)return;
   const totalSize=files.reduce((sum,file)=>sum+(Number(file.size)||0),0);
   if(totalSize>50*1024*1024){
@@ -1860,7 +1970,7 @@ function requestCategoryZip(courseId,type){
 }
 
 async function createCategoryZip(courseId,type){
-  const files=(FILES[courseId]||[]).filter(file=>file.type===type);
+  const files=getMergedCategoryFiles(courseId,type);
   if(!files.length)return;
   const courseName=(COURSES[courseId]||{name:courseId}).name;
   setCourseDownloadStatus('جارٍ تجهيز ملف ZIP...');
@@ -1894,7 +2004,7 @@ async function createCategoryZip(courseId,type){
 }
 
 async function downloadCategoryFilesSequentially(courseId,type){
-  const files=(FILES[courseId]||[]).filter(file=>file.type===type);
+  const files=getMergedCategoryFiles(courseId,type);
   for(let index=0;index<files.length;index++){
     const file=files[index];
     downloadFile(encodeFilePath(file.path),file.name||file.rel||'download');
