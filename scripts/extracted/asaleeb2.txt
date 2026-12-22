@@ -1,0 +1,1345 @@
+=== المصدر: sem3/اساليب_برمجة/1.pdf ===
+[صفحة 1]
+Course Title : Programming Methods(2)
+Course Title : Programming Methods(2)
+eoretical
+eoretical
+ Beginner Date : OCT 2025
+Beginner Date : OCT 2025
+Lec. No(1)
+e National Ribat
+University
+Faculty OF Computer Studies
+ By : Dr. Khalid Awad  M.Ashmaig
+By : Dr. Khalid Awad M.Ashmaig
+ Email  : khalidashmaig@gmail.com
+Email : khalidashmaig@gmail.com
+
+[صفحة 2]
+Course Outline :
+Course Outline :
+
+
+
+a)
+b)
+
+
+
+
+Functions
+Functions
+Accessing a Function
+Accessing a Function
+Arrays
+Arrays
+One Dimensional Array
+One Dimensional Array
+multiple dimensional array
+multiple dimensional array
+Recursion
+Recursion
+Pointer
+Pointer
+String
+String
+Records
+Records
+
+[صفحة 3]
+Course Assessment
+Course Assessment
+•
+•
+Exercises & Assignments & Project 30%
+Final Exam 40%
+
+[صفحة 4]
+Warning
+Warning
+
+
+
+Absence.
+Absence.
+No Attention, Notes and HWs..
+No Attention, Notes and HWs..
+No sharing and Interaction.
+No sharing and Interaction.
+
+[صفحة 5]
+Course Materials
+Course Materials
+
+
+
+Sho  Notes .
+Sho  Notes .
+Online Web Tutorials :
+Online Web Tutorials :
+http://www.w3schools.com
+http://www.w3schools.com
+Course Email :
+Course Email :
+khalidashmaig@gmail.com
+khalidashmaig@gmail.com
+
+[صفحة 6]
+Let Us Sta …
+Let Us Sta …
+
+
+
+Next week
+Next week
+ Let Us Sta
+Let Us Sta
+
+[صفحة 7]
+?
+?
+
+[صفحة 8]
+Basic Concepts
+C++
+Basic Concepts
+C++
+1
+
+[صفحة 9]
+
+
+
+ .ﺍﻟﻌﺎﻣﺔ ﺍﻟﺼﻴﻐﺔ.ﺍﻟﺼﻴﻐﺔﺍﻟﻌﺎﻣﺔ
+ .ﺍﻟﻤﺘﻐﻴﺮﺍﺕ ﺍﻧﻮﺍﻉ.ﺍﻧﻮﺍﻉﺍﻟﻤﺘﻐﻴﺮﺍﺕ
+ ﺍﻟﺸﺮﻃﻴﺔ ﺍﻟﻌﺒﺎﺭﺍﺕ
+ﺍﻟﻌﺒﺎﺭﺍﺕﺍﻟﺸﺮﻃﻴﺔ
+
+[صفحة 10]
+
+Functions 
+
+Functions
+
+[صفحة 11]
+ ﺍﻝــﺩﻭﺍﻝ
+ Functions
+ﺍﻝــﺩﻭﺍﻝ
+Functions
+
+
+ ﻭ ﻣﺤﺪﺩﺓ ﻣﻬﻤﺔ ﻳﺆﺩﻱ ﻓﺮﻋﻲ ﺑﺮﻧﺎﻣﺞ ﻋﻦ ﻋﺒﺎﺭﺓ ﺍﻟﺪﺍﻟﺔ
+  (  )main  ﺍﻟﺪﺍﻟﺔ ﺩﺍﺧﻞ ﺑﻪ ﺍﺳﺘﺪﻋﺎﺅﻫﺎ ﻳﺘﻢ ﺍﺳﻢ ﻟﻬﺎ ﻳﺨﺼﺺ
+ ﻋﻠﻰ (C)   ﻟﻐﺔ ﻣﻜﺘﺒﺔ ﺗﺤﺘﻮﻱ .ﺃﺧﺮﻯ ﺩﺍﻟﺔ ﺃﻱ ﺩﺍﺧﻞ ﺃﻭ
+ printf , scanf , getchar  ) ﻣﺜﻞ ﻗﻴﺎﺳﻴﺔ ﺩﻭﺍﻝ ﻣﺠﻤﻮﻋﺔ
+ .(…,
+ﺍﻟﺪﺍﻟﺔﻋﺒﺎﺭﺓﻋﻦﺑﺮﻧﺎﻣﺞﻓﺮﻋﻲﻳﺆﺩﻱﻣﻬﻤﺔﻣﺤﺪﺩﺓﻭ
+( )mainﻳﺨﺼﺺﻟﻬﺎﺍﺳﻢﻳﺘﻢﺍﺳﺘﺪﻋﺎﺅﻫﺎﺑﻪﺩﺍﺧﻞﺍﻟﺪﺍﻟﺔ
+ﻋﻠﻰ(C)ﺗﺤﺘﻮﻱﻣﻜﺘﺒﺔﻟﻐﺔ.ﺃﻭﺩﺍﺧﻞﺃﻱﺩﺍﻟﺔﺃﺧﺮﻯ
+printf , scanf , getchar )ﻣﺠﻤﻮﻋﺔﺩﻭﺍﻝﻗﻴﺎﺳﻴﺔﻣﺜﻞ
+.(…,
+ ﻓﻲ ﻣﺘﻮﻓﺮﺓ ﻏﻴﺮ ﺧﺎﺻﺔ ﺩﻭﺍﻝ ﺑﻨﺎﺀ ﺇﻣﻜﺎﻧﻴﺔ ﺍﻟﻠﻐﺔ ﺗﺘﻴﺢ ﻛﻤﺎ
+ . ﺍﻟﻠﻐﺔ ﻣﻜﺘﺒﺔ
+ﻛﻤﺎﺗﺘﻴﺢﺍﻟﻠﻐﺔﺇﻣﻜﺎﻧﻴﺔﺑﻨﺎﺀﺩﻭﺍﻝﺧﺎﺻﺔﻏﻴﺮﻣﺘﻮﻓﺮﺓﻓﻲ
+.ﻣﻜﺘﺒﺔﺍﻟﻠﻐﺔ
+
+[صفحة 12]
+ﺍﻟﺪﻭﺍﻝ ﺃﻧﻮﺍﻉ ﺃﻧﻮﺍﻉﺍﻟﺪﻭﺍﻝ
+
+[صفحة 13]
+:ﺍﻟﻘﻴﺎﺳﻴﺔ ﺍﻟﺪﻭﺍﻝ:ﺍﻟﺪﻭﺍﻝﺍﻟﻘﻴﺎﺳﻴﺔ
+
+
+
+ .++ﺳﻲ ﻟﻐﺔ ﻓﻲ ﺍﻟﻤﻌﺮﻓﺔ ﺍﻟﺪﻭﺍﻝ ﻫﻲ.++ﻫﻲﺍﻟﺪﻭﺍﻝﺍﻟﻤﻌﺮﻓﺔﻓﻲﻟﻐﺔﺳﻲ
+ ً ً ﺃﻭﻻ ﻣﻜﺘﺒﺘﻬﺎ ﺑﺘﺤﺪﻳﺪ ﺫﻟﻚ ﻭ ﺍﻟﻘﻴﺎﺳﻴﺔ ﺍﻟﺪﺍﻟﺔ ﺍﺳﺘﺨﺪﺍﻡ ﻳﺘﻢ
+ .ﺍﻟﺒﺮﻧﺎﻣﺞ ﻓﻲً
+ ً ﻳﺘﻢﺍﺳﺘﺨﺪﺍﻡﺍﻟﺪﺍﻟﺔﺍﻟﻘﻴﺎﺳﻴﺔﻭﺫﻟﻚﺑﺘﺤﺪﻳﺪﻣﻜﺘﺒﺘﻬﺎﺃﻭﻻ
+.ﻓﻲﺍﻟﺒﺮﻧﺎﻣﺞ
+ ﺍﻟﻘﻴﺎﺳﻴﺔ ﺍﻟﺪﻭﺍﻝ ﻣﻦ ﻛﺒﻴﺮﺓ ﻣﺠﻤﻮﻋﺔ ﻋﻠﻰ ++ﺳﻲ ﺗﺤﺘﻮﻱ
+ :ﻣﻨﻬﺎ ﻧﺬﻛﺮ
+ﻋﻠﻰﻣﺠﻤﻮﻋﺔﻛﺒﻴﺮﺓﻣﻦﺍﻟﺪﻭﺍﻝﺍﻟﻘﻴﺎﺳﻴﺔ++ﺗﺤﺘﻮﻱﺳﻲ
+:ﻧﺬﻛﺮﻣﻨﻬﺎ
+
+[صفحة 14]
+
+
+
+ :gets)var_name( ﺍﻟﺪﺍﻟﺔ:gets)var_name(ﺍﻟﺪﺍﻟﺔ
+ .ﺍﻟﺤﺮﻓﻴﺔ ﺍﻟﺴﻠﺴﻠﺔ ﺇﺩﺧﺎﻝ ﻓﻲ ﺗﺴﺘﺨﺪﻡ
+.ﺗﺴﺘﺨﺪﻡﻓﻲﺇﺩﺧﺎﻝﺍﻟﺴﻠﺴﻠﺔﺍﻟﺤﺮﻓﻴﺔ
+ :puts)var_name( ﺍﻟﺪﺍﻟﺔ:puts)var_name(ﺍﻟﺪﺍﻟﺔ
+ .ﺍﻟﺤﺮﻓﻴﺔ ﺍﻟﺴﻠﺴﻠﺔ ﻃﺒﺎﻋﺔ ﻓﻲ ﺗﺴﺘﺨﺪﻡ.ﺗﺴﺘﺨﺪﻡﻓﻲﻃﺒﺎﻋﺔﺍﻟﺴﻠﺴﻠﺔﺍﻟﺤﺮﻓﻴﺔ
+ stdio.h ﺍﻟﻤﻜﺘﺒﺔ ﻓﻲ ﻣﻌﺮﻓﺘﺎﻥ ﺍﻟﺪﺍﻟﺘﺎﻥstdio.hﺍﻟﺪﺍﻟﺘﺎﻥﻣﻌﺮﻓﺘﺎﻥﻓﻲﺍﻟﻤﻜﺘﺒﺔ
+ .ﺍﻟﺤﺮﻓﻴﺔ ﻞ ﺳ ﺍﻟﺴﻼ ﻣﻊ  ﺇﻻ ﺗﺘﻌﺎﻣﻞ  ﻻ ﺍﻟﺴﺎﺑﻘﺔ ﺍﻟﺪﻭﺍﻝ.ﻞﺍﻟﺤﺮﻓﻴﺔ ﺍﻟﺪﻭﺍﻝﺍﻟﺴﺎﺑﻘﺔﻻﺗﺘﻌﺎﻣﻞﺇﻻﻣﻊﺍﻟﺴﻼﺳ
+
+[صفحة 15]
+math.hﺍﻟﻤﻜﺘﺒﺔ ﺩﻭﺍﻝ ﺑﻌﺾmath.hﺑﻌﺾﺩﻭﺍﻝﺍﻟﻤﻜﺘﺒﺔ
+
+
+
+:abs(var_name)
+:abs(var_name)
+ .ﺻﺤﻴﺢ ﻋﺪﺩ  ﻱ ﻷ ﺍﻟﻤﻄﻠﻘﺔ ﺍﻟﻘﻴﻤﺔ ﺠﺎﺩ ﻳ ﻹ ﺗﺴﺘﺨﺪﻡ
+.ﻋﺪﺩﺻﺤﻴﺢ ﺠﺎﺩﺍﻟﻘﻴﻤﺔﺍﻟﻤﻄﻠﻘﺔﻷﻱ ﺗﺴﺘﺨﺪﻡﻹﻳ
+:sqrt(var_name)
+:sqrt(var_name)
+ .ﻋﺪﺩ  ﻱ ﻷ ﺍﻟﺘﺮﺑﻴﻌﻲ ﺍﻟﺠﺬﺭ ﺠﺎﺩ ﻳ ﻹ ﺗﺴﺘﺨﺪﻡ
+.ﻋﺪﺩ ﺠﺎﺩﺍﻟﺠﺬﺭﺍﻟﺘﺮﺑﻴﻌﻲﻷﻱ ﺗﺴﺘﺨﺪﻡﻹﻳ
+:pow(var1,var2)
+:pow(var1,var2)
+ ﺃﻥ ﺣﻴﺚ ،ﻣﻌﻴﻨﺔ ﻟﻘﻮﻯ ﻣﺮﻓﻮﻉ ﻋﺪﺩ ﺃﻱ ﻧﺎﺗﺞ ﺠﺎﺩ ﻳ ﻹ ﺗﺴﺘﺨﺪﻡ
+ .ﺍﻟﻘﻮﻯ ﺗﻤﺜﻞ var2 ﻭ ﺎﺱ ﺳ ﺍﻷ ﺗﻤﺜﻞ var1
+ﺣﻴﺚﺃﻥ،ﺠﺎﺩﻧﺎﺗﺞﺃﻱﻋﺪﺩﻣﺮﻓﻮﻉﻟﻘﻮﻯﻣﻌﻴﻨﺔ ﺗﺴﺘﺨﺪﻡﻹﻳ
+.ﺗﻤﺜﻞﺍﻟﻘﻮﻯvar2ﺎﺱﻭ ﺗﻤﺜﻞﺍﻷﺳvar1
+
+[صفحة 16]
+
+
+ .ﺍﻟﻤﺒﺮﻣﺞ ﺑﻮﺍﺳﻄﺔ ﺗﻌﺮﻳﻔﻬﺎ ﻳﺘﻢ ﺍﻟﺘﻲ ﺍﻟﺪﻭﺍﻝ ﻫﻲ.ﻫﻲﺍﻟﺪﻭﺍﻝﺍﻟﺘﻲﻳﺘﻢﺗﻌﺮﻳﻔﻬﺎﺑﻮﺍﺳﻄﺔﺍﻟﻤﺒﺮﻣﺞ
+ : ﺩﺍﻟﺔ ﻋﻠﻰ ﻳﺤﺘﻮﻱ ﻟﺒﺮﻧﺎﻣﺞ ﺍﻟﻌﺎﻡ ﺍﻟﺸﻜﻞ ﻳﻜﻮﻥ:ﻳﻜﻮﻥﺍﻟﺸﻜﻞﺍﻟﻌﺎﻡﻟﺒﺮﻧﺎﻣﺞﻳﺤﺘﻮﻱﻋﻠﻰﺩﺍﻟﺔ
+. .
+ ﻗﻴﺎﺳﻴﺔ ﺍﻟﻐﻴﺮ ﺍﻟﺪﻭﺍﻝ
+ﺍﻟﺪﻭﺍﻝﺍﻟﻐﻴﺮﻗﻴﺎﺳﻴﺔ
+
+[صفحة 17: لا يوجد نص مستخرج]
+
+[صفحة 18]
+.
+1
+.
+2
+.
+3
+ ﺍﻟﻤﺘﺮﺟﻢ ﺇﺧﺒﺎﺭ ﺃﻭ  ﻡ ﺇﻋﻼ ﺍﻟﺪﺍﻟﺔ ﻋﻦ  ﻥ ﻼ ﻋ ﺍﻹ ﻳﺴﻤﻰ
+  .ﺍﻟﺪﺍﻟﺔ ﺑﻮﺟﻮﺩ
+ﺃﻭﺇﺧﺒﺎﺭﺍﻟﻤﺘﺮﺟﻢ ﻋﻦﺍﻟﺪﺍﻟﺔﺇﻋﻼﻡ ﻼﻥ ﻳﺴﻤﻰﺍﻹﻋ
+.ﺑﻮﺟﻮﺩﺍﻟﺪﺍﻟﺔ
+ .( ﺍﻟﺪﺍﻟﺔ ﺍﺳﺘﺨﺪﺍﻡ ) ﺑﺎﻟﺪﺍﻟﺔ ﺼﺎﻝ ﺗ ﺍﻻ ﺃﻭ ﺍﻟﺪﺍﻟﺔ ﺍﺳﺘﺪﻋﺎﺀ.(ﺍﺳﺘﺨﺪﺍﻡﺍﻟﺪﺍﻟﺔ)ﺼﺎﻝﺑﺎﻟﺪﺍﻟﺔ ﺍﺳﺘﺪﻋﺎﺀﺍﻟﺪﺍﻟﺔﺃﻭﺍﻻﺗ
+ ﻬﺎ ﻟ ﺧﻼ ﻣﻦ ﺍﻟﺘﻲ ﺍﻟﺘﻌﻠﻴﻤﺎﺕ ﺗﺤﺪﻳﺪ ﻓﻴﻪ ﻳﺘﻢ ﺍﻟﺪﺍﻟﺔ ﺗﻌﺮﻳﻒ
+ .ﺍﻟﻤﺤﺪﺩ ﺍﻟﻐﺮﺽ ﺗﺄﺩﻳﺔ ﻳﺘﻢ
+ﻬﺎ ﺗﻌﺮﻳﻒﺍﻟﺪﺍﻟﺔﻳﺘﻢﻓﻴﻪﺗﺤﺪﻳﺪﺍﻟﺘﻌﻠﻴﻤﺎﺕﺍﻟﺘﻲﻣﻦﺧﻼﻟ
+.ﻳﺘﻢﺗﺄﺩﻳﺔﺍﻟﻐﺮﺽﺍﻟﻤﺤﺪﺩ
+
+[صفحة 19]
+ﻭ ( )main ﺍﻟﺪﺍﻟﺔ ﻗﺒﻞ ﺍﻟﺪﺍﻟﺔ ﺗﻌﺮﻳﻒ ﻳﻜﻮﻥ ﻳﻤﻜﻦ
+ ﺍﻟﻌﺎﻡ ﺍﻟﺸﻜﻞ ﻳﺼﺒﺢ ﻭ ﻋﻨﻬﺎ  ﻥ ﻼ ﻋ ﺍﻹ ﻋﻦ ﺘﻐﻨﺎﺀ ﺳ ﻻﺍ
+: ﻟﻠﺒﺮﻧﺎﻣﺞ
+
+ﻭ( )mainﻳﻤﻜﻦﻳﻜﻮﻥﺗﻌﺮﻳﻒﺍﻟﺪﺍﻟﺔﻗﺒﻞﺍﻟﺪﺍﻟﺔ
+ﻋﻨﻬﺎﻭﻳﺼﺒﺢﺍﻟﺸﻜﻞﺍﻟﻌﺎﻡ ﻼﻥ ﺘﻐﻨﺎﺀﻋﻦﺍﻹﻋ ﺍﻻﺳ
+:ﻟﻠﺒﺮﻧﺎﻣﺞ
+
+[صفحة 20]
+
+ :  Function Deinition ﺍﻟﺪﺍﻟﺔ ﺗﻌﺮﻳﻒ: Function Deinitionﺗﻌﺮﻳﻒﺍﻟﺪﺍﻟﺔ
+ :ﺍﻟﻌﺎﻣﺔ ﺍﻟﺼﻴﻐﺔ:ﺍﻟﺼﻴﻐﺔﺍﻟﻌﺎﻣﺔ
+return type  function_name ( type argument1 ,type  argument2,…..)
+return type function_name ( type argument1 ,type argument2,…..)
+          { {
+              statements;
+statements;
+              return value ;
+return value ;
+           } }
+
+[صفحة 21]
+Accessing a function ﺑﺎﻟﺪﺍﻟﺔ ﺼﺎﻝ ﺗ ﺍﻻAccessing a functionﺼﺎﻝﺑﺎﻟﺪﺍﻟﺔ ﺍﻻﺗ
+
+
+
+ ﺍﺳﻤﻬﺎ ﺑﺘﺤﺪﻳﺪ ( ﻧﺪﺍﺀﻫﺎ ﺃﻭ ،ﺍﺳﺘﺪﻋﺎﺋﻬﺎ ) ﺑﺪﺍﻟﺔ ﺼﺎﻝ ﺗ ﺍﻹ ﻳﻤﻜﻦ
+ ﻭﻣﻔﺼﻮﻟﺔ ﻗﻮﺳﻴﻦ ﺑﻴﻦ ﻣﺤﺼﻮﺭﺓ ﻗﻴﻢ ﺃﻭ ﻣﺘﻐﻴﺮﺍﺕ ﺑﻘﺎﺋﻤﺔ ًًﻣﺘﺒﻮﻋﺎ
+ .ﺑﻔﺎﺻﻠﺔ ﺍﻟﺒﻌﺾ ﺑﻌﻀﻬﺎ ﻋﻦ
+ﺑﺘﺤﺪﻳﺪﺍﺳﻤﻬﺎ(ﺃﻭﻧﺪﺍﺀﻫﺎ،ﺍﺳﺘﺪﻋﺎﺋﻬﺎ)ﺼﺎﻝﺑﺪﺍﻟﺔ ﻳﻤﻜﻦﺍﻹﺗ
+ﺑﻘﺎﺋﻤﺔﻣﺘﻐﻴﺮﺍﺕﺃﻭﻗﻴﻢﻣﺤﺼﻮﺭﺓﺑﻴﻦﻗﻮﺳﻴﻦﻭﻣﻔﺼﻮﻟﺔًًﻣﺘﺒﻮﻋﺎ
+.ﻋﻦﺑﻌﻀﻬﺎﺍﻟﺒﻌﺾﺑﻔﺎﺻﻠﺔ
+function_name(value1, value2 , ………….);
+function_name(value1, value2 , ………….);
+ = fact ﻣﺚـﻝ  ﺑﺴﻴﻂ ﻛﺘﻌﺒﻴﺮ  ﺍﻟﺪﺍﻟﺔ ﺍﺳﺘﺪﻋﺎﺀ ﻳﻈﻬﺮ
+ ًًﺗﻌﻘﻴﺪﺍ ﺃﻛﺜﺮ ﺗﻌﺒﻴﺮ ﺩﺍﺧﻞ ﺍﻟﻌﻮﺍﻣﻞ ﺃﺣﺪ ﻳﻜﻮﻥ ﺃﻭ ،;factorial)x(
+ : ﻣﺚـﻝ
+= factﻳﻈﻬﺮﺍﺳﺘﺪﻋﺎﺀﺍﻟﺪﺍﻟﺔﻛﺘﻌﺒﻴﺮﺑﺴﻴﻂﻣﺚـﻝًً
+ﺃﻭﻳﻜﻮﻥﺃﺣﺪﺍﻟﻌﻮﺍﻣﻞﺩﺍﺧﻞﺗﻌﺒﻴﺮﺃﻛﺜﺮﺗﻌﻘﻴﺪﺍ،;factorial)x(
+:ﻣﺚـﻝ
+ cout<< factorial(x);
+cout<< factorial(x);
+ ﺗﻨﻔﻴﺬ ﻳﺘﻢ ﺛﻢ،  ﺍﻭﻻ  x ﻣﻀﺮﻭﺏ ﻟﺤﺴﺎﺏ ﺍﻟﺪﺍﻟﺔ ﺇﺳﺘﺪﻋﺎﺀ ﺗﻨﻔﻴﺬ ﻳﺘﻢ
+ .( cout ﺍﻟﺪﺍﻟﺔ ) ﺮﺍﺝ ﺧ ﺍﻻ ﻋﻤﻠﻴﺔ
+ﺛﻢﻳﺘﻢﺗﻨﻔﻴﺬ،ﺍﻭﻻxﻳﺘﻢﺗﻨﻔﻴﺬﺇﺳﺘﺪﻋﺎﺀﺍﻟﺪﺍﻟﺔﻟﺤﺴﺎﺏﻣﻀﺮﻭﺏ
+.( coutﺍﻟﺪﺍﻟﺔ)ﺮﺍﺝ ﻋﻤﻠﻴﺔﺍﻻﺧ
+
+[صفحة 22]
+ﻋﺪﺩﻳﻦ ﺟﻤﻊ ﻧﺎﺗﺞ ﺗﻌﻴﺪ ﻟﺪﺍﻟﺔ ﺑﺮﻧﺎﻣﺞ:1ﻣﺜﺎﻝ
+ﺻﺤﻴﺤﻴﻦ.
+ﺑﺮﻧﺎﻣﺞﻟﺪﺍﻟﺔﺗﻌﻴﺪﻧﺎﺗﺞﺟﻤﻊﻋﺪﺩﻳﻦ:1ﻣﺜﺎﻝ
+ﺻﺤﻴﺤﻴﻦ.
+ #include <iostream.h>
+#include <iostream.h>
+ #include<conio.h>
+#include<conio.h>
+ int sum ( int x, int y )
+int sum ( int x, int y )
+{ int s;
+{ int s;
+s = x + y ;
+s = x + y ;
+return s; }
+return s; }
+ main ()
+main ()
+{ int x,y;
+{ int x,y;
+ cin>>x>>y;
+cin>>x>>y;
+ cout<<“s=“<< sum(x,y) ;
+cout<<“s=“<< sum(x,y) ;
+ getch (); }
+getch (); }
+Output:
+3
+4
+s= 7
+
+[صفحة 23]
+ﺑﻴﻦ ﺒﺮ ﻛ ﺍﻷ ﺍﻟﻌﺪﺩ ﻗﻴﻤﺔ ﺗﻄﺒﻊ ﻟﺪﺍﻟﺔ ﺑﺮﻧﺎﻣﺞ :2ﻣﺜﺎﻝ
+ﻋﺪﺩﻳﻦ .
+ﺒﺮﺑﻴﻦ ﺑﺮﻧﺎﻣﺞﻟﺪﺍﻟﺔﺗﻄﺒﻊﻗﻴﻤﺔﺍﻟﻌﺪﺩﺍﻷﻛ:2ﻣﺜﺎﻝ
+ﻋﺪﺩﻳﻦ.
+ #include <iostream.h>
+#include <iostream.h>
+ #include<conio.h>
+#include<conio.h>
+ void max(int x , int y)
+void max(int x , int y)
+ { int  z;
+{ int z;
+if ( x >= y )
+if ( x >= y )
+      z =  x;
+z = x;
+else
+else
+     z= : y ;
+z= : y ;
+ cout<<“ max=” << z;  }
+cout<<“ max=” << z; }
+  main() {int x,y;
+main() {int x,y;
+ cin>>x>>y;
+cin>>x>>y;
+ max (x, y);
+max (x, y);
+getch (); }
+getch (); }
+Output:
+3
+4
+max=4
+
+[صفحة 24]
+ﻣﺮﺑﻊ ﺗﻮﺟﺪ ﻭﺍﺣﺪﺓ ﺩﺍﻟﺘﻴﻦ ﻋﻠﻰ ﻳﺤﺘﻮﻱ ﺑﺮﻧﺎﻣﺞ :3ﻣﺜﺎﻝ
+ﺍﻟﻤﻜﻌﺐ ﺗﻮﺟﺪ ﺮﻯ ﺧ ﺍﻷ ﻭ ﺍﻟﻤﺪﺧﻞ ﺍﻟﻌﺪﺩ.
+ﺑﺮﻧﺎﻣﺞﻳﺤﺘﻮﻱﻋﻠﻰﺩﺍﻟﺘﻴﻦﻭﺍﺣﺪﺓﺗﻮﺟﺪﻣﺮﺑﻊ:3ﻣﺜﺎﻝ
+ﺮﻯﺗﻮﺟﺪﺍﻟﻤﻜﻌﺐ ﺍﻟﻌﺪﺩﺍﻟﻤﺪﺧﻞﻭﺍﻷﺧ.
+ #include
+<iostream.h>
+#include
+<iostream.h>
+ #include<conio.h>
+#include<conio.h>
+int sqr(int a)
+int sqr(int a)
+    { int v;
+{ int v;
+
+v = a * a ;
+v = a * a ;
+
+return v; }
+return v; }
+int cub(int q)
+int cub(int q)
+    { int v;
+{ int v;
+    v = q * q * q ;
+v = q * q * q ;
+   return v; }
+return v; }
+void main()
+void main()
+{ int s ,c ,no=10;
+{ int s ,c ,no=10;
+s = sqr(no);
+s = sqr(no);
+c = cub(3);
+c = cub(3);
+ cout<<“\nSquare =“<<s ;
+cout<<“\nSquare =“<<s ;
+ cout<<“\nCube =”<< cub(no);
+cout<<“\nCube =”<< cub(no);
+ cout<<“\nCube  of  3 = “<<c ;
+cout<<“\nCube of 3 = “<<c ;
+ cout<<“\nCube  of  2=” <<4 * sqr(2) ;
+cout<<“\nCube of 2=” <<4 * sqr(2) ;
+ getch (); }
+getch (); }
+Output:
+Square = 100
+Cube = 1000
+Cube of 3= 27
+Cube of 2 = 16
+
+[صفحة 25]
+For more Info: Click Here
+
+[صفحة 26]
+Home work no(1)
+Home work no(1)
+
+
+
+
+
+ ﺑﺮﻧﺎﻣﺞ ﺍﻛﺘﺐ ﺍﻟﻤﺤﺎﺿﺮﺓ ﻫﺬﺓ ﻓﻲ ﺩﺭﺳﺖ ﺑﻤﺎ ﻣﺴﺘﻌﻴﻨﺎ
+ ﺻﺤﻴﺤﻴﻦ؟ ﺭﻗﻤﻴﻦ ﺿﺮﺏ ﻟﺤﺎﺻﻞ ﺍﻟﺪﺍﻟﺔ ﻣﻔﻬﻮﻡ ﻳﺴﺘﺨﺪﻡ
+ﻣﺴﺘﻌﻴﻨﺎﺑﻤﺎﺩﺭﺳﺖﻓﻲﻫﺬﺓﺍﻟﻤﺤﺎﺿﺮﺓﺍﻛﺘﺐﺑﺮﻧﺎﻣﺞ
+ﻳﺴﺘﺨﺪﻡﻣﻔﻬﻮﻡﺍﻟﺪﺍﻟﺔﻟﺤﺎﺻﻞﺿﺮﺏﺭﻗﻤﻴﻦﺻﺤﻴﺤﻴﻦ؟
+ ﻣﻠﻒ ﺷﻜﻞ ﻓﻲ ﺍﻟﻤﺤﺎﺿﺮﺍﺕ ﻧﻬﺎﻳﺔ ﻣﻊ ﺍﻟﻮﺍﺟﺒﺎﺕ ﻛﻞ ﻠﻢُﺴُﺗ
+ :ﻲ ﺗ ﺍﻻ  ﻳﺤﻮﻱ pdf
+ﻠﻢﻛﻞﺍﻟﻮﺍﺟﺒﺎﺕﻣﻊﻧﻬﺎﻳﺔﺍﻟﻤﺤﺎﺿﺮﺍﺕﻓﻲﺷﻜﻞﻣﻠﻒُﺴُﺗ
+:ﻲ ﻳﺤﻮﻱﺍﻻﺗpdf
+ .ﻣﻨﻔﺼﻠﺔ ﺻﻔﺤﺔ ﻓﻲ ﻳﻜﻮﻥ ﻣﺤﺎﺿﺮﺓ ﻭﺍﺟﺐ ﻛﻞ.ﻛﻞﻭﺍﺟﺐﻣﺤﺎﺿﺮﺓﻳﻜﻮﻥﻓﻲﺻﻔﺤﺔﻣﻨﻔﺼﻠﺔ
+ . ﺭﺑﺎﻋﻲ ﺍﻟﻄﺎﻟﺐ ﺍﺳﻢ.ﺍﺳﻢﺍﻟﻄﺎﻟﺐﺭﺑﺎﻋﻲ
+ .ﻜﺘﺮﻭﻧﻲ ﻟ ﺍﻻ ﺍﻟﺒﺮﻳﺪ.ﻜﺘﺮﻭﻧﻲ ﺍﻟﺒﺮﻳﺪﺍﻻﻟ
+
+[صفحة 27]
+e End
+e End
+
+
+
+e End
+e End
+ﺍﻟﻨﻬﺎﻳﺔ ﺍﻟﻨﻬﺎﻳﺔ
+
+=== المصدر: sem3/اساليب_برمجة/2&3.pdf ===
+[صفحة 1]
+Course Title : Programming Mehods(2)
+Course Title : Programming Mehods(2)
+eoretical
+eoretical
+ Beginner Date : AUG 2025
+Beginner Date : AUG 2025
+Lec. No(23)+
+e National Ribat
+University
+Faculty OF Computer Studies
+ By : Dr. Khalid Awad  M.Ashmaig
+By : Dr. Khalid Awad M.Ashmaig
+ Email : khalidashmaig@gmail.com
+Email : khalidashmaig@gmail.com
+
+[صفحة 2]
+Let Us Sta …
+Let Us Sta …
+
+
+
+
+Rev…
+Rev…
+LAST week
+LAST week
+
+[صفحة 3]
+?
+?
+
+[صفحة 4]
+Arrays
+Arrays
+2 3
+
+[صفحة 5]
+Arrays ﺍﻟﻤﺼﻔﻮﻓﺎﺕArraysﺍﻟﻤﺼﻔﻮﻓﺎﺕ
+
+
+ ﻧﻔﺲ ﻟﻬﺎ ﺍﻟﺒﻴﺎﻧﺎﺕ ﻣﻦ ﻛﺒﻴﺮﺓ ﻣﺠﻤﻮﻋﺔ ﺍﺭﺓ ﺩ ﻹ ﺗﺴﺘﻌﻤﻞ
+ .ﺍﻟﻨﻮﻉ
+ﺍﺭﺓﻣﺠﻤﻮﻋﺔﻛﺒﻴﺮﺓﻣﻦﺍﻟﺒﻴﺎﻧﺎﺕﻟﻬﺎﻧﻔﺲ ﺗﺴﺘﻌﻤﻞﻹﺩ
+.ﺍﻟﻨﻮﻉ
+ ﻓﻴﺠﺐ ﺃﻋﺪﺍﺩ ﻣﺼﻔﻮﻓﺔ ً ً ﻣﺜﻼ ﻛﺎﻧﺖ ﺇﺫﺍ ﺍﻟﻤﺼﻔﻮﻓﺔ ﺃﻥ ﺑﻤﻌﻨﻰ
+ .ﺃﻋﺪﺍﺩ ﺍﻟﻤﺼﻔﻮﻓﺔ ﻫﺬﻩ ﻓﻲ ﺍﻟﻌﻨﺎﺻﺮ ﺟﻤﻴﻊ ﺗﻜﻮﻥ ﺃﻥ
+ﻣﺼﻔﻮﻓﺔﺃﻋﺪﺍﺩﻓﻴﺠﺐً ً ﺑﻤﻌﻨﻰﺃﻥﺍﻟﻤﺼﻔﻮﻓﺔﺇﺫﺍﻛﺎﻧﺖﻣﺜﻼ
+.ﺃﻥﺗﻜﻮﻥﺟﻤﻴﻊﺍﻟﻌﻨﺎﺻﺮﻓﻲﻫﺬﻩﺍﻟﻤﺼﻔﻮﻓﺔﺃﻋﺪﺍﺩ
+
+[صفحة 6]
+ﺍﻟﻤﺼﻔﻮﻓﺎﺕ ﺃﻧﻮﺍﻉ ﺃﻧﻮﺍﻉﺍﻟﻤﺼﻔﻮﻓﺎﺕ
+
+[صفحة 7]
+ﺍﻟﻮﺍﺣﺪ ﺍﻟﺒﻌﺪ ﺫﺍﺕ ﻟﻤﺼﻔﻮﻓﺔﺍ
+One Dimensional Array
+ﺍﻟﻤﺼﻔﻮﻓﺔﺫﺍﺕﺍﻟﺒﻌﺪﺍﻟﻮﺍﺣﺪ
+One Dimensional Array
+
+
+
+
+
+
+ .ﻭﺍﺣﺪ ﻋﻤﻮﺩ ﺃﻭ ﻭﺍﺣﺪ ﺻﻒ ﻋﻠﻰ ﺗﺤﺘﻮﻱ ﻣﺼﻔﻮﻓﺔ ﻫﻲ.ﻫﻲﻣﺼﻔﻮﻓﺔﺗﺤﺘﻮﻱﻋﻠﻰﺻﻒﻭﺍﺣﺪﺃﻭﻋﻤﻮﺩﻭﺍﺣﺪ
+ .ﻭﺍﺣﺪ ﻧﻮﻉ ﻣﻦ ﻋﻨﺎﺻﺮﻫﺎ ﺟﻤﻴﻊ ﺗﻜﻮﻥ ﺃﻥ ﻳﺠﺐ.ﻳﺠﺐﺃﻥﺗﻜﻮﻥﺟﻤﻴﻊﻋﻨﺎﺻﺮﻫﺎﻣﻦﻧﻮﻉﻭﺍﺣﺪ
+ :ﺍﻟﻮﺍﺣﺪ ﺍﻟﺒﻌﺪ ﺫﺍﺕ ﺍﻟﻤﺼﻔﻮﻓﺔ ﻋﻦ  ﻥ ﻼ ﻋ ﻟﻺ ﺍﻟﻌﺎﻣﺔ ﺍﻟﺼﻴﻐﺔ:ﻋﻦﺍﻟﻤﺼﻔﻮﻓﺔﺫﺍﺕﺍﻟﺒﻌﺪﺍﻟﻮﺍﺣﺪ ﻼﻥ ﺍﻟﺼﻴﻐﺔﺍﻟﻌﺎﻣﺔﻟﻺﻋ
+ data_type     array_name  [   size  ]  ;
+data_type
+array_name [
+size ] ;
+ . ﺍﻟﺒﻴﺎﻧﻲ ﺍﻟﻨﻮﻉ :Data_type
+.ﺍﻟﻨﻮﻉﺍﻟﺒﻴﺎﻧﻲ:Data_type
+ ﺑﺸﺮﻭﻁ ﺍﻟﺘﻘﻴﺪ ﻳﺠﺐ،ﺍﻟﻤﺼﻔﻮﻓﺔ ﺍﺳﻢ :Array_name
+ .ﺍﻟﺘﺴﻤﻴﺔ
+ﻳﺠﺐﺍﻟﺘﻘﻴﺪﺑﺸﺮﻭﻁ،ﺍﺳﻢﺍﻟﻤﺼﻔﻮﻓﺔ:Array_name
+.ﺍﻟﺘﺴﻤﻴﺔ
+ﺣﺠﻢﺍﻟﻤﺼﻔﻓﺔ:Sizeﺣﺠﻢﺍﻟﻤﺼﻔﻮﻓﺔ:Size
+
+[صفحة 8]
+ﺻﻒ ﻣﻦ ﺍﻟﻤﻜﻮﻧﺔ ﺍﻟﻤﺼﻔﻮﻓﺔ ﻋﻨﺎﺻﺮ ﻃﺒﺎﻋﺔ:1ﻣﺜﺎﻝ
+{2 8 5 3 }ﻫﻲ ﻋﻨﺎﺻﺮﻫﺎ ﺃﻥ ﺣﻴﺚ ﺃﻋﻤﺪﺓ 4 ﻭ ﻭﺍﺣﺪ
+ﻃﺒﺎﻋﺔﻋﻨﺎﺻﺮﺍﻟﻤﺼﻔﻮﻓﺔﺍﻟﻤﻜﻮﻧﺔﻣﻦﺻﻒ:1ﻣﺜﺎﻝ
+{2 8 5 3 }ﺃﻋﻤﺪﺓﺣﻴﺚﺃﻥﻋﻨﺎﺻﺮﻫﺎﻫﻲ4ﻭﺍﺣﺪﻭ
+  #include<iostream.h>
+#include<iostream.h>
+ #include<conio.h>
+#include<conio.h>
+ main()
+main()
+{  int a[ 4 ]={ 2, 8, 5, 3 };
+{ int a[ 4 ]={ 2, 8, 5, 3 };
+  int i ;
+int i ;
+for (i=0 ; i< 4 ; i++ )
+for (i=0 ; i< 4 ; i++ )
+  cout<<a[ i ];
+cout<<a[ i ];
+  getch ();
+getch ();
+}
+
+}
+
+Output:
+2
+8
+5
+3
+
+[صفحة 9]
+ﺻﻒ ﻣﻦ ﺍﻟﻤﻜﻮﻧﺔ ﺍﻟﻤﺼﻔﻮﻓﺔ ﻋﻨﺎﺻﺮ ﻃﺒﺎﻋﺔ:2ﻣﺜﺎﻝ
+ﻣﻦ ﻣﺪﺧﻠﺔ ﻋﻨﺎﺻﺮﻫﺎ ﺃﻥ ﺣﻴﺚ ﺃﻋﻤﺪﺓ 4 ﻭ ﻭﺍﺣﺪ
+ﺍﻟﻤﺴﺘﺨﺪﻡ.
+ﻃﺒﺎﻋﺔﻋﻨﺎﺻﺮﺍﻟﻤﺼﻔﻮﻓﺔﺍﻟﻤﻜﻮﻧﺔﻣﻦﺻﻒ:2ﻣﺜﺎﻝ
+ﺃﻋﻤﺪﺓﺣﻴﺚﺃﻥﻋﻨﺎﺻﺮﻫﺎﻣﺪﺧﻠﺔﻣﻦ4ﻭﺍﺣﺪﻭ
+ﺍﻟﻤﺴﺘﺨﺪﻡ.
+  #include<iostream.h>
+#include<iostream.h>
+  #include<conio.h>
+#include<conio.h>
+ main()
+main()
+{  int a[ 4 ] , i ;
+{ int a[ 4 ] , i ;
+  for (i=0 ; i< 4 ; i++ )
+for (i=0 ; i< 4 ; i++ )
+  cin>>a[ i ] ;
+cin>>a[ i ] ;
+  printf (“  the array: \n“) ;
+printf (“ the array: \n“) ;
+for (i=0 ; i< 4 ; i++ )
+for (i=0 ; i< 4 ; i++ )
+  cout<<a[ i ];
+cout<<a[ i ];
+  getch (); }
+
+getch (); }
+Output:
+22
+3
+-8
+5
+the array:
+22
+3
+-8
+5
+
+[صفحة 10]
+ﺍﻟﻤﺘﻌﺪﺩﺓ ﻌﺎﺩ ﺑ ﺍﻷ ﺫﺍﺕ ﻟﻤﺼﻔﻮﻓﺔﺍ
+multiple dimensional array
+ﻌﺎﺩﺍﻟﻤﺘﻌﺪﺩﺓ ﺍﻟﻤﺼﻔﻮﻓﺔﺫﺍﺕﺍﻷﺑ
+multiple dimensional array
+
+
+
+ ﻣﻦ ﻋﺪﺩ ﻭ ﺍﻟﺼﻔﻮﻑ ﻣﻦ ﻋﺪﺩ ﻣﻦ ﺍﻟﻤﻜﻮﻧﺔ ﺍﻟﻤﺼﻔﻮﻓﺎﺕ ﻫﻲ
+ .ﻤﺪﺓ ﻋ ﺍﻷ
+ﻫﻲﺍﻟﻤﺼﻔﻮﻓﺎﺕﺍﻟﻤﻜﻮﻧﺔﻣﻦﻋﺪﺩﻣﻦﺍﻟﺼﻔﻮﻑﻭﻋﺪﺩﻣﻦ
+.ﻤﺪﺓ ﺍﻷﻋ
+ .ﺍﻟﺒﻌﺪﻳﻦ ﺫﺍﺕ ﺍﻟﻤﺼﻔﻮﻓﺔ ﻫﻲ ًًﺍﺳﺘﺨﺪﺍﻣﺎ ﺜﺮ ﻛ ﺍﻷ.ﻫﻲﺍﻟﻤﺼﻔﻮﻓﺔﺫﺍﺕﺍﻟﺒﻌﺪﻳﻦًًﺜﺮﺍﺳﺘﺨﺪﺍﻣﺎ ﺍﻷﻛ
+ :ﺍﻟﺒﻌﺪﻳﻦ ﺫﺍﺕ ﺍﻟﻤﺼﻔﻮﻓﺔ ﻋﻦ  ﻥ ﻼ ﻋ ﻟﻺ ﺍﻟﻌﺎﻣﺔ ﺍﻟﺼﻴﻐﺔ:ﻋﻦﺍﻟﻤﺼﻔﻮﻓﺔﺫﺍﺕﺍﻟﺒﻌﺪﻳﻦ ﻼﻥ ﺍﻟﺼﻴﻐﺔﺍﻟﻌﺎﻣﺔﻟﻺﻋ
+   data_type    array_name  [ rows ] [ columns ] ;
+data_type
+array_name [ rows ] [ columns ] ;
+
+[صفحة 11]
+8  3  1 ﺍﻟﻤﺼﻔﻮﻓﺔ ﻋﻨﺎﺻﺮ ﻃﺒﺎﻋﺔ:3ﺜﺎﻝﻣ
+                                         6  5  2
+8 3 1ﻃﺒﺎﻋﺔﻋﻨﺎﺻﺮﺍﻟﻤﺼﻔﻮﻓﺔ:3ﻣﺜﺎﻝ
+6 5 2
+ #include<iostream.h>
+#include<conio.h>
+#include<iostream.h>
+#include<conio.h>
+ main()
+main()
+{  int a[2] [3]={ {8,3,1} , {2,5,6} };
+{ int a[2] [3]={ {8,3,1} , {2,5,6} };
+ int i , j;
+int i , j;
+  for (i=0 ; i< 2 ; i++ )
+for (i=0 ; i< 2 ; i++ )
+  { for (j=0 ; j< 3 ; j++ )
+{ for (j=0 ; j< 3 ; j++ )
+  cout<<a[ i ] [ j ];
+cout<<a[ i ] [ j ];
+  cout<<“ \n” ; }
+cout<<“ \n” ; }
+getch (); }
+
+getch (); }
+
+Output:
+8
+3
+1
+2
+5
+6
+
+[صفحة 12]
+ﻭ ﺻﻔﻴﻦ ﻣﻦ ﺍﻟﻤﻜﻮﻧﺔ ﺍﻟﻤﺼﻔﻮﻓﺔ ﻋﻨﺎﺻﺮ ﻃﺒﺎﻋﺔ:4ﻣﺜﺎﻝ
+ﺍﻟﻤﺴﺘﺨﺪﻡ ﻣﻦ ﻣﺪﺧﻠﺔ ﺍﻟﻌﻨﺼﺮ ﺃﻥ ﺣﻴﺚ ﻋﻤﻮﺩﻳﻦ.
+ﻃﺒﺎﻋﺔﻋﻨﺎﺻﺮﺍﻟﻤﺼﻔﻮﻓﺔﺍﻟﻤﻜﻮﻧﺔﻣﻦﺻﻔﻴﻦﻭ:4ﻣﺜﺎﻝ
+ﻋﻤﻮﺩﻳﻦﺣﻴﺚﺃﻥﺍﻟﻌﻨﺼﺮﻣﺪﺧﻠﺔﻣﻦﺍﻟﻤﺴﺘﺨﺪﻡ.
+ #include<iostream.h> #include<conio.h>
+#include<iostream.h> #include<conio.h>
+ main()
+main()
+{  int a[2] [2] , i , j;
+{ int a[2] [2] , i , j;
+  for (i=0 ; i< 2 ; i++ )
+for (i=0 ; i< 2 ; i++ )
+  { for (j=0 ; j< 2 ; j++ )
+{ for (j=0 ; j< 2 ; j++ )
+  {cout>>“ enter an element:”;
+{cout>>“ enter an element:”;
+  cin>>a[ i ] [ j ];} }
+cin>>a[ i ] [ j ];} }
+  cout<<“ the array : \n“ ;
+cout<<“ the array : \n“ ;
+  for (i=0 ; i< 2 ; i++ )
+for (i=0 ; i< 2 ; i++ )
+  { for (j=0 ; j< 2 ; j++ )
+{ for (j=0 ; j< 2 ; j++ )
+  cout<<a[ i ] [ j ] ;
+cout<<a[ i ] [ j ] ;
+  cout<<“ \n” ; }
+cout<<“ \n” ; }
+  getch (); }
+getch (); }
+Output:
+enter an element:
+22
+enter an element: 3
+enter an element:
+-8
+enter an element: 5
+the array:
+22
+3
+-8
+5
+
+[صفحة 13]
+ﺍﻟﺪﻭﺍﻝ ﻣﻊ ﺍﻟﻤﺼﻔﻮﻓﺎﺕ ﺍﺳﺘﺨﺪﺍﻡ  ﺍﺳﺘﺨﺪﺍﻡﺍﻟﻤﺼﻔﻮﻓﺎﺕﻣﻊﺍﻟﺪﻭﺍﻝ
+
+
+
+ ﺑﺘﺤﺪﻳﺪﻫﺎ ﺫﻟﻚ ﻭ ﺍﻟﺪﻭﺍﻝ ﻣﻊ ﺍﻟﻤﺼﻔﻮﻓﺔ ﺍﺳﺘﺨﺪﺍﻡ ﻳﻤﻜﻦ
+ . ﻟﻠﺪﺍﻟﺔ ﻛﻤﻌﺎﻣﻞ
+ﻳﻤﻜﻦﺍﺳﺘﺨﺪﺍﻡﺍﻟﻤﺼﻔﻮﻓﺔﻣﻊﺍﻟﺪﻭﺍﻝﻭﺫﻟﻚﺑﺘﺤﺪﻳﺪﻫﺎ
+.ﻛﻤﻌﺎﻣﻞﻟﻠﺪﺍﻟﺔ
+ :ﻣﺼﻔﻮﻓﺔ ﻧﻮﻉ ﻣﻦ ﺑﻤﻌﺎﻣﻞ ﺩﺍﻟﺔ ﻟﺘﻌﺮﻳﻒ ﺍﻟﻌﺎﻣﺔ ﺍﻟﺼﻴﻐﺔ:ﺍﻟﺼﻴﻐﺔﺍﻟﻌﺎﻣﺔﻟﺘﻌﺮﻳﻒﺩﺍﻟﺔﺑﻤﻌﺎﻣﻞﻣﻦﻧﻮﻉﻣﺼﻔﻮﻓﺔ
+ return_type  func_name ( data_type
+array_name [ ] )
+return_type func_name ( data_type
+array_name [ ] )
+{ statements ; }
+{ statements ; }
+ .()main ﺍﻟﺮﺋﻴﺴﻴﺔ ﺍﻟﺪﺍﻟﺔ ﻓﻲ ﺍﻟﻤﺼﻔﻮﻓﺔ ﺣﺠﻢ ﺗﺤﺪﻳﺪ ﻳﺘﻢ
+.()mainﻳﺘﻢﺗﺤﺪﻳﺪﺣﺠﻢﺍﻟﻤﺼﻔﻮﻓﺔﻓﻲﺍﻟﺪﺍﻟﺔﺍﻟﺮﺋﻴﺴﻴﺔ
+
+[صفحة 14]
+ﻓﻲ ﺍﻟﻔﺮﺩﻳﺔ ﺍﻟﻌﻨﺎﺻﺮ ﺗﻄﺒﻊ ﺩﺍﻟﺔ ﻋﻠﻰ ﻳﺤﺘﻮﻱ ﺑﺮﻧﺎﻣﺞ :5ﻣﺜﺎﻝ
+ﺻﺤﻴﺤﺔ ﺃﻋﺪﺍﺩ 4 ﻣﻦ ﺍﻟﻤﻜﻮﻧﺔ ﺍﻟﻤﺼﻔﻮﻓﺔ.
+ﺑﺮﻧﺎﻣﺞﻳﺤﺘﻮﻱﻋﻠﻰﺩﺍﻟﺔﺗﻄﺒﻊﺍﻟﻌﻨﺎﺻﺮﺍﻟﻔﺮﺩﻳﺔﻓﻲ:5ﻣﺜﺎﻝ
+ﺃﻋﺪﺍﺩﺻﺤﻴﺤﺔ4ﺍﻟﻤﺼﻔﻮﻓﺔﺍﻟﻤﻜﻮﻧﺔﻣﻦ.
+ #include <iostream.h>
+#include <iostream.h>
+ #include<conio.h>
+#include<conio.h>
+ void  odd( int x [ ] )
+void odd( int x [ ] )
+{ int i ;
+{ int i ;
+ for ( i=0 ; i<4 ; i++)
+for ( i=0 ; i<4 ; i++)
+ if  ( x [ i ] % 2 != 0 )
+if ( x [ i ] % 2 != 0 )
+ cout<< x[ i ] <<“\t” ; }
+cout<< x[ i ] <<“\t” ; }
+main()
+main()
+{  int a[ 4 ] , i ;
+{ int a[ 4 ] , i ;
+  for (i=0 ; i< 4 ; i++ )
+for (i=0 ; i< 4 ; i++ )
+  cin>>a[ i ] ;
+cin>>a[ i ] ;
+  cout<<“  the array: \n“ ;
+cout<<“ the array: \n“ ;
+ odd ( a ) ;
+odd ( a ) ;
+  getch (); }
+getch (); }
+Output:
+21
+4
+7
+32
+the array:
+21
+7
+
+[صفحة 15]
+Home work no(2)
+Home work no(2)
+
+
+
+
+
+ ﺑﺮﻧﺎﻣﺞ ﺍﻛﺘﺐ ﺍﻟﻤﺤﺎﺿﺮﺓ ﻫﺬﺓ ﻓﻲ ﺩﺭﺳﺖ ﺑﻤﺎ ﻣﺴﺘﻌﻴﻨﺎ
+ ﺳﻠﺴﻠﺔ ﺑﻄﺒﺎﻋﺔ ﺗﻘﻮﻡ ﻭﺍﺣﺪ ﺑﻌﺪ ﺫﺍﺕ ﻣﺼﻔﻮﻓﺔ ﻳﺴﺘﺨﺪﻡ
+ ﺣﺮﻓﻴﺔ؟
+ﻣﺴﺘﻌﻴﻨﺎﺑﻤﺎﺩﺭﺳﺖﻓﻲﻫﺬﺓﺍﻟﻤﺤﺎﺿﺮﺓﺍﻛﺘﺐﺑﺮﻧﺎﻣﺞ
+ﻳﺴﺘﺨﺪﻡﻣﺼﻔﻮﻓﺔﺫﺍﺕﺑﻌﺪﻭﺍﺣﺪﺗﻘﻮﻡﺑﻄﺒﺎﻋﺔﺳﻠﺴﻠﺔ
+ﺣﺮﻓﻴﺔ؟
+ ﻣﻠﻒ ﺷﻜﻞ ﻓﻲ ﺍﻟﻤﺤﺎﺿﺮﺍﺕ ﻧﻬﺎﻳﺔ ﻣﻊ ﺍﻟﻮﺍﺟﺒﺎﺕ ﻛﻞ ﻠﻢُﺴُﺗ
+ :ﻲ ﺗ ﺍﻻ  ﻳﺤﻮﻱ pdf
+ﻠﻢﻛﻞﺍﻟﻮﺍﺟﺒﺎﺕﻣﻊﻧﻬﺎﻳﺔﺍﻟﻤﺤﺎﺿﺮﺍﺕﻓﻲﺷﻜﻞﻣﻠﻒُﺴُﺗ
+:ﻲ ﻳﺤﻮﻱﺍﻻﺗpdf
+ .ﻣﻨﻔﺼﻠﺔ ﺻﻔﺤﺔ ﻓﻲ ﻳﻜﻮﻥ ﻣﺤﺎﺿﺮﺓ ﻭﺍﺟﺐ ﻛﻞ.ﻛﻞﻭﺍﺟﺐﻣﺤﺎﺿﺮﺓﻳﻜﻮﻥﻓﻲﺻﻔﺤﺔﻣﻨﻔﺼﻠﺔ
+ . ﺭﺑﺎﻋﻲ ﺍﻟﻄﺎﻟﺐ ﺍﺳﻢ.ﺍﺳﻢﺍﻟﻄﺎﻟﺐﺭﺑﺎﻋﻲ
+ .ﻜﺘﺮﻭﻧﻲ ﻟ ﺍﻻ ﺍﻟﺒﺮﻳﺪ.ﻜﺘﺮﻭﻧﻲ ﺍﻟﺒﺮﻳﺪﺍﻻﻟ
+
+[صفحة 16]
+e End
+e End
+
+
+
+e End
+e End
+ﺍﻟﻨﻬﺎﻳﺔ ﺍﻟﻨﻬﺎﻳﺔ
+
+=== المصدر: sem3/اساليب_برمجة/4.pdf ===
+[صفحة 1]
+Course Title : Programming Mehods(2)
+Course Title : Programming Mehods(2)
+eoretical
+eoretical
+ Beginner Date : AUG 2025
+Beginner Date : AUG 2025
+ By : Dr. Khalid Awad  M.Ashmaig
+By : Dr. Khalid Awad M.Ashmaig
+ Email : khalidashmaig@gmail.com
+Email : khalidashmaig@gmail.com
+
+Lec. No(4)
+e National Ribat
+University
+Faculty OF Computer Studies
+
+[صفحة 2]
+Let Us Sta …
+Let Us Sta …
+
+
+
+
+Rev…
+Rev…
+LAST week
+LAST week
+
+[صفحة 3]
+?
+?
+
+[صفحة 4]
+Recursion
+Recursion
+4
+
+[صفحة 5]
+Recursion ﺍﻟﺬﺍﺗﻲ ﺍﻟﻨﺪﺍﺀRecursionﺍﻟﻨﺪﺍﺀﺍﻟﺬﺍﺗﻲ
+
+
+.
+1
+.
+2
+ ﺣﺘﻰ ﻣﺘﻜﺮﺭﺓ ﺑﺼﻮﺭﺓ ﻟﻨﻔﺴﻬﺎ ﺍﻟﺪﺍﻟﺔ ﺍﺳﺘﺪﻋﺎﺀ ﻋﻤﻠﻴﺔ ﻫﻲ
+ .ﻣﻌﻴﻦ ﺷﺮﻁ ﻳﺘﺤﻘﻖ
+ﻫﻲﻋﻤﻠﻴﺔﺍﺳﺘﺪﻋﺎﺀﺍﻟﺪﺍﻟﺔﻟﻨﻔﺴﻬﺎﺑﺼﻮﺭﺓﻣﺘﻜﺮﺭﺓﺣﺘﻰ
+.ﻳﺘﺤﻘﻖﺷﺮﻁﻣﻌﻴﻦ
+ :ﻣﻦ ﺪ ﺑ ﻻ ﺍﻟﺬﺍﺗﻲ ﺑﺎﻟﻨﺪﺍﺀ ﺍﻟﻤﺴﺄﻟﺔ َﻞَُﺤُﺗ ﻟﻜﻲ:ﺪﻣﻦ ﺍﻟﻤﺴﺄﻟﺔﺑﺎﻟﻨﺪﺍﺀﺍﻟﺬﺍﺗﻲﻻﺑَﻞَُﺤُﻟﻜﻲﺗ
+ .ﺫﺍﺗﻲ ﻧﺪﺍﺀ ﺻﻮﺭﺓ ﻓﻲ ﺍﻟﺒﺮﻧﺎﻣﺞ ﺃﻭ ﺍﻟﻤﺴﺄﻟﺔ ﺻﻴﺎﻏﺔ.ﺻﻴﺎﻏﺔﺍﻟﻤﺴﺄﻟﺔﺃﻭﺍﻟﺒﺮﻧﺎﻣﺞﻓﻲﺻﻮﺭﺓﻧﺪﺍﺀﺫﺍﺗﻲ
+ .ﻟﻠﻨﺪﺍﺀ ﺗﻮﻗﻒ ﺷﺮﻁ ﻋﻠﻰ ﺗﺤﺘﻮﻱ ﺃﻥ ﺪ ﺑ ﻻ.ﺪﺃﻥﺗﺤﺘﻮﻱﻋﻠﻰﺷﺮﻁﺗﻮﻗﻒﻟﻠﻨﺪﺍﺀ ﻻﺑ
+
+[صفحة 6]
+
+
+ ﺍﻟﻨﺪﺍﺀ ﻳﻜﻮﻥ  ﻻ ﺣﺘﻰ ﺫﻟﻚ ﻭ ﺍﻟﺘﻮﻗﻒ ﺷﺮﻁ ﻭﺟﻮﺩ ﻣﻦ ﺪ ﺑ ﻻ
+ .ﻧﻬﺎﺋﻴﺔ  ﻻ ﺑﺼﻮﺭﺓ ﻣﺘﻜﺮﺭ
+ﺪﻣﻦﻭﺟﻮﺩﺷﺮﻁﺍﻟﺘﻮﻗﻒﻭﺫﻟﻚﺣﺘﻰﻻﻳﻜﻮﻥﺍﻟﻨﺪﺍﺀ ﻻﺑ
+.ﻣﺘﻜﺮﺭﺑﺼﻮﺭﺓﻻﻧﻬﺎﺋﻴﺔ
+ ﺫﻟﻚ ﻭ ﺻﻮﺭﺓ ﺴﻂ ﺑ ﻷ ﺍﻟﻮﺻﻮﻝ ﻫﻮ ﺍﻟﺘﻮﻗﻒ ﺷﺮﻁ ﻳﻜﻮﻥ ﻋﺎﺩﺓ
+ .ﺍﻟﻤﺴﺄﻟﺔ ﺑﺘﺒﺴﻴﻂ
+ﺴﻂﺻﻮﺭﺓﻭﺫﻟﻚ ﻋﺎﺩﺓﻳﻜﻮﻥﺷﺮﻁﺍﻟﺘﻮﻗﻒﻫﻮﺍﻟﻮﺻﻮﻝﻷﺑ
+.ﺑﺘﺒﺴﻴﻂﺍﻟﻤﺴﺄﻟﺔ
+
+[صفحة 7]
+ﺍﻟﻌﺪﺩ ﺣﺘﻰ 1 ﻣﻦ ﺪﺍﺩ ﻋ ﺍﻷ ﻣﺠﻤﻮﻉ ﻳﻮﺟﺪ ﺑﺮﻧﺎﻣﺞ :1ﻣﺜﺎﻝ
+ﺍﻟﺬﺍﺗﻲ ﺑﺎﻟﻨﺪﺍﺀ ﺍﻟﻤﺴﺘﺨﺪﻡ ﻣﻦ ﺍﻟﻤﺪﺧﻞ.
+ﺣﺘﻰﺍﻟﻌﺪﺩ1ﺪﺍﺩﻣﻦ ﺑﺮﻧﺎﻣﺞﻳﻮﺟﺪﻣﺠﻤﻮﻉﺍﻷﻋ:1ﻣﺜﺎﻝ
+ﺍﻟﻤﺪﺧﻞﻣﻦﺍﻟﻤﺴﺘﺨﺪﻡﺑﺎﻟﻨﺪﺍﺀﺍﻟﺬﺍﺗﻲ.
+ #include <iostream.h>
+#include <iostream.h>
+  #include <conio.h>
+#include <conio.h>
+  int  sum ( int n)
+int sum ( int n)
+ { if ( n<=1 )
+{ if ( n<=1 )
+   return 1;
+return 1;
+ else
+else
+ return n+ sum( n – 1); }
+return n+ sum( n – 1); }
+ main ()
+main ()
+{ int n;
+{ int n;
+ cin >> n;
+cin >> n;
+ cout << “sum=“<< sum(n);
+cout << “sum=“<< sum(n);
+ getch();}
+getch();}
+Output:
+5
+sum=15
+
+[صفحة 8]
+ﻣﻦ ﺍﻟﻤﺪﺧﻞ ﺍﻟﻌﺪﺩ ﻣﻀﺮﻭﺏ ﻳﻮﺟﺪ ﺑﺮﻧﺎﻣﺞ :2ﻣﺜﺎﻝ
+ﺍﻟﺬﺍﺗﻲ ﺑﺎﻟﻨﺪﺍﺀ ﺍﻟﻤﺴﺘﺨﺪﻡ.
+ﺑﺮﻧﺎﻣﺞﻳﻮﺟﺪﻣﻀﺮﻭﺏﺍﻟﻌﺪﺩﺍﻟﻤﺪﺧﻞﻣﻦ:2ﻣﺜﺎﻝ
+ﺍﻟﻤﺴﺘﺨﺪﻡﺑﺎﻟﻨﺪﺍﺀﺍﻟﺬﺍﺗﻲ.
+  #include <iostream.h>
+#include <iostream.h>
+  #include <conio.h>
+#include <conio.h>
+  int  fact ( int n)
+int fact ( int n)
+ { if ( n<=1 )
+{ if ( n<=1 )
+   return 1;
+return 1;
+ else
+else
+ return n* fact( n – 1); }
+return n* fact( n – 1); }
+  main ()
+main ()
+{ int n;
+{ int n;
+ cin >> n;
+cin >> n;
+ cout << “fact=“<< fact(n);
+cout << “fact=“<< fact(n);
+ getch();}
+getch();}
+ Output:
+4
+fact=24
+
+[صفحة 9]
+ﺍﻟﻨﺪﺍﺀ ﺑﺎﺳﺘﺨﺪﺍﻡ  x^y ﻧﺎﺗﺞ ﻳﻮﺟﺪ ﺑﺮﻧﺎﻣﺞ :3ﻣﺜﺎﻝ
+ .ﺍﻟﺬﺍﺗﻲ
+ﺑﺎﺳﺘﺨﺪﺍﻡﺍﻟﻨﺪﺍﺀx^yﺑﺮﻧﺎﻣﺞﻳﻮﺟﺪﻧﺎﺗﺞ:3ﻣﺜﺎﻝ
+.ﺍﻟﺬﺍﺗﻲ
+  #include <iostream.h>
+#include <iostream.h>
+  #include <conio.h>
+#include <conio.h>
+  int  power( int x, int y)
+int power( int x, int y)
+ { if ( y<=1 )
+{ if ( y<=1 )
+   return x;
+return x;
+ else
+else
+ return x*power(x,y–1); }
+return x*power(x,y–1); }
+ main ()
+main ()
+{ int x,y;
+{ int x,y;
+ cout<<“ enter x”;
+cout<<“ enter x”;
+ cin >> x;
+cin >> x;
+ cout << “enter y:”;
+cout << “enter y:”;
+ cin>> y;
+cin>> y;
+cout<<“result=“<<power(x,y);
+cout<<“result=“<<power(x,y);
+ getch();}
+getch();}
+Output:
+enter x: 3
+enter y: 4
+result=81
+
+[صفحة 10]
+Home work no(3)
+Home work no(3)
+
+
+
+
+
+ ﺑﺮﻧﺎﻣﺞ ﺍﻛﺘﺐ ﺍﻟﻤﺤﺎﺿﺮﺓ ﻫﺬﺓ ﻓﻲ ﺩﺭﺳﺖ ﺑﻤﺎ ﻣﺴﺘﻌﻴﻨﺎ
+ ؟ ﺑﻄﺒﺎﻋﺔ ﻳﻘﻮﻡ ﺍﻟﺬﺍﺗﻲ ﺍﻟﻨﺪﺍﺀ ﻣﻔﻬﻮﻡ ﻳﺴﺘﺨﺪﻡ
+ﻣﺴﺘﻌﻴﻨﺎﺑﻤﺎﺩﺭﺳﺖﻓﻲﻫﺬﺓﺍﻟﻤﺤﺎﺿﺮﺓﺍﻛﺘﺐﺑﺮﻧﺎﻣﺞ
+ﻳﺴﺘﺨﺪﻡﻣﻔﻬﻮﻡﺍﻟﻨﺪﺍﺀﺍﻟﺬﺍﺗﻲﻳﻘﻮﻡﺑﻄﺒﺎﻋﺔ ؟
+ ﻣﻠﻒ ﺷﻜﻞ ﻓﻲ ﺍﻟﻤﺤﺎﺿﺮﺍﺕ ﻧﻬﺎﻳﺔ ﻣﻊ ﺍﻟﻮﺍﺟﺒﺎﺕ ﻛﻞ ﻠﻢُﺴُﺗ
+ :ﻲ ﺗ ﺍﻻ  ﻳﺤﻮﻱ pdf
+ﻠﻢﻛﻞﺍﻟﻮﺍﺟﺒﺎﺕﻣﻊﻧﻬﺎﻳﺔﺍﻟﻤﺤﺎﺿﺮﺍﺕﻓﻲﺷﻜﻞﻣﻠﻒُﺴُﺗ
+:ﻲ ﻳﺤﻮﻱﺍﻻﺗpdf
+ .ﻣﻨﻔﺼﻠﺔ ﺻﻔﺤﺔ ﻓﻲ ﻳﻜﻮﻥ ﻣﺤﺎﺿﺮﺓ ﻭﺍﺟﺐ ﻛﻞ.ﻛﻞﻭﺍﺟﺐﻣﺤﺎﺿﺮﺓﻳﻜﻮﻥﻓﻲﺻﻔﺤﺔﻣﻨﻔﺼﻠﺔ
+ . ﺭﺑﺎﻋﻲ ﺍﻟﻄﺎﻟﺐ ﺍﺳﻢ.ﺍﺳﻢﺍﻟﻄﺎﻟﺐﺭﺑﺎﻋﻲ
+ .ﻜﺘﺮﻭﻧﻲ ﻟ ﺍﻻ ﺍﻟﺒﺮﻳﺪ.ﻜﺘﺮﻭﻧﻲ ﺍﻟﺒﺮﻳﺪﺍﻻﻟ
+
+[صفحة 11]
+e End
+e End
+
+
+
+e End
+e End
+ﺍﻟﻨﻬﺎﻳﺔ ﺍﻟﻨﻬﺎﻳﺔ
+
+=== المصدر: sem3/اساليب_برمجة/6.pdf ===
+[صفحة 1]
+Course Title:Programming Mehods(2)
+Course Title:Programming Mehods(2)
+eoretical
+eoretical
+ Beginner Date : AUG 2025
+Beginner Date : AUG 2025
+Lec. No(7)
+e National Ribat
+University
+Faculty OF Computer Studies
+ By : Dr. Khalid Awad  M.Ashmaig
+By : Dr. Khalid Awad M.Ashmaig
+ Email : khalidashmaig@gmail.com
+Email : khalidashmaig@gmail.com
+
+[صفحة 2]
+Let Us Sta …
+Let Us Sta …
+
+
+
+
+Rev…
+Rev…
+LAST week
+LAST week
+
+[صفحة 3]
+?
+?
+
+[صفحة 4]
+Records
+Records
+7
+
+[صفحة 5]
+ﺍﻟﺘﺮﺍﻛﻴﺐ ﺃﻭ  ﺕ ﺍﻟﺴﺠﻼ ﺃﻭﺍﻟﺘﺮﺍﻛﻴﺐ ﺍﻟﺴﺠﻼﺕ
+
+
+
+
+ ﻫﺬﻩ ﺃﻥ ﺑﺤﻴﺚ ﺑﺎﻟﺤﻘﻮﻝ ﺗﺴﻤﻰ ﺍﻟﻤﺘﻐﻴﺮﺍﺕ ﻣﻦ ﻣﺠﻤﻮﻋﺔ ﻋﻠﻰ ﺗﺤﺘﻮﻱ ﺑﺮﻣﺠﻴﺔ ﺑﻨﻴﺔ ﻫﻲ
+ .ﻣﺨﺘﻠﻔﺔ ﺑﻴﺎﻧﻴﺔ ﺃﻧﻮﺍﻉ ﻣﻦ ﺗﻜﻮﻥ ﺃﻥ ﻳﻤﻜﻦ ﺍﻟﺤﻘﻮﻝ
+ﻫﻲﺑﻨﻴﺔﺑﺮﻣﺠﻴﺔﺗﺤﺘﻮﻱﻋﻠﻰﻣﺠﻤﻮﻋﺔﻣﻦﺍﻟﻤﺘﻐﻴﺮﺍﺕﺗﺴﻤﻰﺑﺎﻟﺤﻘﻮﻝﺑﺤﻴﺚﺃﻥﻫﺬﻩ
+.ﺍﻟﺤﻘﻮﻝﻳﻤﻜﻦﺃﻥﺗﻜﻮﻥﻣﻦﺃﻧﻮﺍﻉﺑﻴﺎﻧﻴﺔﻣﺨﺘﻠﻔﺔ
+ :ﺍﻟﺴﺠﻞ ﻟﺘﻌﺮﻳﻒ ﺍﻟﻌﺎﻣﺔ ﺍﻟﺼﻴﻐﺔ:ﺍﻟﺼﻴﻐﺔﺍﻟﻌﺎﻣﺔﻟﺘﻌﺮﻳﻒﺍﻟﺴﺠﻞ
+ struct struct_name
+struct struct_name
+{
+{
+data_type   eld_name ;
+data_type
+eld_name ;
+}
+}
+; ;
+ .ﻣﺤﺠﻮﺯﺓ ﻛﻠﻤﺔ struct : ﺃﻥ ﺣﻴﺚ.ﻛﻠﻤﺔﻣﺤﺠﻮﺯﺓstruct :ﺣﻴﺚﺃﻥ
+ .ﺛﺎﺑﺖ ﺃﻭ ﻣﺘﻐﻴﺮ ﻳﻜﻮﻥ ﺃﻥ ﻭﻳﻤﻜﻦ ﺍﻟﺤﻘﻞ ﺍﺳﻢ :ield_name
+.ﺍﺳﻢﺍﻟﺤﻘﻞﻭﻳﻤﻜﻦﺃﻥﻳﻜﻮﻥﻣﺘﻐﻴﺮﺃﻭﺛﺎﺑﺖ:ield_name
+
+[صفحة 6]
+
+
+.
+1
+ ﻧﻮﻉ ﻣﻦ ﻣﺘﻐﻴﺮ ﺑﺎﺳﺘﺨﺪﺍﻡ ﺍﻟﺴﺠﻞ ﻟﺤﻘﻮﻝ ﺍﻟﻮﺻﻮﻝ ﻳﺘﻢ
+ .ﺳﺠﻞ
+ﻳﺘﻢﺍﻟﻮﺻﻮﻝﻟﺤﻘﻮﻝﺍﻟﺴﺠﻞﺑﺎﺳﺘﺨﺪﺍﻡﻣﺘﻐﻴﺮﻣﻦﻧﻮﻉ
+.ﺳﺠﻞ
+ :ﺍﻟﺘﺎﻟﻴﺔ ﺍﻟﻄﺮﻕ ﺑﺄﺣﺪ ﺍﻟﻤﺘﻐﻴﺮ ﻫﺬﺍ ﺗﻌﺮﻳﻒ ﻳﻤﻜﻦ:ﻳﻤﻜﻦﺗﻌﺮﻳﻒﻫﺬﺍﺍﻟﻤﺘﻐﻴﺮﺑﺄﺣﺪﺍﻟﻄﺮﻕﺍﻟﺘﺎﻟﻴﺔ
+ :ﺍﻟﺮﺋﻴﺴﻴﺔ ﺍﻟﺪﺍﻟﺔ ﺩﺍﺧﻞ ﻟﻠﺘﻌﺮﻳﻒ ﺍﻟﻌﺎﻣﺔ ﺍﻟﺼﻴﻐﺔ:ﺍﻟﺼﻴﻐﺔﺍﻟﻌﺎﻣﺔﻟﻠﺘﻌﺮﻳﻒﺩﺍﺧﻞﺍﻟﺪﺍﻟﺔﺍﻟﺮﺋﻴﺴﻴﺔ
+  main()
+main()
+{ struct  struct_name  struct_variable ; }
+{ struct struct_name struct_variable ; }
+
+[صفحة 7]
+:ﺍﻟﺮﺋﻴﺴﻴﺔ ﺍﻟﺪﺍﻟﺔ ﺧﺎﺭﺝ ﻟﻠﺘﻌﺮﻳﻒ ﺍﻟﻌﺎﻣﺔ ﺍﻟﺼﻴﻐﺔ .2
+:ﺍﻟﺼﻴﻐﺔﺍﻟﻌﺎﻣﺔﻟﻠﺘﻌﺮﻳﻒﺧﺎﺭﺝﺍﻟﺪﺍﻟﺔﺍﻟﺮﺋﻴﺴﻴﺔ.2
+ struct struct_name
+struct struct_name
+{  data_type   eld_name ;
+{ data_type
+eld_name ;
+} struct_variable  ;
+} struct_variable ;
+
+[صفحة 8]
+ﺍﻟﺬﻱ ﻭ ﺍﻟﻤﺪﺧﻠﺔ ﺍﻟﻄﺎﻟﺐ ﺳﺠﻞ ﺑﻴﺎﻧﺎﺕ ﻳﻄﺒﻊ ﺑﺮﻧﺎﻣﺞ:1ﻣﺜﺎﻝ
+(ﺍﻟﺘﻘﺪﻳﺮ - ﺍﻟﺪﺭﺟﺔ) ﺍﻟﺤﻘﻮﻝ ﻋﻠﻰ ﻳﺤﺘﻮﻱ
+ﺑﺮﻧﺎﻣﺞﻳﻄﺒﻊﺑﻴﺎﻧﺎﺕﺳﺠﻞﺍﻟﻄﺎﻟﺐﺍﻟﻤﺪﺧﻠﺔﻭﺍﻟﺬﻱ:1ﻣﺜﺎﻝ
+(ﺍﻟﺘﻘﺪﻳﺮ-ﺍﻟﺪﺭﺟﺔ)ﻳﺤﺘﻮﻱﻋﻠﻰﺍﻟﺤﻘﻮﻝ
+ # include<iostream.h>
+# include<iostream.h>
+ # include<conio.h>
+# include<conio.h>
+ struct student {
+struct student {
+ int d;
+int d;
+ char g[4] ; } std;
+char g[4] ; } std;
+ main ()
+main ()
+{ cin>> std.d >> std.g;
+{ cin>> std.d >> std.g;
+ cout<<“d=“<<std.d<<endl;
+cout<<“d=“<<std.d<<endl;
+ cout<<“g=“<<std.g;
+cout<<“g=“<<std.g;
+ getch (); }
+getch (); }
+Output:
+80
+b+
+d= 80
+g= b+
+
+[صفحة 9]
+ﺍﻟﺬﻱ ﺍﻟﻤﻮﻇﻒ ﺳﺠﻞ ﺑﻴﺎﻧﺎﺕ ﻳﻄﺒﻊ ﺑﺮﻧﺎﻣﺞ:2ﻣﺜﺎﻝ
+ﺃﻥ ﺣﻴﺚ(ﺍﻟﻤﺮﺗﺐ-ﺍﻟﻤﻮﻇﻒ ﺭﻗﻢ)ﺍﻟﺤﻘﻮﻝ ﻋﻠﻰ ﻳﺤﺘﻮﻱ
+ﺍﻟﻤﺴﺘﺨﺪﻡ ﻣﻦ ﻣﺪﺧﻠﺔ ﺍﻟﺒﻴﺎﻧﺎﺕ.
+ﺑﺮﻧﺎﻣﺞﻳﻄﺒﻊﺑﻴﺎﻧﺎﺕﺳﺠﻞﺍﻟﻤﻮﻇﻒﺍﻟﺬﻱ:2ﻣﺜﺎﻝ
+ﺣﻴﺚﺃﻥ(ﺍﻟﻤﺮﺗﺐ-ﺭﻗﻢﺍﻟﻤﻮﻇﻒ)ﻳﺤﺘﻮﻱﻋﻠﻰﺍﻟﺤﻘﻮﻝ
+ﺍﻟﺒﻴﺎﻧﺎﺕﻣﺪﺧﻠﺔﻣﻦﺍﻟﻤﺴﺘﺨﺪﻡ.
+ # include<iostream.h>
+# include<iostream.h>
+ # include<conio.h>
+# include<conio.h>
+ struct emp {
+struct emp {
+ int id;
+int id;
+ int s ; } e;
+int s ; } e;
+ main ()
+main ()
+{ cout<<“enter id”;
+{ cout<<“enter id”;
+   cin>>e.id ;
+cin>>e.id ;
+   cout<<“ enter s”;
+cout<<“ enter s”;
+   cin>>e.s ;
+cin>>e.s ;
+   cout<<“ id\t”<< e.id ;
+cout<<“ id\t”<< e.id ;
+   cout<<“ s=“<<e.s ;
+cout<<“ s=“<<e.s ;
+ getch();}
+getch();}
+Output:
+enter id
+4555
+enter s
+8000
+id=4555
+s=8000
+
+[صفحة 10]
+ﺕ ﺍﻟﺴﺠﻼ ﻣﺼﻔﻮﻓﺔ
+ ﻣﺼﻔﻮﻓﺔﺍﻟﺴﺠﻼﺕ
+
+
+1.
+ﺳﺠﻞ ﻧﻮﻉ ﻣﻦ ﺑﻴﺎﻧﺎﺗﻬﺎ ﺟﻤﻴﻊ ﻣﺼﻔﻮﻓﺔ ﻋﻦ ﻋﺒﺎﺭﺓ ﻫﻲ. ﻫﻲﻋﺒﺎﺭﺓﻋﻦﻣﺼﻔﻮﻓﺔﺟﻤﻴﻊﺑﻴﺎﻧﺎﺗﻬﺎﻣﻦﻧﻮﻉﺳﺠﻞ.
+ ﺕ ﺍﻟﺴﺠﻼ ﻣﺼﻔﻮﻓﺔ ﻟﺘﻌﺮﻳﻒ ﺍﻟﻌﺎﻣﺔ ﺍﻟﺼﻴﻐﺔ:
+ ﺍﻟﺼﻴﻐﺔﺍﻟﻌﺎﻣﺔﻟﺘﻌﺮﻳﻒﻣﺼﻔﻮﻓﺔﺍﻟﺴﺠﻼﺕ:
+ﺍﻟﺮﺋﻴﺴﻴﺔ ﺍﻟﺪﺍﻟﺔ ﺩﺍﺧﻞ ﻟﻠﺘﻌﺮﻳﻒ ﺍﻟﻌﺎﻣﺔ ﺍﻟﺼﻴﻐﺔ: ﺍﻟﺼﻴﻐﺔﺍﻟﻌﺎﻣﺔﻟﻠﺘﻌﺮﻳﻒﺩﺍﺧﻞﺍﻟﺪﺍﻟﺔﺍﻟﺮﺋﻴﺴﻴﺔ:
+  main()
+main()
+{ struct  struct_name  struct_variable [size] ; }
+{ struct struct_name struct_variable [size] ; }
+2. ﺍﻟﺮﺋﻴﺴﻴﺔ ﺍﻟﺪﺍﻟﺔ ﺧﺎﺭﺝ ﻟﻠﺘﻌﺮﻳﻒ ﺍﻟﻌﺎﻣﺔ ﺍﻟﺼﻴﻐﺔ:
+2.ﺍﻟﺼﻴﻐﺔﺍﻟﻌﺎﻣﺔﻟﻠﺘﻌﺮﻳﻒﺧﺎﺭﺝﺍﻟﺪﺍﻟﺔﺍﻟﺮﺋﻴﺴﻴﺔ:
+ struct struct_name
+struct struct_name
+{  data_type   eld_name ;
+{ data_type eld_name ;
+} struct_variable  [size] ;
+} struct_variable [size] ;
+
+[صفحة 11]
+ﻋﻠﻰ ﻳﺤﺘﻮﻱ ﺍﻟﺬﻱ ﺍﻟﻤﻮﻇﻔﻴﻦ ﺳﺠﻞ ﺑﻴﺎﻧﺎﺕ ﻳﻄﺒﻊ ﺑﺮﻧﺎﻣﺞ:3ﻣﺜﺎﻝ
+ﻭ ﺍﻟﻤﺴﺘﺨﺪﻡ ﻣﻦ ﻣﺪﺧﻠﺔ ﺍﻟﺒﻴﺎﻧﺎﺕ ﺃﻥ ﺣﻴﺚ(ﺍﻟﻤﺮﺗﺐ-ﺍﻟﻤﻮﻇﻒ ﺭﻗﻢ)ﺍﻟﺤﻘﻮﻝ
+3 ﺍﻟﻤﻮﻇﻔﻴﻦ ﻋﺪﺩ
+ﺑﺮﻧﺎﻣﺞﻳﻄﺒﻊﺑﻴﺎﻧﺎﺕﺳﺠﻞﺍﻟﻤﻮﻇﻔﻴﻦﺍﻟﺬﻱﻳﺤﺘﻮﻱﻋﻠﻰ:3ﻣﺜﺎﻝ
+ﺣﻴﺚﺃﻥﺍﻟﺒﻴﺎﻧﺎﺕﻣﺪﺧﻠﺔﻣﻦﺍﻟﻤﺴﺘﺨﺪﻡﻭ(ﺍﻟﻤﺮﺗﺐ-ﺭﻗﻢﺍﻟﻤﻮﻇﻒ)ﺍﻟﺤﻘﻮﻝ
+3ﻋﺪﺩﺍﻟﻤﻮﻇﻔﻴﻦ
+  # include< iostream.h>
+# include< iostream.h>
+ # include<conio.h>
+# include<conio.h>
+ struct emp {
+struct emp {
+ int id;
+int id;
+ int s ; } e [ 3 ] ;
+int s ; } e [ 3 ] ;
+ main ()
+main ()
+{ int a;
+{ int a;
+ for( a=1 ; a<=3 ; a++)
+for( a=1 ; a<=3 ; a++)
+{ cout<<“ emp”<<a<<endl;
+{ cout<<“ emp”<<a<<endl;
+   cin>> e.id ;
+cin>> e.id ;
+   cin>> e.s ; }
+cin>> e.s ; }
+ for(a=1 ; a<=3 ; a++)
+for(a=1 ; a<=3 ; a++)
+ { cout<<“ id=”<< e.id<<“\t”;
+{ cout<<“ id=”<< e.id<<“\t”;
+    cout<<“ s=“<<e.s<<endl ; }
+cout<<“ s=“<<e.s<<endl ; }
+ getch();}
+getch();}
+
+Output:
+emp 1
+4555
+8000
+emp 2
+293
+3000
+emp 3
+488
+5500
+id=4555
+s=8000
+id=293s=3000
+id=488s=5500
+
+[صفحة 12]
+ﺍﻟﺪﻭﺍﻝ ﻣﻊ  ﺕ ﺍﻟﺴﺠﻼ ﺍﺳﺘﺨﺪﺍﻡ ﻣﻊﺍﻟﺪﻭﺍﻝ ﺍﺳﺘﺨﺪﺍﻡﺍﻟﺴﺠﻼﺕ
+
+
+
+ﺑﺘﺤﺪﻳﺪﻫﺎ ﺫﻟﻚ ﻭ ﺍﻟﺪﻭﺍﻝ ﻣﻊ  ﺕ ﺍﻟﺴﺠﻼ ﺍﺳﺘﺨﺪﺍﻡ ﻳﻤﻜﻦ
+ﻟﻠﺪﺍﻟﺔ ﻛﻤﻌﺎﻣﻞ .
+ﻣﻊﺍﻟﺪﻭﺍﻝﻭﺫﻟﻚﺑﺘﺤﺪﻳﺪﻫﺎ ﻳﻤﻜﻦﺍﺳﺘﺨﺪﺍﻡﺍﻟﺴﺠﻼﺕ
+ﻛﻤﻌﺎﻣﻞﻟﻠﺪﺍﻟﺔ.
+ﺳﺠﻞ ﻧﻮﻉ ﻣﻦ ﺑﻤﻌﺎﻣﻞ ﺩﺍﻟﺔ ﻟﺘﻌﺮﻳﻒ ﺍﻟﻌﺎﻣﺔ ﺍﻟﺼﻴﻐﺔ: ﺍﻟﺼﻴﻐﺔﺍﻟﻌﺎﻣﺔﻟﺘﻌﺮﻳﻒﺩﺍﻟﺔﺑﻤﻌﺎﻣﻞﻣﻦﻧﻮﻉﺳﺠﻞ:
+ return_type  func_name (struct  struct_name
+struct_variable )
+return_type func_name (struct struct_name
+struct_variable )
+{ statements ; }
+{ statements ; }
+ﺍﻟﺪﺍﻟﺔ ﺧﺎﺭﺝ ﺍﻟﺴﺠﻞ ﺗﻌﺮﻳﻒ ﻳﻜﻮﻥ. ﻳﻜﻮﻥﺗﻌﺮﻳﻒﺍﻟﺴﺠﻞﺧﺎﺭﺝﺍﻟﺪﺍﻟﺔ.
+
+[صفحة 13]
+ﺍﻟﺬﻱ ﺍﻟﻤﻮﻇﻒ ﺳﺠﻞ ﺑﻴﺎﻧﺎﺕ ﻳﻄﺒﻊ ﺑﺮﻧﺎﻣﺞ:4 ﻣﺜﺎﻝ
+ﺑﺎﺳﺘﺨﺪﺍﻡ (ﺍﻟﻤﺮﺗﺐ-ﺍﻟﻤﻮﻇﻒ ﺭﻗﻢ)ﺍﻟﺤﻘﻮﻝ ﻋﻠﻰ ﻳﺤﺘﻮﻱ
+ﺍﻟﻤﺴﺘﺨﺪﻡ ﻣﻦ ﻣﺪﺧﻠﺔ ﺍﻟﺒﻴﺎﻧﺎﺕ ﺃﻥ ﺣﻴﺚ ،ﺩﺍﻟﺔ.
+ﺑﺮﻧﺎﻣﺞﻳﻄﺒﻊﺑﻴﺎﻧﺎﺕﺳﺠﻞﺍﻟﻤﻮﻇﻒﺍﻟﺬﻱ:4ﻣﺜﺎﻝ
+ﺑﺎﺳﺘﺨﺪﺍﻡ(ﺍﻟﻤﺮﺗﺐ-ﺭﻗﻢﺍﻟﻤﻮﻇﻒ)ﻳﺤﺘﻮﻱﻋﻠﻰﺍﻟﺤﻘﻮﻝ
+ﺣﻴﺚﺃﻥﺍﻟﺒﻴﺎﻧﺎﺕﻣﺪﺧﻠﺔﻣﻦﺍﻟﻤﺴﺘﺨﺪﻡ،ﺩﺍﻟﺔ.
+ # include<iostream.h>
+# include<iostream.h>
+ # include<conio.h>
+# include<conio.h>
+ struct emp {
+struct emp {
+ int id;
+int id;
+ int s ; } e;
+int s ; } e;
+ void  show( struct emp e1)
+void show( struct emp e1)
+{ cout<<“ id=“<<e1.id<<“\t”;
+{ cout<<“ id=“<<e1.id<<“\t”;
+   cout<<“ s=”<< e1.s ; }
+cout<<“ s=”<< e1.s ; }
+ main ()
+main ()
+{ cout<<“ enter id”;
+{ cout<<“ enter id”;
+   cin>> e.id ;
+cin>> e.id ;
+   cout<<“ enter s” ;
+cout<<“ enter s” ;
+  cin>> e.s ;
+cin>> e.s ;
+ show ( e );
+show ( e );
+getch();}
+getch();}
+
+Output:
+enter id
+4555
+enter s
+8000
+id=4555
+s=8000
+
+[صفحة 14]
+ﻋﻠﻰ ﻳﺤﺘﻮﻱ ﺍﻟﺬﻱ ﺍﻟﻤﻮﻇﻔﻴﻦ ﺳﺠﻞ ﺑﻴﺎﻧﺎﺕ ﻳﻄﺒﻊ ﺑﺮﻧﺎﻣﺞ:3ﻣﺜﺎﻝ
+ﻣﺪﺧﻠﺔ ﺍﻟﺒﻴﺎﻧﺎﺕ ﺃﻥ ﺣﻴﺚ.ﺩﺍﻟﺔ ﺑﺎﺳﺘﺨﺪﺍﻡ (ﺍﻟﻤﺮﺗﺐ-ﺍﻟﻤﻮﻇﻒ ﺭﻗﻢ)ﺍﻟﺤﻘﻮﻝ
+3 ﺍﻟﻤﻮﻇﻔﻴﻦ ﻋﺪﺩ ﻭ ﺍﻟﻤﺴﺘﺨﺪﻡ ﻣﻦ
+ﺑﺮﻧﺎﻣﺞﻳﻄﺒﻊﺑﻴﺎﻧﺎﺕﺳﺠﻞﺍﻟﻤﻮﻇﻔﻴﻦﺍﻟﺬﻱﻳﺤﺘﻮﻱﻋﻠﻰ:3ﻣﺜﺎﻝ
+ﺣﻴﺚﺃﻥﺍﻟﺒﻴﺎﻧﺎﺕﻣﺪﺧﻠﺔ.ﺑﺎﺳﺘﺨﺪﺍﻡﺩﺍﻟﺔ(ﺍﻟﻤﺮﺗﺐ-ﺭﻗﻢﺍﻟﻤﻮﻇﻒ)ﺍﻟﺤﻘﻮﻝ
+3ﻣﻦﺍﻟﻤﺴﺘﺨﺪﻡﻭﻋﺪﺩﺍﻟﻤﻮﻇﻔﻴﻦ
+ # include< iostream.h>
+# include< iostream.h>
+ # include<conio.h>
+# include<conio.h>
+ struct emp {
+struct emp {
+ int id;
+int id;
+ int s ; } e [ 3 ] ;
+int s ; } e [ 3 ] ;
+ void pr (struct emp e [ ] )
+void pr (struct emp e [ ] )
+ { int for(a=1 ; a<=3 ; a++)
+{ int for(a=1 ; a<=3 ; a++)
+ { cout<<“ id=“<<e[ a].id<<“\t”;
+{ cout<<“ id=“<<e[ a].id<<“\t”;
+    cout<<“ s=”<< e [a].s<<endl ; } }
+cout<<“ s=”<< e [a].s<<endl ; } }
+ main ()
+main ()
+{ int a;
+{ int a;
+for( a=1 ; a<=3 ; a++)
+for( a=1 ; a<=3 ; a++)
+Output:
+emp 1
+4555
+8000
+emp 2
+293
+3000
+emp 3
+488
+5500
+id=4555
+s=8000
+id=293s=3000
+id=488s=5500
+
+[صفحة 15]
+Home work no(3)
+Home work no(3)
+
+
+
+
+
+ ﺑﺮﻧﺎﻣﺞ ﺍﻛﺘﺐ ﺍﻟﻤﺤﺎﺿﺮﺓ ﻫﺬﺓ ﻓﻲ ﺩﺭﺳﺖ ﺑﻤﺎ ﻣﺴﺘﻌﻴﻨﺎ
+ ؟ ﺑﻄﺒﺎﻋﺔ ﻳﻘﻮﻡ  ﺕ ﺍﻟﺴﺠﻼ ﻣﻔﻬﻮﻡ ﻳﺴﺘﺨﺪﻡ
+ﻣﺴﺘﻌﻴﻨﺎﺑﻤﺎﺩﺭﺳﺖﻓﻲﻫﺬﺓﺍﻟﻤﺤﺎﺿﺮﺓﺍﻛﺘﺐﺑﺮﻧﺎﻣﺞ
+ﻳﻘﻮﻡﺑﻄﺒﺎﻋﺔ ؟ ﻳﺴﺘﺨﺪﻡﻣﻔﻬﻮﻡﺍﻟﺴﺠﻼﺕ
+ ﻣﻠﻒ ﺷﻜﻞ ﻓﻲ ﺍﻟﻤﺤﺎﺿﺮﺍﺕ ﻧﻬﺎﻳﺔ ﻣﻊ ﺍﻟﻮﺍﺟﺒﺎﺕ ﻛﻞ ﻠﻢُﺴُﺗ
+ :ﻲ ﺗ ﺍﻻ  ﻳﺤﻮﻱ pdf
+ﻠﻢﻛﻞﺍﻟﻮﺍﺟﺒﺎﺕﻣﻊﻧﻬﺎﻳﺔﺍﻟﻤﺤﺎﺿﺮﺍﺕﻓﻲﺷﻜﻞﻣﻠﻒُﺴُﺗ
+:ﻲ ﻳﺤﻮﻱﺍﻻﺗpdf
+ .ﻣﻨﻔﺼﻠﺔ ﺻﻔﺤﺔ ﻓﻲ ﻳﻜﻮﻥ ﻣﺤﺎﺿﺮﺓ ﻭﺍﺟﺐ ﻛﻞ.ﻛﻞﻭﺍﺟﺐﻣﺤﺎﺿﺮﺓﻳﻜﻮﻥﻓﻲﺻﻔﺤﺔﻣﻨﻔﺼﻠﺔ
+ . ﺭﺑﺎﻋﻲ ﺍﻟﻄﺎﻟﺐ ﺍﺳﻢ.ﺍﺳﻢﺍﻟﻄﺎﻟﺐﺭﺑﺎﻋﻲ
+ .ﻜﺘﺮﻭﻧﻲ ﻟ ﺍﻻ ﺍﻟﺒﺮﻳﺪ.ﻜﺘﺮﻭﻧﻲ ﺍﻟﺒﺮﻳﺪﺍﻻﻟ
+
+[صفحة 16]
+e End
+e End
+
+
+
+e End
+e End
+ﺍﻟﻨﻬﺎﻳﺔ ﺍﻟﻨﻬﺎﻳﺔ
