@@ -3,5 +3,13 @@ main = "src/index.js"
 compatibility_date = "2026-12-21"
 workers_dev = true
 
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["ChatPoller"]
+
+[[migrations]]
+tag = "v2"
+deleted_classes = ["ChatPoller"]
+
 [vars]
 ADMIN_CHAT_ID = "6892621798"
