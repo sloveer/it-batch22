@@ -869,6 +869,7 @@ function cacheChatMessages(){
       delivery:message.delivery==='sending'?'failed':message.delivery
     }));
     localStorage.setItem(`chat_cache:${CHAT_STATE.studentId}`,JSON.stringify(cache));
+    localStorage.setItem(`chat_offset:${CHAT_STATE.studentId}`,String(CHAT_STATE.offset||0));
   }catch(error){console.warn('تعذر حفظ نسخة الدردشة محلياً:',error);}
 }
 
@@ -885,7 +886,7 @@ function chatDateInfo(timestamp){
 
 function chatMediaUrl(message){
   if(!message.file_telegram_id||!CHAT_STATE)return '';
-  return chatApiUrl(`/api/media/${encodeURIComponent(message.file_telegram_id)}?student_id=${encodeURIComponent(CHAT_STATE.studentId)}`);
+  return chatApiUrl(`/api/media?file_id=${encodeURIComponent(message.file_telegram_id)}`);
 }
 
 function createChatMessageElement(message){
@@ -941,7 +942,7 @@ function createChatMessageElement(message){
   else if(message.delivery==='failed')delivery.textContent='!';
   else delivery.textContent=side==='admin'?'✓✓':'✓';
   time.appendChild(delivery);bubble.appendChild(time);
-  if(message.delivery==='failed'){
+  if(message.delivery==='failed'&&!message.file_type){
     const retry=document.createElement('button');retry.type='button';retry.className='chat-retry';retry.textContent='إعادة المحاولة';
     retry.addEventListener('click',()=>retryChatMessage(message.id));bubble.appendChild(retry);
   }
@@ -1026,7 +1027,7 @@ async function loadChat(studentId){
   stopChatPolling();
   const student=STUDENTS[studentId];
   if(!student)return;
-  CHAT_STATE={studentId,messages:[],lastSeq:0,initialRender:true};
+  CHAT_STATE={studentId,messages:[],offset:0,initialRender:true};
   document.getElementById('chatBackButton').onclick=()=>{location.hash=`#/student/${encodeURIComponent(studentId)}`;};
   const composer=document.getElementById('chatCompose');
   if(!CONFIG.WORKER_URL.trim()){
@@ -1047,8 +1048,9 @@ async function loadChat(studentId){
     if(Array.isArray(cached)){
       CHAT_STATE.messages=cached.filter(item=>item&&typeof item.id==='string'&&
         (item.sender==='user'||item.sender==='admin')).slice(-100);
-      CHAT_STATE.messages.forEach(message=>{const id=Number(message.id);if(Number.isFinite(id))CHAT_STATE.lastSeq=Math.max(CHAT_STATE.lastSeq,id);});
     }
+    const storedOffset=Number(localStorage.getItem(`chat_offset:${studentId}`)||0);
+    if(Number.isSafeInteger(storedOffset)&&storedOffset>=0)CHAT_STATE.offset=storedOffset;
   }catch(error){console.warn('تعذر قراءة نسخة الدردشة المحلية:',error);}
   renderChatMessages();
   await pollChat(true);
@@ -1060,17 +1062,24 @@ async function pollChat(initial=false){
   const studentId=CHAT_STATE.studentId;
   CHAT_POLL_BUSY=true;
   try{
-    const url=`${chatApiUrl('/api/poll')}?student_id=${encodeURIComponent(studentId)}&after=${encodeURIComponent(CHAT_STATE.lastSeq)}`;
+    const url=`${chatApiUrl('/api/poll')}?student_id=${encodeURIComponent(studentId)}&offset=${encodeURIComponent(CHAT_STATE.offset)}`;
     const response=await fetch(url,{cache:'no-store'});
     if(!response.ok)throw new Error(`HTTP ${response.status}`);
     const data=await response.json();
-    if(!data.ok||!Array.isArray(data.messages))throw new Error('استجابة الدردشة غير صالحة');
+    if(!data.ok||!Array.isArray(data.messages)||!Number.isSafeInteger(data.next_offset))throw new Error('استجابة الدردشة غير صالحة');
     if(!CHAT_STATE||CHAT_STATE.studentId!==studentId)return;
     let changed=false;
-    for(const message of data.messages)changed=addChatMessage(message)||changed;
-    const numericIds=CHAT_STATE.messages.map(message=>Number(message.id)).filter(Number.isFinite);
-    CHAT_STATE.lastSeq=Math.max(CHAT_STATE.lastSeq,...numericIds,Number(data.last_seq)||0);
-    if(changed){cacheChatMessages();renderChatMessages(true);}
+    for(const message of data.messages){
+      changed=addChatMessage({
+        ...message,
+        id:String(message.message_id),
+        file_telegram_id:message.file_telegram_id||'',
+        delivery:'received'
+      })||changed;
+    }
+    CHAT_STATE.offset=data.next_offset;
+    cacheChatMessages();
+    if(changed)renderChatMessages(true);
     setChatPresence(true);
   }catch(error){
     if(CHAT_STATE?.studentId===studentId){
@@ -1088,12 +1097,12 @@ function startChatPolling(){
 
 function retryChatMessage(messageId){
   const message=CHAT_STATE?.messages.find(item=>String(item.id)===String(messageId));
-  const retry=message&&CHAT_RETRY.get(String(message.id));
-  if(retry)retry();
-  else setChatStatus('تعذرت إعادة الإرسال بعد تحديث الصفحة. أرسل الرسالة من جديد.',true);
+  if(message&&!message.file_type){
+    sendChatPayload({...message,delivery:'sending'},null);
+  }else{
+    setChatStatus('تعذرت إعادة إرسال الملف بعد تحديث الصفحة. اختر الملف وأرسله مجدداً.',true);
+  }
 }
-
-const CHAT_RETRY=new Map();
 
 async function sendChatPayload(message,formData){
   if(!CHAT_STATE)return;
@@ -1113,10 +1122,16 @@ async function sendChatPayload(message,formData){
       data=await response.json().catch(()=>({}));
       if(!response.ok||!data.ok)throw new Error(data.error||`HTTP ${response.status}`);
     }
-    const saved=data.message||{...message,id:String(data.id),delivery:'sent'};
-    reconcilePendingMessage(localId,{...message,...saved,id:String(data.id),delivery:'sent'});
-    CHAT_RETRY.delete(localId);
-    const seq=Number(data.id);if(Number.isFinite(seq))CHAT_STATE.lastSeq=Math.max(CHAT_STATE.lastSeq,seq);
+    const saved={
+      ...message,
+      id:String(data.message_id),
+      delivery:'sent',
+      file_type:data.file_type||message.file_type||'',
+      file_telegram_id:data.file_id||message.file_telegram_id||'',
+      file_name:data.file_name||message.file_name||'',
+      file_size:Number(data.file_size)||message.file_size||0
+    };
+    reconcilePendingMessage(localId,saved);
     cacheChatMessages();renderChatMessages();setChatStatus('تم إرسال الرسالة ✓');
     pollChat();
   }catch(error){
@@ -1150,7 +1165,6 @@ function sendChatText(text){
   if(!studentId||!text.trim())return;
   const id=`local-${Date.now()}-${Math.random().toString(36).slice(2,8)}`;
   const message={id,sender:'user',text:text.trim(),file_type:'',file_name:'',ts:new Date().toISOString(),delivery:'sending'};
-  CHAT_RETRY.set(id,()=>sendChatPayload({...message,delivery:'sending'},null));
   sendChatPayload(message,null);
 }
 
@@ -1164,7 +1178,6 @@ function sendChatFile(file,caption=''){
   const formData=new FormData();
   formData.append('file',file,file.name);formData.append('student_id',CHAT_STATE.studentId);
   formData.append('student_name',STUDENTS[CHAT_STATE.studentId]?.full_name||'طالب');formData.append('caption',caption.trim());
-  CHAT_RETRY.set(id,()=>sendChatPayload({...message,delivery:'sending'},formData));
   sendChatPayload(message,formData);
 }
 

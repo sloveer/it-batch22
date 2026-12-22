@@ -3,16 +3,5 @@ main = "src/index.js"
 compatibility_date = "2026-12-21"
 workers_dev = true
 
-[[kv_namespaces]]
-binding = "CHAT_KV"
-id = "d3c2013dd6f5408a8f77b9fdb7dd8bdb"
-
-[[durable_objects.bindings]]
-name = "CHAT_POLLERS"
-class_name = "ChatPoller"
-
-[[migrations]]
-tag = "v1"
-new_sqlite_classes = ["ChatPoller"]
 [vars]
 ADMIN_CHAT_ID = "6892621798"
