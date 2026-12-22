@@ -35,6 +35,8 @@ body{font-family:'Tajawal','Segoe UI',Tahoma,sans-serif;background:var(--bg);col
 .searchButton:active{box-shadow:none;transform:translateY(0)}
 .searchInput{border:none;background:none;outline:none;color:#fff;font-size:14.5px;padding:21px 54px 21px 22px;width:100%;font-family:inherit}
 .searchInput::placeholder{color:#94a3b8;font-size:13.5px}
+.student-search-filters{display:flex;justify-content:space-between;align-items:center;gap:.5rem;margin:-.55rem 0 1rem;color:var(--muted);font-size:.76rem}
+.student-gender-filter{background:var(--card-2);color:var(--text);border:1px solid var(--border);border-radius:8px;padding:.35rem .55rem;font:inherit}
 
 .search-dropdown{position:absolute;top:calc(100% + 6px);right:0;left:0;background:var(--card);border:1px solid var(--border);border-radius:16px;max-height:300px;overflow-y:auto;display:none;z-index:100;box-shadow:0 10px 30px rgba(0,0,0,.5)}
 .search-dropdown.show{display:block}
@@ -134,9 +136,18 @@ body{font-family:'Tajawal','Segoe UI',Tahoma,sans-serif;background:var(--bg);col
 .courses-top-bar .back-btn{position:static;padding:.42rem .9rem}
 .courses-title{text-align:center;font-size:1.18rem;font-weight:900;color:var(--accent-2);margin-bottom:1rem}
 .courses-hint{text-align:center;font-size:.8rem;color:var(--muted);margin:-.5rem 0 1rem}
-.course-card{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:.95rem;margin-bottom:.9rem}
-.course-header{display:flex;justify-content:space-between;align-items:center;margin-bottom:.65rem;flex-wrap:wrap;gap:.4rem}
+.course-card{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:0;margin-bottom:.65rem;overflow:hidden}
+.course-header{display:flex;justify-content:flex-start;align-items:center;margin:0;padding:.9rem .95rem;flex-wrap:wrap;gap:.5rem;cursor:pointer;list-style:none}
+.course-header::-webkit-details-marker{display:none}
+.course-header::after{content:'⌄';font-size:1.15rem;color:var(--muted);margin-right:auto;transition:transform .2s}
+.course-card[open]>.course-header{border-bottom:1px solid var(--border)}
+.course-card[open]>.course-header::after{transform:rotate(180deg)}
+.course-header h3{flex:1}
+.course-content{padding:.75rem .95rem .95rem}
 .course-header h3{color:var(--accent-2);font-size:.93rem}
+.course-file-count{font-size:.67rem;color:var(--muted);white-space:nowrap}
+.course-download-all{display:inline-block;margin-bottom:.75rem}
+.download-status{min-height:1.2em;margin:.4rem 0;color:var(--muted);font-size:.78rem;text-align:center}
 .sem-badge{font-size:.65rem;background:var(--accent);color:#fff;padding:.14rem .5rem;border-radius:10px;font-weight:700}
 .makeup-badge{font-size:.62rem;background:rgba(239,68,68,.2);color:#fca5a5;padding:.14rem .5rem;border-radius:10px;margin-right:.35rem}
 .course-files{list-style:none}
@@ -146,6 +157,7 @@ body{font-family:'Tajawal','Segoe UI',Tahoma,sans-serif;background:var(--bg);col
 .file-size{font-size:.66rem;color:var(--muted);display:block;margin-top:2px}
 .dl-mini{background:var(--accent);color:#fff;text-decoration:none;padding:.3rem .7rem;border-radius:6px;font-size:.73rem;font-weight:700;white-space:nowrap}
 .dl-mini:hover{background:var(--accent-2)}
+button.dl-mini{border:0;cursor:pointer;font-family:inherit}
 .course-empty{color:var(--muted);font-size:.78rem;font-style:italic;padding:.25rem 0}
 
 .file-group{margin-bottom:.85rem}
@@ -161,6 +173,73 @@ body{font-family:'Tajawal','Segoe UI',Tahoma,sans-serif;background:var(--bg);col
 .filter-bottom label:has(input:checked){border-color:var(--accent-2);background:rgba(6,182,212,.1)}
 
 .empty-state{text-align:center;padding:2.5rem 1rem;color:var(--muted);font-size:.9rem}
+
+/* ===== STUDENT CHAT ===== */
+.chat-view.active{position:fixed;inset:0;z-index:1000;display:flex;flex-direction:column;background:#191a1a}
+.chat-bg{--color:rgba(114,114,114,0.3);background-color:#191a1a;background-image:linear-gradient(0deg,transparent 24%,var(--color) 25%,var(--color) 26%,transparent 27%,transparent 74%,var(--color) 75%,var(--color) 76%,transparent 77%,transparent),linear-gradient(90deg,transparent 24%,var(--color) 25%,var(--color) 26%,transparent 27%,transparent 74%,var(--color) 75%,var(--color) 76%,transparent 77%,transparent);background-size:55px 55px;min-height:100vh}
+.chat-header{position:relative;z-index:2;display:flex;align-items:center;gap:.8rem;padding:.65rem max(.8rem,env(safe-area-inset-right)) .65rem max(.8rem,env(safe-area-inset-left));background:rgba(10,14,26,.96);border-bottom:1px solid var(--border);box-shadow:0 3px 14px rgba(0,0,0,.3)}
+.chat-back{position:static;flex:0 0 auto;background:transparent;border-color:var(--border);font-size:1rem}
+.chat-brand-avatar{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;flex:0 0 auto;background:linear-gradient(135deg,var(--accent-2),var(--accent));color:white;font-size:1rem;font-weight:900;box-shadow:0 0 16px rgba(6,182,212,.35)}
+.chat-brand{min-width:0;flex:1}
+.chat-brand h1{font-size:1.04rem;line-height:1.25;color:#fff;text-shadow:0 0 12px rgba(6,182,212,.8);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.chat-presence{font-size:.7rem;color:#34d399;margin-top:.16rem}
+.chat-presence.offline{color:var(--warn)}
+.chat-messages{position:relative;z-index:1;flex:1;min-height:0;overflow-y:auto;overscroll-behavior:contain;padding:1rem .7rem 1.25rem;scroll-behavior:smooth}
+.chat-empty{max-width:330px;margin:18vh auto 0;padding:1.2rem;background:rgba(26,35,56,.9);border:1px solid var(--border);border-radius:18px;text-align:center;color:#cbd5e1;line-height:1.7}
+.chat-date{display:table;margin:1rem auto .8rem;padding:.28rem .7rem;border-radius:16px;background:rgba(30,41,59,.9);color:#cbd5e1;font-size:.7rem}
+.chat-message{display:flex;align-items:flex-end;gap:.42rem;margin:.5rem 0;animation:chatSlideIn .22s ease-out both}
+.chat-message.user{justify-content:flex-start}
+.chat-message.admin{justify-content:flex-end}
+@keyframes chatSlideIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
+.chat-msg-avatar{width:27px;height:27px;flex:0 0 auto;border-radius:50%;display:grid;place-items:center;background:linear-gradient(135deg,var(--accent-2),var(--accent));color:#fff;font-size:.62rem;font-weight:900}
+.chat-message.admin .chat-msg-avatar{background:#334155}
+.chat-bubble{max-width:min(82%,540px);padding:.62rem .78rem .38rem;border-radius:16px 16px 4px 16px;background:linear-gradient(135deg,#3b82f6,#06b6d4);color:#fff;box-shadow:0 3px 12px rgba(0,0,0,.2);overflow-wrap:anywhere;white-space:pre-wrap;line-height:1.55;font-size:.9rem}
+.chat-message.admin .chat-bubble{border-radius:16px 16px 16px 4px;background:#1e293b;border:1px solid #334155;color:#e2e8f0}
+.chat-bubble-text{white-space:pre-wrap;overflow-wrap:anywhere}
+.chat-sender-label{display:block;margin-bottom:.16rem;color:rgba(255,255,255,.78);font-size:.66rem;font-weight:700}
+.chat-message.admin .chat-sender-label{color:#67e8f9}
+.chat-attachment{display:block;max-width:min(240px,100%);max-height:300px;border-radius:10px;margin:.2rem 0 .4rem;object-fit:contain}
+.chat-attachment-image{cursor:zoom-in}
+.chat-attachment video{width:100%}
+.chat-file-card{display:flex;align-items:center;gap:.6rem;min-width:190px;padding:.65rem;background:rgba(15,23,42,.35);border:1px solid rgba(255,255,255,.2);border-radius:10px}
+.chat-file-icon{font-size:1.5rem}
+.chat-file-details{min-width:0;flex:1}
+.chat-file-name{display:block;overflow-wrap:anywhere;font-size:.78rem}
+.chat-file-size{display:block;margin-top:.15rem;font-size:.65rem;opacity:.75}
+.chat-file-download{display:inline-block;margin-top:.2rem;color:#fff;font-size:.72rem;text-decoration:underline}
+.chat-time{display:flex;justify-content:flex-end;align-items:center;gap:.28rem;margin-top:.24rem;color:rgba(255,255,255,.67);font-size:.63rem}
+.chat-message.admin .chat-time{color:#94a3b8}
+.chat-delivery{letter-spacing:-.15em;color:#dbeafe}
+.chat-retry{margin-top:.3rem;border:0;border-radius:7px;padding:.2rem .48rem;background:#ef4444;color:#fff;font:inherit;font-size:.68rem;cursor:pointer}
+.chat-typing{display:none;align-items:center;gap:.28rem;width:max-content;margin:.2rem .3rem .6rem;padding:.55rem .8rem;background:#1e293b;border:1px solid #334155;border-radius:15px;color:#cbd5e1}
+.chat-typing.show{display:flex}
+.chat-typing i{width:6px;height:6px;border-radius:50%;background:#94a3b8;animation:chatTyping 1s infinite ease-in-out}
+.chat-typing i:nth-child(2){animation-delay:.15s}.chat-typing i:nth-child(3){animation-delay:.3s}
+@keyframes chatTyping{0%,60%,100%{transform:translateY(0);opacity:.55}30%{transform:translateY(-4px);opacity:1}}
+.chat-new-messages{display:none;position:absolute;z-index:4;bottom:94px;left:50%;transform:translateX(-50%);border:1px solid var(--accent-2);border-radius:20px;padding:.45rem .85rem;background:#0f172a;color:#fff;font:inherit;font-size:.75rem;box-shadow:0 4px 16px rgba(0,0,0,.4);cursor:pointer}
+.chat-new-messages.show{display:block}
+.chat-compose{position:relative;z-index:2;display:flex;align-items:flex-end;gap:.45rem;padding:.6rem .65rem max(.65rem,env(safe-area-inset-bottom));background:rgba(10,14,26,.97);border-top:1px solid var(--border)}
+.chat-compose[hidden]{display:none}
+.chat-compose textarea{min-height:42px;max-height:140px;flex:1;resize:none;overflow-y:auto;border:1px solid #334155;border-radius:18px;background:#1e293b;color:#fff;padding:.62rem .85rem;font:inherit;font-size:.9rem;line-height:1.35;outline:none}
+.chat-compose textarea:focus{border-color:var(--accent-2)}
+.chat-compose textarea::placeholder{color:#94a3b8}
+.chat-icon-button{width:42px;height:42px;flex:0 0 auto;display:grid;place-items:center;border:0;border-radius:50%;background:#243050;color:#dbeafe;cursor:pointer}
+.chat-icon-button:hover{background:#334155}
+.chat-send-button{background:linear-gradient(135deg,var(--accent),var(--accent-2));color:#fff}
+.chat-send-button:disabled{opacity:.55;cursor:wait}
+.chat-char-count{position:absolute;bottom:.1rem;left:4.15rem;color:#94a3b8;font-size:.58rem}
+.chat-send-status{position:absolute;top:-1.55rem;right:.8rem;max-width:85%;color:#cbd5e1;font-size:.68rem}
+.chat-send-status.error{color:#fca5a5}
+.chat-disabled{margin:auto;max-width:380px;padding:1.3rem;text-align:center;background:rgba(26,35,56,.95);border:1px solid var(--border);border-radius:18px;line-height:1.7}
+.chat-disabled p{color:#cbd5e1;margin-bottom:.9rem}
+.chat-modal{position:fixed;inset:0;z-index:1100;display:none;align-items:center;justify-content:center;padding:1rem;background:rgba(0,0,0,.9)}
+.chat-modal.show{display:flex}
+.chat-modal img{max-width:95vw;max-height:90vh;object-fit:contain;border-radius:12px}
+.chat-modal-close{position:absolute;top:1rem;left:1rem;width:42px;height:42px;border:0;border-radius:50%;background:#1e293b;color:#fff;font-size:1.5rem;cursor:pointer}
+.profile-quick-actions{display:grid;grid-template-columns:1fr 1fr;gap:.65rem;margin-top:1rem}
+.profile-action{display:flex;align-items:center;justify-content:center;gap:.5rem;padding:.78rem .6rem;border:1px solid rgba(255,255,255,.14);border-radius:28px;background:linear-gradient(135deg,var(--card),var(--card-2));color:#fff;text-decoration:none;font-size:.88rem;font-weight:700;transition:transform .18s,box-shadow .18s}
+.profile-action:hover{transform:translateY(-2px);box-shadow:0 0 18px rgba(6,182,212,.25)}
+.profile-action svg{width:19px;height:19px;fill:currentColor}
 
 /* Celebration */
 .celebration-overlay{position:fixed;inset:0;background:rgba(10,14,26,.96);z-index:9999;display:flex;flex-direction:column;align-items:center;justify-content:center;animation:celebrationIn .45s ease;padding:1rem}
@@ -285,6 +364,15 @@ body{font-family:'Tajawal','Segoe UI',Tahoma,sans-serif;background:var(--bg);col
       </button>
       <div class="search-dropdown" id="searchDropdown"></div>
     </div>
+    <div class="student-search-filters">
+      <label for="genderFilter">تصفية البحث:</label>
+      <select class="student-gender-filter" id="genderFilter" aria-label="تصفية الطلاب حسب الجنس">
+        <option value="all">الكل</option>
+        <option value="female">الطالبات</option>
+        <option value="male">الطلاب</option>
+      </select>
+      <span>ترتيب أبجدي</span>
+    </div>
     <p class="search-tagline">عليك بي نفسك يا زعيم 😂</p>
 
     <div class="loader" id="loader">
@@ -329,6 +417,7 @@ body{font-family:'Tajawal','Segoe UI',Tahoma,sans-serif;background:var(--bg);col
     <div class="stats-grid" id="statsGrid"></div>
     <div id="semestersArea"></div>
     <div id="failedArea"></div>
+    <div id="profileQuickActions" class="profile-quick-actions"></div>
   </div>
 </div>
 
@@ -337,7 +426,7 @@ body{font-family:'Tajawal','Segoe UI',Tahoma,sans-serif;background:var(--bg);col
 <div id="view-exams" class="view">
   <div class="courses-wrap">
     <div class="courses-top-bar">
-      <button class="back-btn" onclick="location.hash='#/'">→ رجوع</button>
+      <button class="back-btn" onclick="returnToProfileFromExams()">→ رجوع للبروفايل</button>
     </div>
     <h1 class="courses-title">🎯 جلسات الامتحان</h1>
     <div id="examsArea"></div>
@@ -348,7 +437,7 @@ body{font-family:'Tajawal','Segoe UI',Tahoma,sans-serif;background:var(--bg);col
 <div id="view-courses" class="view">
   <div class="courses-wrap">
     <div class="courses-top-bar">
-      <button class="back-btn" onclick="location.hash='#/'">→ رجوع</button>
+      <button class="back-btn" onclick="returnFromCourses()">→ رجوع</button>
     </div>
     <h1 class="courses-title">📚 كل المواد والملفات</h1>
     <p class="courses-hint">اكتب اسمك أو رقمك الجامعي فوق لعرض موادك، أو تصفّح الكل بالأسفل</p>
@@ -363,13 +452,56 @@ body{font-family:'Tajawal','Segoe UI',Tahoma,sans-serif;background:var(--bg);col
       <div class="search-dropdown" id="searchDropdown2"></div>
     </div>
 
+    <div class="student-search-filters">
+      <label for="genderFilter2">تصفية البحث:</label>
+      <select class="student-gender-filter" id="genderFilter2" aria-label="تصفية الطلاب حسب الجنس">
+        <option value="all">الكل</option>
+        <option value="female">الطالبات</option>
+        <option value="male">الطلاب</option>
+      </select>
+      <span>ترتيب أبجدي</span>
+    </div>
     <div id="coursesArea"></div>
+    <p class="download-status" id="downloadStatus" aria-live="polite"></p>
+    <p class="courses-hint">التنزيل الجماعي يرسل الملفات منفردة لتقليل استهلاك الذاكرة؛ لا يتوفر إنشاء ZIP آمن من المتصفح لهذا الحجم من الملفات.</p>
 
     <div class="filter-bottom">
       <label><input type="radio" name="filter" value="all" checked><span>جميع المواد</span></label>
       <label><input type="radio" name="filter" value="makeup"><span>مواد الملحق</span></label>
+      <button class="dl-mini" id="downloadMakeupFiles" type="button">⬇ تحميل ملفات مواد الملحق</button>
     </div>
   </div>
+</div>
+
+<!-- ==================== CHAT ==================== -->
+<div id="view-chat" class="view chat-view chat-bg" aria-label="دردشة الطالب">
+  <header class="chat-header">
+    <button class="back-btn chat-back" id="chatBackButton" type="button" aria-label="العودة للبروفايل">←</button>
+    <div class="chat-brand-avatar" aria-hidden="true">M</div>
+    <div class="chat-brand">
+      <h1>Megalomania iT</h1>
+      <div class="chat-presence" id="chatPresence">متصل الآن 🟢</div>
+    </div>
+  </header>
+  <main class="chat-messages" id="chatMessages" aria-live="polite">
+    <div class="chat-empty">ابدأ محادثتك — اسأل عن أي شيء يخص الدراسة أو الموقع 💬</div>
+  </main>
+  <button class="chat-new-messages" id="chatNewMessages" type="button">⬇ رسائل جديدة</button>
+  <div class="chat-typing" id="chatTyping" aria-label="جاري كتابة رد"><i></i><i></i><i></i></div>
+  <form class="chat-compose" id="chatCompose">
+    <div class="chat-send-status" id="chatSendStatus" role="status"></div>
+    <input id="chatFileInput" type="file" hidden accept="image/*,video/*,audio/*,.pdf,.doc,.docx,.zip">
+    <button class="chat-icon-button" id="chatAttachButton" type="button" aria-label="إرفاق ملف">📎</button>
+    <textarea id="chatTextInput" maxlength="4096" rows="1" placeholder="اكتب رسالتك..." aria-label="نص الرسالة"></textarea>
+    <span class="chat-char-count" id="chatCharCount">0/4096</span>
+    <button class="chat-icon-button chat-send-button" id="chatSendButton" type="submit" aria-label="إرسال">
+      <svg viewBox="0 0 24 24" width="21" height="21" aria-hidden="true"><path fill="currentColor" d="M2.01 21 23 12 2.01 3 2 10l15 2-15 2z"/></svg>
+    </button>
+  </form>
+</div>
+<div class="chat-modal" id="chatImageModal" role="dialog" aria-modal="true" aria-label="معاينة الصورة">
+  <button class="chat-modal-close" id="chatModalClose" type="button" aria-label="إغلاق">×</button>
+  <img id="chatModalImage" alt="صورة مرفقة">
 </div>
 
 <div id="printRoot" class="print-root" aria-hidden="true"></div>
@@ -378,14 +510,29 @@ body{font-family:'Tajawal','Segoe UI',Tahoma,sans-serif;background:var(--bg);col
 let COURSES={},STUDENTS={},RESULTS=[],FILES={},EXAMS={};
 let MAKEUP_COURSES=new Set();
 let ACTIVE_EXAM=null,EXAM_TIMER=null;
+let CHAT_STATE=null,CHAT_POLL_TIMER=null,CHAT_POLL_BUSY=false;
 
+const CONFIG={WORKER_URL:''};
 const IMG={
   cover:{male:'https://i.postimg.cc/sXz6r0BY/1797624537520.jpg',female:'https://i.postimg.cc/4Ny8scdm/1797624558122.jpg'},
   avatar:{male:'https://i.postimg.cc/4Nx0yMWw/1797624446465.jpg',female:'https://i.postimg.cc/mZ8dvjTF/1797624512049.jpg'}
 };
 const FAIL_GRADES=['F','F*','**F','غ'];
 const CARRY_GRADES=['CRO','ل ي','ل ي ر'];
-const GENDER_OVERRIDE={'31009648':true};
+const GENDER_OVERRIDE={
+  '31009648':true,
+  '22-11674735':true,
+  '22-11679876':true,
+  '22-11594076':true,
+  '22-11383898':true,
+  '11440803':false,
+  '31004725':false,
+  '22-11498174':false,
+  '22-32005171':false,
+  '22-11035851':false,
+  '22-11403839':false,
+  '22-31009477':false
+};
 
 const TYPE_LABELS={
   pdf:{icon:'📄',label:'مستندات PDF'},
@@ -399,7 +546,7 @@ const TYPE_LABELS={
 };
 const TYPE_ORDER=['pdf','ppt','doc','zip','audio','video','image','other'];
 
-const FEMALE_NAMES=['أمنية','امنية','أريج','اريج','زينب','شهد','هبة','جميلة','حسنة','ليندا','سوداد','سوسن','أسما','أسماء','اسراء','إسراء','تقيان','ريحانة','مودة','هيام','مريم','عائشة','فاطمة','سكينة','منى','فائزة','آمال','امال','لمياء','نور','نورة','سلمى','حنان','وفاء','سناء','هناء','نجاة','حياة','فاتن','هند','مها','رنا','رغد','أسيل','أماني','إيمان','ايمان','خلود','سعاد','سميرة','سمر','عبير','عزة','غادة','فريدة','كوثر','لبنى','ليلى','ماجدة','نادية','نوال','هدى','وداد','يسرى','آية','اية','بشرى','بثينة','تحرير','تغريد','تهاني','ثريا','حفيظة','خديجة','خولة','دلال','رشا','رقية','زهرة','ساهرة','سالي','سهام','شادية','شيماء','صابرين','صفاء','ضحى','عزيزة','عفاف','علياء','غالية','فايزة','فدوى','فردوس','فوزية','لطيفة','مروة','مسعودة','منال','مني','نجلاء','ندى','نسرين','نهى','هالة','هدية','هنادي','وفية','يارا','ريان','ريانة','أنفال','انفال','أميرة','اميرة'];
+const FEMALE_NAMES=['أمنية','امنية','أريج','اريج','زينب','شهد','هبة','جميلة','حسنة','ليندا','سوداد','سوسن','أسما','أسماء','اسراء','إسراء','تقيان','ريحانة','مودة','هيام','مريم','عائشة','فاطمة','سكينة','منى','فائزة','آمال','امال','لمياء','نور','نورة','سلمى','حنان','وفاء','سناء','هناء','نجاة','حياة','فاتن','هند','مها','رنا','رغد','أسيل','أماني','إيمان','ايمان','خلود','سعاد','سميرة','سمر','عبير','عزة','غادة','فريدة','كوثر','لبنى','ليلى','ماجدة','نادية','نوال','هدى','وداد','يسرى','آية','اية','بشرى','بثينة','تحرير','تغريد','تهاني','ثريا','حفيظة','خديجة','خولة','دلال','رشا','رقية','زهرة','ساهرة','سالي','سهام','شادية','شيماء','صابرين','صفاء','ضحى','عزيزة','عفاف','علياء','غالية','فايزة','فدوى','فردوس','فوزية','لطيفة','مروة','مسعودة','منال','مني','نجلاء','ندى','نسرين','نهى','هالة','هدية','هنادي','وفية','يارا','ريانة','أنفال','انفال','أميرة','اميرة'];
 
 function isFemale(name,studentId=''){
   if(Object.prototype.hasOwnProperty.call(GENDER_OVERRIDE,studentId))return GENDER_OVERRIDE[studentId];
@@ -450,10 +597,21 @@ async function loadData(){
 
 function router(){
   const hash=location.hash||'#/';
+  const coursesMatch=hash.match(/^#\/courses(?:\/([^/?#]+))?$/);
+  const chatMatch=hash.match(/^#\/chat\/([^/?#]+)$/);
+  if(!chatMatch){stopChatPolling();CHAT_STATE=null;}
   document.querySelectorAll('.view').forEach(v=>v.classList.remove('active'));
-  if(hash==='#/courses'){
+  if(coursesMatch){
     document.getElementById('view-courses').classList.add('active');
     renderCourses('all');
+  }else if(chatMatch){
+    const studentId=decodeURIComponent(chatMatch[1]);
+    if(STUDENTS[studentId]){
+      document.getElementById('view-chat').classList.add('active');
+      loadChat(studentId);
+    }else{
+      location.hash='#/';
+    }
   }else if(hash.startsWith('#/student/')){
     document.getElementById('view-profile').classList.add('active');
     renderProfile(decodeURIComponent(hash.replace('#/student/','')));
@@ -464,17 +622,411 @@ function router(){
     document.getElementById('view-landing').classList.add('active');
   }
   window.scrollTo(0,0);
+  if(coursesMatch){
+    setTimeout(()=>{
+      const searchInput=document.getElementById('searchInput2');
+      searchInput?.scrollIntoView({behavior:'smooth',block:'center'});
+      searchInput?.focus({preventScroll:true});
+    },0);
+  }
 }
 window.addEventListener('hashchange',router);
 
+function returnToProfileFromExams(){
+  const match=location.hash.match(/^#\/exams\/(.+)$/);
+  location.hash=match?`#/student/${match[1]}`:'#/';
+}
+
+function returnFromCourses(){
+  const match=location.hash.match(/^#\/courses\/([^/?#]+)$/);
+  const studentId=match?decodeURIComponent(match[1]):'';
+  location.hash=studentId&&STUDENTS[studentId]?`#/student/${encodeURIComponent(studentId)}`:'#/';
+}
+
+function openStudentChat(studentId){
+  if(STUDENTS[studentId])location.hash=`#/chat/${encodeURIComponent(studentId)}`;
+}
+
+function chatApiUrl(path){
+  return `${CONFIG.WORKER_URL.replace(/\/+$/,'')}${path}`;
+}
+
+function stopChatPolling(){
+  if(CHAT_POLL_TIMER){clearInterval(CHAT_POLL_TIMER);CHAT_POLL_TIMER=null;}
+  CHAT_POLL_BUSY=false;
+}
+
+function cacheChatMessages(){
+  if(!CHAT_STATE)return;
+  try{
+    const cache=CHAT_STATE.messages.slice(-100).map(message=>({
+      id:String(message.id),sender:message.sender==='admin'?'admin':'user',
+      text:typeof message.text==='string'?message.text.slice(0,4096):'',
+      file_type:message.file_type||'',file_telegram_id:message.file_telegram_id||'',
+      file_name:message.file_name||'',file_size:Number(message.file_size)||0,
+      ts:message.ts||new Date().toISOString(),
+      delivery:message.delivery==='sending'?'failed':message.delivery
+    }));
+    localStorage.setItem(`chat_cache:${CHAT_STATE.studentId}`,JSON.stringify(cache));
+  }catch(error){console.warn('تعذر حفظ نسخة الدردشة محلياً:',error);}
+}
+
+function chatDateInfo(timestamp){
+  const date=new Date(timestamp);
+  if(Number.isNaN(date.getTime()))return {key:'unknown',label:''};
+  const day=new Date(date.getFullYear(),date.getMonth(),date.getDate()).getTime();
+  const today=new Date();
+  const todayStart=new Date(today.getFullYear(),today.getMonth(),today.getDate()).getTime();
+  const difference=Math.round((todayStart-day)/86400000);
+  const label=difference===0?'اليوم':difference===1?'أمس':date.toLocaleDateString('ar',{day:'numeric',month:'long',year:'numeric'});
+  return {key:`${date.getFullYear()}-${date.getMonth()}-${date.getDate()}`,label};
+}
+
+function chatMediaUrl(message){
+  if(!message.file_telegram_id||!CHAT_STATE)return '';
+  return chatApiUrl(`/api/media/${encodeURIComponent(message.file_telegram_id)}?student_id=${encodeURIComponent(CHAT_STATE.studentId)}`);
+}
+
+function createChatMessageElement(message){
+  const side=message.sender==='admin'?'admin':'user';
+  const row=document.createElement('article');
+  row.className=`chat-message ${side}`;
+  row.dataset.messageId=String(message.id);
+  const avatar=document.createElement('div');
+  avatar.className='chat-msg-avatar';
+  const studentName=STUDENTS[CHAT_STATE.studentId]?.full_name||'الطالب';
+  avatar.textContent=side==='admin'?'M':(studentName.trim().charAt(0)||'ط');
+  avatar.title=side==='admin'?'Megalomania iT':studentName;
+  avatar.setAttribute('aria-label',side==='admin'?'Megalomania iT':studentName);
+  const bubble=document.createElement('div');
+  bubble.className='chat-bubble';
+  const sender=document.createElement('span');sender.className='chat-sender-label';
+  sender.textContent=side==='admin'?'Megalomania iT':studentName;bubble.appendChild(sender);
+  const mediaUrl=chatMediaUrl(message);
+  if(message.file_type&&mediaUrl){
+    if(message.file_type==='photo'||message.file_type==='image'){
+      const image=document.createElement('img');
+      image.className='chat-attachment chat-attachment-image';
+      image.src=mediaUrl;image.alt=message.file_name||'صورة مرفقة';
+      image.dataset.fullImage=mediaUrl;
+      image.loading='lazy';
+      bubble.appendChild(image);
+    }else if(message.file_type==='video'){
+      const video=document.createElement('video');
+      video.className='chat-attachment';video.controls=true;video.preload='metadata';video.src=mediaUrl;
+      bubble.appendChild(video);
+    }else if(message.file_type==='audio'||message.file_type==='voice'){
+      const audio=document.createElement('audio');
+      audio.className='chat-attachment';audio.controls=true;audio.preload='metadata';audio.src=mediaUrl;
+      bubble.appendChild(audio);
+    }else{
+      const card=document.createElement('div');card.className='chat-file-card';
+      const icon=document.createElement('span');icon.className='chat-file-icon';icon.textContent='📎';
+      const details=document.createElement('div');details.className='chat-file-details';
+      const name=document.createElement('span');name.className='chat-file-name';name.textContent=message.file_name||'ملف مرفق';
+      const size=document.createElement('span');size.className='chat-file-size';size.textContent=message.file_size?formatSize(message.file_size):'';
+      const download=document.createElement('a');download.className='chat-file-download';download.href=mediaUrl;download.target='_blank';download.rel='noopener';download.download=message.file_name||'attachment';download.textContent='تحميل';
+      details.append(name,size,download);card.append(icon,details);bubble.appendChild(card);
+    }
+  }
+  if(message.text){
+    const text=document.createElement('div');text.className='chat-bubble-text';text.textContent=message.text;bubble.appendChild(text);
+  }
+  const time=document.createElement('div');time.className='chat-time';
+  const date=new Date(message.ts||Date.now());
+  time.textContent=Number.isNaN(date.getTime())?'':date.toLocaleTimeString('ar',{hour:'2-digit',minute:'2-digit'});
+  const delivery=document.createElement('span');delivery.className='chat-delivery';
+  if(message.delivery==='sending')delivery.textContent='⏳';
+  else if(message.delivery==='failed')delivery.textContent='!';
+  else delivery.textContent=side==='admin'?'✓✓':'✓';
+  time.appendChild(delivery);bubble.appendChild(time);
+  if(message.delivery==='failed'){
+    const retry=document.createElement('button');retry.type='button';retry.className='chat-retry';retry.textContent='إعادة المحاولة';
+    retry.addEventListener('click',()=>retryChatMessage(message.id));bubble.appendChild(retry);
+  }
+  if(side==='user')row.append(avatar,bubble);else row.append(bubble,avatar);
+  return row;
+}
+
+function renderChatMessages(animateLast=false){
+  const container=document.getElementById('chatMessages');
+  if(!container||!CHAT_STATE)return;
+  const wasNearBottom=container.scrollHeight-container.scrollTop-container.clientHeight<130;
+  const previousTop=container.scrollTop;
+  container.replaceChildren();
+  if(!CHAT_STATE.messages.length){
+    const empty=document.createElement('div');empty.className='chat-empty';
+    empty.textContent='ابدأ محادثتك — اسأل عن أي شيء يخص الدراسة أو الموقع 💬';
+    container.appendChild(empty);
+  }else{
+    let previousDate='';
+    CHAT_STATE.messages.forEach((message,index)=>{
+      const dateInfo=chatDateInfo(message.ts);
+      if(dateInfo.key!==previousDate){
+        previousDate=dateInfo.key;
+        if(dateInfo.label){const separator=document.createElement('div');separator.className='chat-date';separator.textContent=dateInfo.label;container.appendChild(separator);}
+      }
+      const node=createChatMessageElement(message);
+      if(animateLast&&index===CHAT_STATE.messages.length-1)node.style.animation='chatSlideIn .22s ease-out both';
+      container.appendChild(node);
+    });
+  }
+  if(wasNearBottom||CHAT_STATE.initialRender){
+    container.scrollTop=container.scrollHeight;
+    document.getElementById('chatNewMessages').classList.remove('show');
+  }else{
+    container.scrollTop=previousTop;
+    document.getElementById('chatNewMessages').classList.add('show');
+  }
+  CHAT_STATE.initialRender=false;
+  const waiting=CHAT_STATE.messages.some(message=>message.sender==='user'&&message.delivery!=='failed')&&
+    (!CHAT_STATE.messages.length||CHAT_STATE.messages[CHAT_STATE.messages.length-1].sender==='user');
+  document.getElementById('chatTyping').classList.toggle('show',waiting);
+}
+
+function addChatMessage(message){
+  if(!CHAT_STATE)return false;
+  const normalized={...message,id:String(message.id),text:typeof message.text==='string'?message.text.slice(0,4096):''};
+  const existing=CHAT_STATE.messages.findIndex(item=>String(item.id)===normalized.id);
+  if(existing>=0){
+    const updated={...CHAT_STATE.messages[existing],...normalized};
+    const changed=updated.delivery!==CHAT_STATE.messages[existing].delivery;
+    CHAT_STATE.messages[existing]=updated;
+    return changed;
+  }
+  if(normalized.sender==='user'){
+    const pending=CHAT_STATE.messages.findIndex(item=>String(item.id).startsWith('local-')&&
+      item.delivery==='sending'&&item.text===normalized.text&&item.file_name===normalized.file_name);
+    if(pending>=0){CHAT_STATE.messages[pending]={...CHAT_STATE.messages[pending],...normalized,delivery:'sent'};return true;}
+  }
+  CHAT_STATE.messages.push(normalized);
+  return true;
+}
+
+function reconcilePendingMessage(localId,serverMessage){
+  if(!CHAT_STATE)return false;
+  const index=CHAT_STATE.messages.findIndex(message=>String(message.id)===String(localId));
+  if(index<0)return addChatMessage(serverMessage);
+  CHAT_STATE.messages[index]={...CHAT_STATE.messages[index],...serverMessage,id:String(serverMessage.id),delivery:'sent'};
+  return true;
+}
+
+function setChatStatus(text,isError=false){
+  const status=document.getElementById('chatSendStatus');
+  status.textContent=text;status.classList.toggle('error',isError);
+}
+
+function setChatPresence(online,message='متصل الآن 🟢'){
+  const presence=document.getElementById('chatPresence');
+  presence.textContent=message;presence.classList.toggle('offline',!online);
+}
+
+async function loadChat(studentId){
+  stopChatPolling();
+  const student=STUDENTS[studentId];
+  if(!student)return;
+  CHAT_STATE={studentId,messages:[],lastSeq:0,initialRender:true};
+  document.getElementById('chatBackButton').onclick=()=>{location.hash=`#/student/${encodeURIComponent(studentId)}`;};
+  const composer=document.getElementById('chatCompose');
+  if(!CONFIG.WORKER_URL.trim()){
+    composer.hidden=true;
+    document.getElementById('chatTyping').classList.remove('show');
+    const container=document.getElementById('chatMessages');
+    container.replaceChildren();
+    const disabled=document.createElement('div');disabled.className='chat-disabled';
+    const text=document.createElement('p');text.textContent='الدردشة غير مفعّلة حالياً. سيتم تفعيلها بعد نشر خدمة الدردشة.';
+    const link=document.createElement('a');link.className='courses-link';link.href='#/courses';link.textContent='تصفح المواد';
+    disabled.append(text,link);container.appendChild(disabled);
+    setChatPresence(false,'الدردشة غير مفعّلة حالياً');
+    return;
+  }
+  composer.hidden=false;setChatPresence(true);
+  try{
+    const cached=JSON.parse(localStorage.getItem(`chat_cache:${studentId}`)||'[]');
+    if(Array.isArray(cached)){
+      CHAT_STATE.messages=cached.filter(item=>item&&typeof item.id==='string'&&
+        (item.sender==='user'||item.sender==='admin')).slice(-100);
+      CHAT_STATE.messages.forEach(message=>{const id=Number(message.id);if(Number.isFinite(id))CHAT_STATE.lastSeq=Math.max(CHAT_STATE.lastSeq,id);});
+    }
+  }catch(error){console.warn('تعذر قراءة نسخة الدردشة المحلية:',error);}
+  renderChatMessages();
+  await pollChat(true);
+  if(CHAT_STATE?.studentId===studentId&&location.hash.startsWith('#/chat/'))startChatPolling();
+}
+
+async function pollChat(initial=false){
+  if(!CHAT_STATE||!location.hash.startsWith('#/chat/')||!CONFIG.WORKER_URL.trim()||document.hidden||CHAT_POLL_BUSY)return;
+  const studentId=CHAT_STATE.studentId;
+  CHAT_POLL_BUSY=true;
+  try{
+    const url=`${chatApiUrl('/api/poll')}?student_id=${encodeURIComponent(studentId)}&after=${encodeURIComponent(CHAT_STATE.lastSeq)}`;
+    const response=await fetch(url,{cache:'no-store'});
+    if(!response.ok)throw new Error(`HTTP ${response.status}`);
+    const data=await response.json();
+    if(!data.ok||!Array.isArray(data.messages))throw new Error('استجابة الدردشة غير صالحة');
+    if(!CHAT_STATE||CHAT_STATE.studentId!==studentId)return;
+    let changed=false;
+    for(const message of data.messages)changed=addChatMessage(message)||changed;
+    const numericIds=CHAT_STATE.messages.map(message=>Number(message.id)).filter(Number.isFinite);
+    CHAT_STATE.lastSeq=Math.max(CHAT_STATE.lastSeq,...numericIds,Number(data.last_seq)||0);
+    if(changed){cacheChatMessages();renderChatMessages(true);}
+    setChatPresence(true);
+  }catch(error){
+    if(CHAT_STATE?.studentId===studentId){
+      setChatPresence(false,'تعذر الاتصال — جارٍ إعادة المحاولة');
+      if(initial)setChatStatus('تعذر الاتصال بخدمة الدردشة. تحقق من اتصال الشبكة.',true);
+    }
+  }finally{CHAT_POLL_BUSY=false;}
+}
+
+function startChatPolling(){
+  if(CHAT_POLL_TIMER){clearInterval(CHAT_POLL_TIMER);CHAT_POLL_TIMER=null;}
+  if(!CHAT_STATE||!location.hash.startsWith('#/chat/')||!CONFIG.WORKER_URL.trim()||document.hidden)return;
+  CHAT_POLL_TIMER=setInterval(()=>pollChat(),2500);
+}
+
+function retryChatMessage(messageId){
+  const message=CHAT_STATE?.messages.find(item=>String(item.id)===String(messageId));
+  const retry=message&&CHAT_RETRY.get(String(message.id));
+  if(retry)retry();
+  else setChatStatus('تعذرت إعادة الإرسال بعد تحديث الصفحة. أرسل الرسالة من جديد.',true);
+}
+
+const CHAT_RETRY=new Map();
+
+async function sendChatPayload(message,formData){
+  if(!CHAT_STATE)return;
+  const localId=String(message.id);
+  message.delivery='sending';addChatMessage(message);renderChatMessages();cacheChatMessages();
+  const sendButton=document.getElementById('chatSendButton');
+  sendButton.disabled=true;
+  setChatStatus(formData?'جاري رفع الملف...':'جاري الإرسال...');
+  try{
+    let data;
+    if(formData){
+      data=await uploadChatFile(formData);
+    }else{
+      const response=await fetch(chatApiUrl('/api/send'),{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({
+        student_id:CHAT_STATE.studentId,student_name:STUDENTS[CHAT_STATE.studentId]?.full_name||'طالب',text:message.text
+      })});
+      data=await response.json().catch(()=>({}));
+      if(!response.ok||!data.ok)throw new Error(data.error||`HTTP ${response.status}`);
+    }
+    const saved=data.message||{...message,id:String(data.id),delivery:'sent'};
+    reconcilePendingMessage(localId,{...message,...saved,id:String(data.id),delivery:'sent'});
+    CHAT_RETRY.delete(localId);
+    const seq=Number(data.id);if(Number.isFinite(seq))CHAT_STATE.lastSeq=Math.max(CHAT_STATE.lastSeq,seq);
+    cacheChatMessages();renderChatMessages();setChatStatus('تم إرسال الرسالة ✓');
+    pollChat();
+  }catch(error){
+    const pending=CHAT_STATE?.messages.find(item=>String(item.id)===localId);
+    if(pending)pending.delivery='failed';
+    cacheChatMessages();renderChatMessages();
+    setChatStatus(error.message||'تعذر الإرسال. حاول مرة أخرى.',true);
+  }finally{sendButton.disabled=false;}
+}
+
+function uploadChatFile(formData){
+  return new Promise((resolve,reject)=>{
+    const request=new XMLHttpRequest();
+    request.open('POST',chatApiUrl('/api/send_file'));
+    request.upload.addEventListener('progress',event=>{
+      if(event.lengthComputable)setChatStatus(`جاري رفع الملف... ${Math.round(event.loaded/event.total*100)}%`);
+    });
+    request.addEventListener('load',()=>{
+      let data={};
+      try{data=JSON.parse(request.responseText);}catch(error){reject(new Error('استجابة رفع الملف غير صالحة.'));return;}
+      if(request.status>=200&&request.status<300&&data.ok)resolve(data);
+      else reject(new Error(data.error||`HTTP ${request.status}`));
+    });
+    request.addEventListener('error',()=>reject(new Error('فشل الاتصال أثناء رفع الملف.')));
+    request.send(formData);
+  });
+}
+
+function sendChatText(text){
+  const studentId=CHAT_STATE?.studentId;
+  if(!studentId||!text.trim())return;
+  const id=`local-${Date.now()}-${Math.random().toString(36).slice(2,8)}`;
+  const message={id,sender:'user',text:text.trim(),file_type:'',file_name:'',ts:new Date().toISOString(),delivery:'sending'};
+  CHAT_RETRY.set(id,()=>sendChatPayload({...message,delivery:'sending'},null));
+  sendChatPayload(message,null);
+}
+
+function sendChatFile(file,caption=''){
+  if(!CHAT_STATE||!file)return;
+  if(file.size>10*1024*1024){setChatStatus('الحد الأقصى لحجم الملف 10 ميغابايت.',true);return;}
+  const mime=file.type||'';
+  const fileType=mime.startsWith('image/')?'photo':mime.startsWith('video/')?'video':mime.startsWith('audio/')?'audio':'document';
+  const id=`local-${Date.now()}-${Math.random().toString(36).slice(2,8)}`;
+  const message={id,sender:'user',text:caption.trim(),file_type:fileType,file_name:file.name,file_size:file.size,ts:new Date().toISOString(),delivery:'sending'};
+  const formData=new FormData();
+  formData.append('file',file,file.name);formData.append('student_id',CHAT_STATE.studentId);
+  formData.append('student_name',STUDENTS[CHAT_STATE.studentId]?.full_name||'طالب');formData.append('caption',caption.trim());
+  CHAT_RETRY.set(id,()=>sendChatPayload({...message,delivery:'sending'},formData));
+  sendChatPayload(message,formData);
+}
+
+function setupChatUI(){
+  const input=document.getElementById('chatTextInput');
+  const fileInput=document.getElementById('chatFileInput');
+  input.addEventListener('input',()=>{
+    input.style.height='auto';input.style.height=`${Math.min(input.scrollHeight,140)}px`;
+    document.getElementById('chatCharCount').textContent=`${input.value.length}/4096`;
+  });
+  input.addEventListener('keydown',event=>{
+    if(event.key==='Enter'&&!event.shiftKey){event.preventDefault();document.getElementById('chatCompose').requestSubmit();}
+  });
+  document.getElementById('chatCompose').addEventListener('submit',event=>{
+    event.preventDefault();
+    const text=input.value;
+    if(!text.trim())return;
+    input.value='';input.style.height='42px';document.getElementById('chatCharCount').textContent='0/4096';
+    sendChatText(text);
+  });
+  document.getElementById('chatAttachButton').addEventListener('click',()=>fileInput.click());
+  fileInput.addEventListener('change',()=>{
+    const file=fileInput.files?.[0];
+    if(file){
+      const caption=input.value.trim();
+      if(caption.length>800){setChatStatus('وصف الملف لا يتجاوز 800 حرف. أرسل النص الطويل كرسالة منفصلة.',true);fileInput.value='';return;}
+      input.value='';input.style.height='42px';document.getElementById('chatCharCount').textContent='0/4096';sendChatFile(file,caption);
+    }
+    fileInput.value='';
+  });
+  document.getElementById('chatMessages').addEventListener('click',event=>{
+    const image=event.target.closest('.chat-attachment-image');
+    if(image){const modal=document.getElementById('chatImageModal');document.getElementById('chatModalImage').src=image.dataset.fullImage;modal.classList.add('show');}
+  });
+  const closeModal=()=>{document.getElementById('chatImageModal').classList.remove('show');document.getElementById('chatModalImage').removeAttribute('src');};
+  document.getElementById('chatModalClose').addEventListener('click',closeModal);
+  document.getElementById('chatImageModal').addEventListener('click',event=>{if(event.target.id==='chatImageModal')closeModal();});
+  document.getElementById('chatNewMessages').addEventListener('click',()=>{
+    const list=document.getElementById('chatMessages');list.scrollTo({top:list.scrollHeight,behavior:'smooth'});
+    document.getElementById('chatNewMessages').classList.remove('show');
+  });
+  document.addEventListener('visibilitychange',()=>{
+    if(document.hidden)stopChatPolling();
+    else if(location.hash.startsWith('#/chat/')){pollChat();startChatPolling();}
+  });
+}
+
+function getStudentSearchResults(query,gender){
+  const norm=query.replace(/\s+/g,'').toLowerCase();
+  return Object.entries(STUDENTS).filter(([id,student])=>{
+    const matches=id.replace(/\s+/g,'').includes(norm)||
+      student.full_name.replace(/\s+/g,'').toLowerCase().includes(norm);
+    const female=isFemale(student.full_name,id);
+    return matches&&(gender==='all'||(gender==='female'&&female)||(gender==='male'&&!female));
+  }).sort((a,b)=>a[1].full_name.localeCompare(b[1].full_name,'ar')||a[0].localeCompare(b[0]));
+}
+
 function attachSearch(inputEl,dropdownEl){
+  const genderFilter=inputEl.closest('.searchBox')?.nextElementSibling?.querySelector('.student-gender-filter');
   inputEl.addEventListener('input',e=>{
     const q=e.target.value.trim();
     if(!q){dropdownEl.classList.remove('show');return;}
-    const norm=q.replace(/\s+/g,'').toLowerCase();
-    const results=Object.entries(STUDENTS).filter(([id,s])=>{
-      return id.replace(/\s+/g,'').includes(norm)||s.full_name.replace(/\s+/g,'').toLowerCase().includes(norm);
-    }).slice(0,10);
+    const results=getStudentSearchResults(q,genderFilter?.value||'all').slice(0,10);
     if(!results.length){
       dropdownEl.innerHTML='<div class="dropdown-empty">لا توجد نتائج مطابقة</div>';
     }else{
@@ -494,21 +1046,26 @@ function attachSearch(inputEl,dropdownEl){
     }
     dropdownEl.classList.add('show');
   });
+  const submitSearch=()=>{
+    const q=inputEl.value.trim();
+    if(!q)return;
+    const first=getStudentSearchResults(q,genderFilter?.value||'all')[0];
+    if(first){
+      dropdownEl.classList.remove('show');
+      inputEl.value='';
+      showLoaderAndGo(first[0]);
+    }
+  };
   inputEl.addEventListener('keydown',e=>{
     if(e.key==='Enter'){
-      const q=e.target.value.trim();
-      if(!q)return;
-      const norm=q.replace(/\s+/g,'').toLowerCase();
-      const first=Object.entries(STUDENTS).find(([id,s])=>
-        id.replace(/\s+/g,'').includes(norm)||s.full_name.replace(/\s+/g,'').toLowerCase().includes(norm)
-      );
-      if(first){
-        dropdownEl.classList.remove('show');
-        inputEl.value='';
-        showLoaderAndGo(first[0]);
-      }
+      e.preventDefault();
+      submitSearch();
     }
   });
+  genderFilter?.addEventListener('change',()=>{
+    if(inputEl.value.trim())inputEl.dispatchEvent(new Event('input'));
+  });
+  inputEl.closest('.searchBox')?.querySelector('.searchButton')?.addEventListener('click',submitSearch);
 }
 
 function showLoaderAndGo(id){
@@ -661,7 +1218,7 @@ function renderProfile(studentId){
         }
       }
       if(remaining>0){
-        fHtml+=`<a href="#/courses" class="dl-mini" style="background:#475569">و ${remaining} ملف</a>`;
+        fHtml+=`<a href="#/courses/${encodeURIComponent(studentId)}" class="dl-mini" style="background:#475569">و ${remaining} ملف</a>`;
       }else if(!toShow.length){
         fHtml+='<span class="no-files">لا توجد ملفات</span>';
       }
@@ -674,6 +1231,16 @@ function renderProfile(studentId){
     document.getElementById('failedArea').innerHTML='';
   }
 
+  const profileId=encodeURIComponent(studentId);
+  document.getElementById('profileQuickActions').innerHTML=`
+    <a class="profile-action" href="#/">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 2 11h2v10h6v-6h4v6h6V11h2L12 3z"/></svg>
+      <span>الرئيسية</span>
+    </a>
+    <a class="profile-action" href="#/chat/${profileId}">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 2H4a2 2 0 0 0-2 2v18l4-4h14a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2zm-3 10H7v-2h10zm0-4H7V6h10z"/></svg>
+      <span>الدردشة</span>
+    </a>`;
   showCelebration(studentId,student.full_name);
 }
 
@@ -1027,24 +1594,35 @@ function downloadFile(url,title){
   document.body.removeChild(a);
 }
 
+function downloadFiles(files,label){
+  if(!files.length)return;
+  const totalSize=files.reduce((sum,file)=>sum+(Number(file.size)||0),0);
+  if(!confirm(`${label}\nعدد الملفات: ${files.length} • الحجم الإجمالي: ${formatSize(totalSize)}\nسيبدأ التنزيل ملفاً بعد ملف، وقد يطلب المتصفح السماح بالتنزيل المتعدد.`))return;
+  const status=document.getElementById('downloadStatus');
+  files.forEach(file=>downloadFile(encodeURI(file.path),file.name||file.rel));
+  if(status)status.textContent=`أُرسلت ${files.length} طلبات تنزيل إلى المتصفح.`;
+}
+
 function renderCourses(filter){
   const area=document.getElementById('coursesArea');
   let html='';
-  const sorted=Object.entries(COURSES).sort((a,b)=>a[1].semester-b[1].semester);
+  const sorted=Object.entries(COURSES).sort((a,b)=>a[1].semester-b[1].semester||a[1].name.localeCompare(b[1].name,'ar'));
 
   for(const [cid,course] of sorted){
     const isMakeup=MAKEUP_COURSES.has(cid);
     if(filter==='makeup'&&!isMakeup)continue;
     const files=FILES[cid]||[];
-    html+=`<div class="course-card">
-      <div class="course-header">
-        <h3>${course.name}${isMakeup?' <span class="makeup-badge">ملحق/رسوب</span>':''}</h3>
+    html+=`<details class="course-card">
+      <summary class="course-header">
+        <h3>${escapeHTML(course.name)}${isMakeup?' <span class="makeup-badge">ملحق/رسوب</span>':''}</h3>
+        <span class="course-file-count">${files.length} ملف</span>
         <span class="sem-badge">فصل ${course.semester}</span>
-      </div>`;
+      </summary><div class="course-content">`;
 
     if(!files.length){
       html+='<div class="course-empty">لا توجد ملفات لهذه المادة حالياً</div>';
     }else{
+      html+=`<button class="dl-mini course-download-all" type="button" data-download-course="${cid}">⬇ تحميل كل ملفات المادة (${files.length})</button>`;
       const groups={};
       for(const f of files)(groups[f.type]=groups[f.type]||[]).push(f);
       const orderedTypes=TYPE_ORDER.filter(t=>groups[t]);
@@ -1072,9 +1650,15 @@ function renderCourses(filter){
         html+='</ul></div>';
       }
     }
-    html+='</div>';
+    html+='</div></details>';
   }
   area.innerHTML=html||'<p class="empty-state">لا توجد مواد لعرضها.</p>';
+  area.querySelectorAll('[data-download-course]').forEach(button=>{
+    button.addEventListener('click',()=>{
+      const courseId=button.dataset.downloadCourse;
+      downloadFiles(FILES[courseId]||[],`تنزيل ملفات مادة ${(COURSES[courseId]||{name:courseId}).name}`);
+    });
+  });
 }
 
 document.querySelectorAll('input[name="filter"]').forEach(radio=>{
@@ -1083,6 +1667,11 @@ document.querySelectorAll('input[name="filter"]').forEach(radio=>{
 
 window.addEventListener('DOMContentLoaded',async()=>{
   await loadData();
+  setupChatUI();
+  document.getElementById('downloadMakeupFiles')?.addEventListener('click',()=>{
+    const files=[...MAKEUP_COURSES].flatMap(courseId=>FILES[courseId]||[]);
+    downloadFiles(files,'تنزيل جميع ملفات مواد الملحق');
+  });
   attachSearch(document.getElementById('searchInput'),document.getElementById('searchDropdown'));
   attachSearch(document.getElementById('searchInput2'),document.getElementById('searchDropdown2'));
   router();
