@@ -173,13 +173,17 @@ button.dl-mini{border:0;cursor:pointer;font-family:inherit}
 .filter-bottom label:has(input:checked){border-color:var(--accent-2);background:rgba(6,182,212,.1)}
 
 .empty-state{text-align:center;padding:2.5rem 1rem;color:var(--muted);font-size:.9rem}
+.dhikr-ticker{max-width:640px;margin:1.2rem auto 0;padding:.9rem 1rem;border:1px solid rgba(6,182,212,.3);border-radius:14px;background:#0a0e1a;box-shadow:0 0 20px rgba(6,182,212,.35),inset 0 0 12px rgba(6,182,212,.12);color:#06b6d4;text-align:center;font-size:1.15rem;font-weight:900;text-shadow:0 0 10px rgba(6,182,212,.4);transition:opacity .35s ease}
+.dhikr-ticker.fade{opacity:0}
+.dhikr-ticker-label{display:block;min-height:1.6em}
+.dhikr-ticker.broadcast .dhikr-ticker-label::before{content:'📢 ';font-size:.9em}
 
 /* ===== STUDENT CHAT ===== */
 .chat-view.active{position:fixed;inset:0;z-index:1000;display:flex;flex-direction:column;background:#191a1a}
 .chat-bg{--color:rgba(114,114,114,0.3);background-color:#191a1a;background-image:linear-gradient(0deg,transparent 24%,var(--color) 25%,var(--color) 26%,transparent 27%,transparent 74%,var(--color) 75%,var(--color) 76%,transparent 77%,transparent),linear-gradient(90deg,transparent 24%,var(--color) 25%,var(--color) 26%,transparent 27%,transparent 74%,var(--color) 75%,var(--color) 76%,transparent 77%,transparent);background-size:55px 55px;min-height:100vh}
 .chat-header{position:relative;z-index:2;display:flex;align-items:center;gap:.8rem;padding:.65rem max(.8rem,env(safe-area-inset-right)) .65rem max(.8rem,env(safe-area-inset-left));background:rgba(10,14,26,.96);border-bottom:1px solid var(--border);box-shadow:0 3px 14px rgba(0,0,0,.3)}
 .chat-back{position:static;flex:0 0 auto;background:transparent;border-color:var(--border);font-size:1rem}
-.chat-brand-avatar{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;flex:0 0 auto;background:linear-gradient(135deg,var(--accent-2),var(--accent));color:white;font-size:1rem;font-weight:900;box-shadow:0 0 16px rgba(6,182,212,.35)}
+.chat-brand-avatar{width:44px;height:44px;border-radius:50%;display:block;flex:0 0 auto;object-fit:cover;background:linear-gradient(135deg,var(--accent-2),var(--accent));box-shadow:0 0 16px rgba(6,182,212,.35)}
 .chat-brand{min-width:0;flex:1}
 .chat-brand h1{font-size:1.04rem;line-height:1.25;color:#fff;text-shadow:0 0 12px rgba(6,182,212,.8);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .chat-presence{font-size:.7rem;color:#34d399;margin-top:.16rem}
@@ -236,6 +240,26 @@ button.dl-mini{border:0;cursor:pointer;font-family:inherit}
 .chat-modal.show{display:flex}
 .chat-modal img{max-width:95vw;max-height:90vh;object-fit:contain;border-radius:12px}
 .chat-modal-close{position:absolute;top:1rem;left:1rem;width:42px;height:42px;border:0;border-radius:50%;background:#1e293b;color:#fff;font-size:1.5rem;cursor:pointer}
+.file-preview-modal{position:fixed;inset:0;z-index:1200;display:flex;flex-direction:column;padding:clamp(.65rem,3vw,1.25rem);background:rgba(0,0,0,.88);backdrop-filter:blur(8px)}
+.file-preview-modal[hidden]{display:none}
+.file-preview-panel{display:flex;flex-direction:column;width:min(100%,900px);height:min(100%,850px);margin:auto;overflow:hidden;border:1px solid var(--border);border-radius:16px;background:var(--card);box-shadow:0 15px 55px rgba(0,0,0,.55)}
+.file-preview-header{display:flex;align-items:center;gap:.7rem;min-height:60px;padding:.65rem .8rem;border-bottom:1px solid var(--border)}
+.file-preview-title{flex:1;overflow-wrap:anywhere;font-size:.88rem;font-weight:700}
+.file-preview-size{flex:0 0 auto;color:var(--muted);font-size:.72rem}
+.file-preview-close{width:38px;height:38px;flex:0 0 auto;border:1px solid var(--border);border-radius:50%;background:var(--card-2);color:#fff;font-size:1.45rem;cursor:pointer}
+.file-preview-content{display:grid;place-items:center;min-height:0;flex:1;overflow:auto;padding:.75rem}
+.file-preview-content iframe{width:100%;height:100%;min-height:60vh;border:0;border-radius:8px;background:#fff}
+.file-preview-content img,.file-preview-content video{max-width:100%;max-height:100%;object-fit:contain}
+.file-preview-content audio{width:min(100%,520px)}
+.file-preview-content pre{align-self:stretch;width:100%;overflow:auto;direction:ltr;text-align:left;white-space:pre-wrap;overflow-wrap:anywhere;padding:1rem;border-radius:10px;background:#0a0e1a;color:#dbeafe;font: .82rem/1.65 ui-monospace,SFMono-Regular,Consolas,monospace}
+.file-preview-message{max-width:480px;padding:1.4rem;text-align:center;color:#cbd5e1;line-height:1.8}
+.session-files{margin-top:1rem;background:var(--card);border:1px solid var(--border);border-radius:14px;padding:.85rem;text-align:right}
+.session-files h3{margin-bottom:.55rem;color:var(--accent-2);font-size:.9rem}
+.session-file-row{display:flex;align-items:center;gap:.4rem;padding:.45rem;background:var(--card-2);border-radius:9px;margin-top:.35rem}
+.session-file-name{min-width:0;flex:1;overflow-wrap:anywhere;font-size:.76rem}
+.file-action-row{display:flex;gap:.3rem;flex-shrink:0;align-items:center}
+.file-preview-btn{border:1px solid rgba(6,182,212,.3);border-radius:7px;padding:.3rem .55rem;background:rgba(6,182,212,.1);color:#67e8f9;font:inherit;font-size:.7rem;font-weight:700;cursor:pointer;white-space:nowrap}
+.file-preview-btn:hover{background:rgba(6,182,212,.2)}
 .profile-quick-actions{display:grid;grid-template-columns:1fr 1fr;gap:.65rem;margin-top:1rem}
 .profile-action{display:flex;align-items:center;justify-content:center;gap:.5rem;padding:.78rem .6rem;border:1px solid rgba(255,255,255,.14);border-radius:28px;background:linear-gradient(135deg,var(--card),var(--card-2));color:#fff;text-decoration:none;font-size:.88rem;font-weight:700;transition:transform .18s,box-shadow .18s}
 .profile-action:hover{transform:translateY(-2px);box-shadow:0 0 18px rgba(6,182,212,.25)}
@@ -261,6 +285,12 @@ button.dl-mini{border:0;cursor:pointer;font-family:inherit}
   .profile-body{padding-top:60px}
   .student-name{font-size:1rem}
   .stat .value{font-size:1rem}
+}
+@media(max-width:600px){
+  .file-preview-modal{padding:0}
+  .file-preview-panel{width:100%;height:100%;max-height:100dvh;border:0;border-radius:0}
+  .file-preview-content iframe{min-height:0}
+  .file-preview-header{padding-top:max(.65rem,env(safe-area-inset-top))}
 }
 
 /* search tagline */
@@ -400,6 +430,9 @@ button.dl-mini{border:0;cursor:pointer;font-family:inherit}
       <p><strong>نصيحة:</strong> لا تحفظ الكود، افهم المنطق. جرّب، اخطئ، صلّح. البرمجة مهارة تُبنى بالممارسة، والسوق يحتاج من يمتلك أساساً قوياً وقدرة على التعلم الذاتي.</p>
       <a href="#/courses" class="courses-link">📚 تصفّح كل المواد والملفات</a>
     </article>
+    <div class="dhikr-ticker" id="dhikrTicker" aria-live="polite">
+      <span class="dhikr-ticker-label" id="dhikrTickerText">سبحان الله</span>
+    </div>
   </div>
 </div>
 
@@ -477,7 +510,7 @@ button.dl-mini{border:0;cursor:pointer;font-family:inherit}
 <div id="view-chat" class="view chat-view chat-bg" aria-label="دردشة الطالب">
   <header class="chat-header">
     <button class="back-btn chat-back" id="chatBackButton" type="button" aria-label="العودة للبروفايل">←</button>
-    <div class="chat-brand-avatar" aria-hidden="true">M</div>
+    <img class="chat-brand-avatar" src="https://i.postimg.cc/RCJQHfWn/43141fab53886e497688eddfa29f500e.jpg" alt="Megalomania iT">
     <div class="chat-brand">
       <h1>Megalomania iT</h1>
       <div class="chat-presence" id="chatPresence">متصل الآن 🟢</div>
@@ -503,16 +536,30 @@ button.dl-mini{border:0;cursor:pointer;font-family:inherit}
   <button class="chat-modal-close" id="chatModalClose" type="button" aria-label="إغلاق">×</button>
   <img id="chatModalImage" alt="صورة مرفقة">
 </div>
+<div class="file-preview-modal" id="filePreviewModal" role="dialog" aria-modal="true" aria-labelledby="filePreviewTitle" hidden>
+  <section class="file-preview-panel">
+    <header class="file-preview-header">
+      <h2 class="file-preview-title" id="filePreviewTitle"></h2>
+      <span class="file-preview-size" id="filePreviewSize"></span>
+      <button class="file-preview-close" id="filePreviewClose" type="button" aria-label="إغلاق">×</button>
+    </header>
+    <div class="file-preview-content" id="filePreviewContent"></div>
+  </section>
+</div>
 
 <div id="printRoot" class="print-root" aria-hidden="true"></div>
 
 <script>
+// ضع هنا رابط الـ Worker بعد النشر (مثال: https://xxxx.workers.dev)
+const CONFIG={WORKER_URL:''};
 let COURSES={},STUDENTS={},RESULTS=[],FILES={},EXAMS={};
 let MAKEUP_COURSES=new Set();
 let ACTIVE_EXAM=null,EXAM_TIMER=null;
 let CHAT_STATE=null,CHAT_POLL_TIMER=null,CHAT_POLL_BUSY=false;
+let TICKER_TIMER=null,TICKER_BROADCAST_TIMER=null,TICKER_INDEX=0,TICKER_BROADCAST=null,FILE_PREVIEW_REQUEST=0;
 
-const CONFIG={WORKER_URL:''};
+const DHIKR_MESSAGES=['سبحان الله','الحمد لله','الله أكبر','أستغفر الله العظيم','لا إله إلا الله','لا حول ولا قوة إلا بالله'];
+const TEXT_PREVIEW_EXTENSIONS=new Set(['txt','md','json','js','py','html','css']);
 const IMG={
   cover:{male:'https://i.postimg.cc/sXz6r0BY/1797624537520.jpg',female:'https://i.postimg.cc/4Ny8scdm/1797624558122.jpg'},
   avatar:{male:'https://i.postimg.cc/4Nx0yMWw/1797624446465.jpg',female:'https://i.postimg.cc/mZ8dvjTF/1797624512049.jpg'}
@@ -563,6 +610,151 @@ function formatSize(b){
   if(b<1024)return b+' B';
   if(b<1024*1024)return (b/1024).toFixed(1)+' KB';
   return (b/1024/1024).toFixed(1)+' MB';
+}
+
+function encodeFilePath(path){
+  return encodeURI(String(path||'')).replace(/#/g,'%23').replace(/\?/g,'%3F');
+}
+
+function getFileExtension(value){
+  const clean=String(value||'').split(/[?#]/,1)[0];
+  const match=clean.match(/\.([a-z0-9]+)$/i);
+  return match?match[1].toLowerCase():'';
+}
+
+function showFilePreview(path,name,size){
+  const modal=document.getElementById('filePreviewModal');
+  const content=document.getElementById('filePreviewContent');
+  const requestId=++FILE_PREVIEW_REQUEST;
+  const url=encodeFilePath(path);
+  const extension=getFileExtension(name)||getFileExtension(path);
+  document.getElementById('filePreviewTitle').textContent=name||'معاينة الملف';
+  document.getElementById('filePreviewSize').textContent=formatSize(Number(size)||0);
+  content.replaceChildren();
+  modal.hidden=false;
+  const message=document.createElement('p');
+  message.className='file-preview-message';
+  const addMedia=(tag,attributes={})=>{
+    const element=document.createElement(tag);
+    for(const [key,value] of Object.entries(attributes))element[key]=value;
+    element.src=url;
+    content.appendChild(element);
+    return element;
+  };
+  if(extension==='pdf'){
+    addMedia('iframe',{title:name||'معاينة PDF'});
+  }else if(['png','jpg','jpeg','gif','webp','svg','bmp','avif'].includes(extension)){
+    const image=addMedia('img',{alt:name||'معاينة صورة'});
+    image.loading='lazy';
+  }else if(['mp3','wav','ogg','m4a','aac','flac'].includes(extension)){
+    addMedia('audio',{controls:true,preload:'metadata'});
+  }else if(['mp4','webm','ogv','mov','m4v'].includes(extension)){
+    addMedia('video',{controls:true,preload:'metadata'});
+  }else if(TEXT_PREVIEW_EXTENSIONS.has(extension)){
+    message.textContent='جارٍ تحميل المعاينة...';
+    content.appendChild(message);
+    fetch(url,{cache:'no-store'}).then(async response=>{
+      if(!response.ok)throw new Error(`HTTP ${response.status}`);
+      let text='';
+      if(response.body?.getReader){
+        const reader=response.body.getReader();
+        const decoder=new TextDecoder();
+        let total=0;
+        while(total<512*1024){
+          const {done,value}=await reader.read();
+          if(done){text+=decoder.decode();break;}
+          const remaining=512*1024-total;
+          const chunk=value.subarray(0,remaining);
+          total+=chunk.byteLength;text+=decoder.decode(chunk,{stream:true});
+          if(chunk.byteLength<value.byteLength){await reader.cancel();text+='\n\n[تم اقتطاع المعاينة عند 512 كيلوبايت]';break;}
+        }
+        if(total>=512*1024){await reader.cancel();text+='\n\n[تم اقتطاع المعاينة عند 512 كيلوبايت]';}
+      }else{
+        text=(await response.text()).slice(0,512*1024);
+      }
+      if(modal.hidden||requestId!==FILE_PREVIEW_REQUEST)return;
+      const pre=document.createElement('pre');pre.textContent=text;content.replaceChildren(pre);
+    }).catch(()=>{
+      if(modal.hidden||requestId!==FILE_PREVIEW_REQUEST)return;
+      const error=document.createElement('p');error.className='file-preview-message';
+      error.textContent='تعذر تحميل محتوى الملف للمعاينة. حاول تنزيله.';
+      content.replaceChildren(error);
+    });
+  }else{
+    message.textContent='لا يمكن معاينة هذا النوع — حمّل الملف';
+    content.appendChild(message);
+  }
+}
+
+function closeFilePreview(){
+  const modal=document.getElementById('filePreviewModal');
+  FILE_PREVIEW_REQUEST++;
+  modal.hidden=true;
+  document.getElementById('filePreviewContent').replaceChildren();
+}
+
+function setupFilePreviewUI(){
+  document.getElementById('filePreviewClose').addEventListener('click',closeFilePreview);
+  document.getElementById('filePreviewModal').addEventListener('click',event=>{
+    if(event.target.id==='filePreviewModal')closeFilePreview();
+  });
+  document.addEventListener('click',event=>{
+    const button=event.target.closest('[data-preview-file]');
+    if(button)showFilePreview(button.dataset.previewFile,button.dataset.previewName,button.dataset.previewSize);
+  });
+  document.addEventListener('keydown',event=>{
+    if(event.key==='Escape'){
+      if(!document.getElementById('filePreviewModal').hidden)closeFilePreview();
+      const imageModal=document.getElementById('chatImageModal');
+      if(imageModal.classList.contains('show')){
+        imageModal.classList.remove('show');
+        document.getElementById('chatModalImage').removeAttribute('src');
+      }
+    }
+  });
+}
+
+function updateTickerText(text,broadcast=false){
+  const ticker=document.getElementById('dhikrTicker');
+  const label=document.getElementById('dhikrTickerText');
+  if(!ticker||!label)return;
+  ticker.classList.add('fade');
+  setTimeout(()=>{
+    label.textContent=text;
+    ticker.classList.toggle('broadcast',broadcast);
+    ticker.classList.remove('fade');
+  },350);
+}
+
+function getActiveBroadcast(){
+  if(TICKER_BROADCAST&&Number(TICKER_BROADCAST.expires_at)>Date.now())return TICKER_BROADCAST;
+  TICKER_BROADCAST=null;
+  return null;
+}
+
+async function refreshBroadcast(){
+  if(!CONFIG.WORKER_URL.trim())return;
+  try{
+    const response=await fetch(chatApiUrl('/api/broadcast'),{cache:'no-store'});
+    if(!response.ok)return;
+    const data=await response.json();
+    TICKER_BROADCAST=data.active&&Number(data.expires_at)>Date.now()?data:null;
+    const broadcast=getActiveBroadcast();
+    updateTickerText(broadcast?.text||DHIKR_MESSAGES[TICKER_INDEX],Boolean(broadcast));
+  }catch(error){console.warn('تعذر تحديث البث:',error);}
+}
+
+function setupTicker(){
+  if(TICKER_TIMER)clearInterval(TICKER_TIMER);
+  if(TICKER_BROADCAST_TIMER)clearInterval(TICKER_BROADCAST_TIMER);
+  TICKER_TIMER=setInterval(()=>{
+    const broadcast=getActiveBroadcast();
+    if(broadcast){updateTickerText(broadcast.text,true);return;}
+    TICKER_INDEX=(TICKER_INDEX+1)%DHIKR_MESSAGES.length;
+    updateTickerText(DHIKR_MESSAGES[TICKER_INDEX]);
+  },5000);
+  refreshBroadcast();
+  TICKER_BROADCAST_TIMER=setInterval(refreshBroadcast,30000);
 }
 
 function normalizeStatus(s){
@@ -1124,14 +1316,17 @@ function countMakeups(studentId){
 function showCelebration(studentId,fullName){
   const makeups=countMakeups(studentId);
   const firstName=(fullName||'').trim().split(/\s+/)[0]||'';
+  const female=isFemale(fullName,studentId);
   let emoji,text,cls;
   if(makeups===0){emoji='😍';text=`مبروك ${firstName}`;cls='celebrate-happy';}
   else if(makeups>=5){emoji='😪';text='ربّي يعينك';cls='celebrate-sad';}
-  else if(makeups>=3){emoji='☺️';text=`${firstName} أنت قوي، استمر`;cls='celebrate-encourage';}
+  else if(makeups>=3){emoji='☺️';text=female?`${firstName} أنتِ قوية، استمري`:`${firstName} أنت قوي، استمر`;cls='celebrate-encourage';}
   else{return;}
   const overlay=document.createElement('div');
   overlay.className=`celebration-overlay ${cls}`;
-  overlay.innerHTML=`<div class="celebration-emoji">${emoji}</div><div class="celebration-text">${text}</div>`;
+  const icon=document.createElement('div');icon.className='celebration-emoji';icon.textContent=emoji;
+  const label=document.createElement('div');label.className='celebration-text';label.textContent=text;
+  overlay.append(icon,label);
   document.body.appendChild(overlay);
   setTimeout(()=>overlay.classList.add('hide'),2400);
   setTimeout(()=>overlay.remove(),3100);
@@ -1151,7 +1346,7 @@ function renderProfile(studentId){
   document.getElementById('avatarImg').src=female?IMG.avatar.female:IMG.avatar.male;
   document.getElementById('studentName').textContent=student.full_name;
   document.getElementById('studentId').innerHTML=`رقم الطالب: <span class="ltr-id" dir="ltr">${studentId}</span>`;
-  document.getElementById('encourageText').textContent=female?'Proud of you, beautiful 💜':'You can do it, champion 💪';
+  document.getElementById('encourageText').textContent=female?'أنتِ قدّها، واصلي 💜':'أنت قدّها، واصل 💪';
 
   const normStatus=normalizeStatus(student.status);
   const statusClass=
@@ -1210,11 +1405,15 @@ function renderProfile(studentId){
         <div class="failed-actions">`;
       if(toShow.length){
         for(const f of toShow){
-          fHtml+=`<button class="Btn" data-url="${encodeURI(f.path)}" data-title="${f.name}" onclick="downloadFile(this.dataset.url,this.dataset.title)">
+          const fileUrl=escapeHTML(encodeFilePath(f.path));
+          const fileName=escapeHTML(f.name||f.rel||'ملف');
+          fHtml+=`<div class="file-action-row">
+          <button type="button" class="file-preview-btn" data-preview-file="${escapeHTML(f.path||'')}" data-preview-name="${fileName}" data-preview-size="${Number(f.size)||0}">👁 معاينة</button>
+          <button class="Btn" data-url="${fileUrl}" data-title="${fileName}" onclick="downloadFile(this.dataset.url,this.dataset.title)">
             <svg class="svgIcon" viewBox="0 0 384 512"><path d="M169.4 470.6c12.5 12.5 32.8 12.5 45.3 0l160-160c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0L224 370.8 224 64c0-17.7-14.3-32-32-32s-32 14.3-32 32l0 306.7L54.6 265.4c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3l160 160z"/></svg>
             <span class="icon2"></span>
-            <span class="tooltip">${f.name}</span>
-          </button>`;
+            <span class="tooltip">${fileName}</span>
+          </button></div>`;
         }
       }
       if(remaining>0){
@@ -1332,7 +1531,7 @@ function renderExamSession(studentId,courseId,tab='exams'){
   if(tab==='exams')html+=renderExamCards(exams);
   else if(tab==='review')html+=renderReviewSheets(sheets);
   else html+=renderImportantNotes(notes);
-  html+='</div>';
+  html+='</div>'+renderSessionFiles(courseId);
   area.innerHTML=html;
 
   area.querySelector('[data-back]').addEventListener('click',()=>{
@@ -1399,6 +1598,26 @@ function renderImportantNotes(notes){
     <p>${escapeHTML(note.content)}</p>
     <button type="button" class="exam-download-btn" data-print-note="${escapeHTML(note.id)}">⬇ تحميل PDF</button>
   </article>`).join('');
+}
+
+function renderSessionFiles(courseId){
+  const files=FILES[courseId]||[];
+  if(!files.length)return '';
+  let html='<section class="session-files"><h3>📎 ملفات المادة</h3>';
+  for(const file of files){
+    const name=escapeHTML(file.rel||file.name||'ملف');
+    const path=escapeHTML(file.path||'');
+    const size=Number(file.size)||0;
+    html+=`<div class="session-file-row">
+      <span class="session-file-name">${name}</span>
+      <span class="file-size">${formatSize(size)}</span>
+      <div class="file-action-row">
+        <button type="button" class="file-preview-btn" data-preview-file="${path}" data-preview-name="${name}" data-preview-size="${size}">👁 معاينة</button>
+        <a class="dl-mini" href="${escapeHTML(encodeFilePath(file.path))}" download="${escapeHTML(file.name||file.rel||'download')}" target="_blank" rel="noopener">⬇ تحميل</a>
+      </div>
+    </div>`;
+  }
+  return html+'</section>';
 }
 
 function startExam(studentId,courseId,examId){
@@ -1488,6 +1707,7 @@ function renderExamRunner(){
     });
     html+=`<button type="button" class="exam-back-btn" data-return-course>العودة إلى محتوى المادة</button>`;
   }
+  html+=renderSessionFiles(courseId);
   area.innerHTML=html;
   if(!ACTIVE_EXAM.submitted){
     area.querySelector('[data-submit-exam]').addEventListener('click',()=>submitExam(false));
@@ -1599,7 +1819,7 @@ function downloadFiles(files,label){
   const totalSize=files.reduce((sum,file)=>sum+(Number(file.size)||0),0);
   if(!confirm(`${label}\nعدد الملفات: ${files.length} • الحجم الإجمالي: ${formatSize(totalSize)}\nسيبدأ التنزيل ملفاً بعد ملف، وقد يطلب المتصفح السماح بالتنزيل المتعدد.`))return;
   const status=document.getElementById('downloadStatus');
-  files.forEach(file=>downloadFile(encodeURI(file.path),file.name||file.rel));
+  files.forEach(file=>downloadFile(encodeFilePath(file.path),file.name||file.rel));
   if(status)status.textContent=`أُرسلت ${files.length} طلبات تنزيل إلى المتصفح.`;
 }
 
@@ -1639,12 +1859,15 @@ function renderCourses(filter){
           </div>
           <ul class="course-files">`;
         for(const f of items){
+          const fileName=escapeHTML(f.rel||f.name||'ملف');
+          const filePath=escapeHTML(f.path||'');
           html+=`<li>
             <div class="file-info">
-              <span class="file-title">${f.rel}</span>
+              <span class="file-title">${fileName}</span>
               <span class="file-size">${formatSize(f.size)}</span>
             </div>
-            <a href="${encodeURI(f.path)}" download="${f.name}" class="dl-mini" target="_blank">⬇ تحميل</a>
+            <button type="button" class="file-preview-btn" data-preview-file="${filePath}" data-preview-name="${escapeHTML(f.name||f.rel||'ملف')}" data-preview-size="${Number(f.size)||0}">👁 معاينة</button>
+            <a href="${escapeHTML(encodeFilePath(f.path))}" download="${escapeHTML(f.name||f.rel||'download')}" class="dl-mini" target="_blank" rel="noopener">⬇ تحميل</a>
           </li>`;
         }
         html+='</ul></div>';
@@ -1668,6 +1891,8 @@ document.querySelectorAll('input[name="filter"]').forEach(radio=>{
 window.addEventListener('DOMContentLoaded',async()=>{
   await loadData();
   setupChatUI();
+  setupFilePreviewUI();
+  setupTicker();
   document.getElementById('downloadMakeupFiles')?.addEventListener('click',()=>{
     const files=[...MAKEUP_COURSES].flatMap(courseId=>FILES[courseId]||[]);
     downloadFiles(files,'تنزيل جميع ملفات مواد الملحق');

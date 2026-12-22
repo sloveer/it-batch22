@@ -1,3 +1,4 @@
+// ⚠️ لا تكتب BOT_TOKEN هنا. استخدم: wrangler secret put BOT_TOKEN
 const CORS_HEADERS = {
   "Access-Control-Allow-Origin": "*",
   "Access-Control-Allow-Methods": "GET, POST, OPTIONS",
@@ -73,6 +74,15 @@ async function rateLimit(env, studentId, ip, action) {
     const count = Number(await env.CHAT_KV.get(key)) || 0;
     await env.CHAT_KV.put(key, String(count + 1), { expirationTtl: 120 });
   }
+  return true;
+}
+
+async function rateLimitIp(env, ip, action, limit) {
+  const minute = Math.floor(Date.now() / 60_000);
+  const key = `rate:${action}:ip:${ip}:${minute}`;
+  const count = Number(await env.CHAT_KV.get(key)) || 0;
+  if (count >= limit) return false;
+  await env.CHAT_KV.put(key, String(count + 1), { expirationTtl: 120 });
   return true;
 }
 
@@ -253,6 +263,33 @@ async function saveAdminReply(env, update) {
   });
 }
 
+async function saveAdminBroadcast(env, update) {
+  const message = update.message;
+  if (!message || String(message.chat?.id) !== String(env.ADMIN_CHAT_ID) || message.reply_to_message?.message_id) return;
+  const text = message.text || message.caption || "";
+  if (!text.trim()) return;
+  const ts = Date.now();
+  const broadcast = {
+    text: text.trim().slice(0, MAX_MESSAGE_LENGTH),
+    ts,
+    expires_at: ts + 86_400_000,
+  };
+  await env.CHAT_KV.put("broadcast:active", JSON.stringify(broadcast), { expirationTtl: 86_400 });
+}
+
+async function cleanupExpiredBroadcast(env) {
+  const value = await env.CHAT_KV.get("broadcast:active");
+  if (!value) return;
+  let broadcast;
+  try {
+    broadcast = JSON.parse(value);
+  } catch {
+    await env.CHAT_KV.delete("broadcast:active");
+    return;
+  }
+  if (Number(broadcast.expires_at) <= Date.now()) await env.CHAT_KV.delete("broadcast:active");
+}
+
 async function processTelegramUpdates(env) {
   const offset = Number(await env.CHAT_KV.get("offset")) || 0;
   const query = new URLSearchParams({ timeout: "0", allowed_updates: JSON.stringify(["message"]) });
@@ -267,6 +304,7 @@ async function processTelegramUpdates(env) {
     const seenKey = `tg_update:${update.update_id}`;
     if (!await env.CHAT_KV.get(seenKey)) {
       await saveAdminReply(env, update);
+      await saveAdminBroadcast(env, update);
       await env.CHAT_KV.put(seenKey, "1", { expirationTtl: 7 * 24 * 60 * 60 });
     }
     await env.CHAT_KV.put("offset", String(update.update_id + 1));
@@ -313,12 +351,28 @@ export class ChatPoller {
     } catch {
       return new Response(JSON.stringify({ ok: false, error: "Invalid poll request" }), { status: 400 });
     }
+    if (body?.action === "refresh") {
+      try {
+        if (Date.now() - this.lastUpdateCheck >= 750) {
+          this.lastUpdateCheck = Date.now();
+          await processTelegramUpdates(this.env);
+        }
+        await cleanupExpiredBroadcast(this.env);
+        return new Response(JSON.stringify({ ok: true }), {
+          headers: { "Content-Type": "application/json; charset=utf-8", "Cache-Control": "no-store" },
+        });
+      } catch (error) {
+        console.error("Telegram refresh failed:", error.message);
+        return new Response(JSON.stringify({ ok: false }), { status: 502 });
+      }
+    }
     const studentId = body?.student_id;
     const after = Number(body?.after) || 0;
     if (!validStudentId(studentId) || !Number.isSafeInteger(after) || after < 0) {
       return new Response(JSON.stringify({ ok: false, error: "Invalid poll parameters" }), { status: 400 });
     }
     try {
+      await cleanupExpiredBroadcast(this.env);
       if (Date.now() - this.lastUpdateCheck >= 750) {
         this.lastUpdateCheck = Date.now();
         await processTelegramUpdates(this.env);
@@ -386,11 +440,35 @@ export default {
     if (request.method === "OPTIONS") {
       return new Response(null, { status: 204, headers: CORS_HEADERS });
     }
-    if (!env.CHAT_KV || !env.CHAT_POLLERS) return errorResponse("خدمة الدردشة غير مهيأة.", 503);
+    if (!env.CHAT_KV) return errorResponse("خدمة الدردشة غير مهيأة.", 503);
     try {
+      if (request.method === "GET" && url.pathname === "/api/broadcast") {
+        const ip = request.headers.get("CF-Connecting-IP") || "unknown";
+        if (!await rateLimitIp(env, ip, "broadcast", 180)) return errorResponse("عدد طلبات البث مرتفع.", 429);
+        if (env.CHAT_POLLERS) {
+          const poller = env.CHAT_POLLERS.get(env.CHAT_POLLERS.idFromName("telegram-updates"));
+          const refresh = await poller.fetch("https://chat-poller/refresh", {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({ action: "refresh" }),
+          });
+          if (!refresh.ok) return errorResponse("تعذر تحديث البث حالياً.", 502);
+        }
+        await cleanupExpiredBroadcast(env);
+        const value = await env.CHAT_KV.get("broadcast:active");
+        if (!value) return jsonResponse({ active: false });
+        const broadcast = JSON.parse(value);
+        return jsonResponse({
+          active: true,
+          text: String(broadcast.text || "").slice(0, MAX_MESSAGE_LENGTH),
+          ts: Number(broadcast.ts) || 0,
+          expires_at: Number(broadcast.expires_at) || 0,
+        });
+      }
       if (request.method === "POST" && url.pathname === "/api/send") return await sendText(request, env);
       if (request.method === "POST" && url.pathname === "/api/send_file") return await sendFile(request, env);
       if (request.method === "GET" && url.pathname === "/api/poll") {
+        if (!env.CHAT_POLLERS) return errorResponse("خدمة الدردشة غير مهيأة.", 503);
         return await pollStudent(request, env, url.searchParams.get("student_id") || "", url);
       }
       const mediaMatch = url.pathname.match(/^\/api\/media\/(.+)$/);

@@ -4,49 +4,32 @@ This Worker proxies the static GitHub Pages chat to Telegram. The bot token is a
 
 ## Deploy
 
-1. Create a Cloudflare account at <https://dash.cloudflare.com/sign-up>.
-2. Install Wrangler and sign in:
+Create a free Cloudflare account at <https://dash.cloudflare.com/sign-up>, install Wrangler with `npm install -g wrangler`, and then run these commands in order:
 
-   ```sh
-   npm install -g wrangler
-   wrangler login
-   ```
+```sh
+cd worker
+wrangler login
+wrangler kv:namespace create CHAT_KV
+wrangler secret put BOT_TOKEN
+wrangler secret put ADMIN_CHAT_ID
+wrangler deploy
+```
 
-3. From this directory, create the KV namespace:
-
-   ```sh
-   cd worker
-   wrangler kv namespace create CHAT_KV
-   ```
-
-   Copy the returned namespace ID into `wrangler.toml`, replacing `REPLACE_WITH_CHAT_KV_NAMESPACE_ID`.
-
-4. Add the newly rotated bot token and the administrator chat ID as Worker secrets. Wrangler prompts for each value:
-
-   ```sh
-   wrangler secret put BOT_TOKEN
-   wrangler secret put ADMIN_CHAT_ID
-   ```
-
-   Enter the new token from BotFather and the administrator's chat ID (`6892621798`). Do not pass either secret as a command-line argument.
-
-5. Deploy the Worker and its Durable Object migration:
-
-   ```sh
-   wrangler deploy
-   ```
-
-6. Copy the `workers.dev` URL shown by Wrangler into `CONFIG.WORKER_URL` at the top of the inline script in `../index.html`, then publish the updated site.
-7. Open the bot in Telegram and send `/start` from the administrator account at least once. This Worker uses `getUpdates`; remove any webhook previously configured for this bot before testing. Admin replies must use Telegram's **Reply** action on the bot message; unthreaded messages are ignored.
+Copy the KV namespace ID from the create command into `wrangler.toml`, replacing `REPLACE_WITH_CHAT_KV_NAMESPACE_ID`. When prompted, paste the **newly rotated** token from BotFather and enter administrator chat ID `6892621798`; do not pass either value as a command-line argument, and never save the bot token in a file. The `.env.example` is a checked-in template with an empty token field and is not loaded by Wrangler. Open the bot in Telegram and send `/start` from the administrator account at least once. This Worker uses `getUpdates`; remove any webhook previously configured for this bot before testing. Copy the deployed `workers.dev` URL into `CONFIG.WORKER_URL` at the top of the inline script in `../index.html`, then publish the updated site.
 
 ## Endpoints
 
 - `POST /api/send` — JSON `{ student_id, student_name, text }`
 - `POST /api/send_file` — multipart fields `file`, `student_id`, `student_name`, and optional `caption`
 - `GET /api/poll?student_id=...&after=...` — messages newer than the supplied sequence
+- `GET /api/broadcast` — the current admin broadcast, if it has not expired
 - `GET /api/media/<file_id>?student_id=...` — streams a file through the Worker so the bot token is not exposed in a Telegram redirect URL
 
 The `ChatPoller` Durable Object serializes Telegram `getUpdates` processing across concurrent student polls; message bodies and Telegram file ownership are stored in the `CHAT_KV` namespace. File uploads are limited to 10 MiB. The Worker applies best-effort limits of 10 sends/minute and 60 polls/minute per student (with additional per-IP limits); the higher poll allowance supports the 2.5-second client polling interval. KV counters are not an authentication mechanism.
+
+## Admin broadcasts
+
+Send a normal text message to the bot without replying to a student's message to publish it in the site's home-page ticker for 24 hours. The latest broadcast replaces any earlier one. Reply to a student's Telegram message with Telegram's **Reply** action to deliver a private response to that student; a reply is never treated as a broadcast. Expired broadcasts are removed during student polling and are also filtered from the public endpoint.
 
 ## Security notes
 
