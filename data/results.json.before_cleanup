@@ -1,0 +1,4796 @@
+[
+  {
+    "student_id": "22-11611967",
+    "semester": 3,
+    "total_hours": 21,
+    "points": 51.5,
+    "gpa": 2.45,
+    "status": "نجاح",
+    "extra_status": "",
+    "grades": {
+      "mabadi": "B+",
+      "maharat": "C+",
+      "tahlil1": "C+",
+      "asaleeb2": "ل ي ر",
+      "jabr_khati": "C+",
+      "ihsaa": "B",
+      "hasban2": "A"
+    }
+  },
+  {
+    "student_id": "11283435",
+    "semester": 3,
+    "total_hours": 21,
+    "points": 52.0,
+    "gpa": 2.47,
+    "status": "نجاح",
+    "extra_status": "",
+    "grades": {
+      "mabadi": "B+",
+      "maharat": "A",
+      "tahlil1": "C+",
+      "asaleeb2": "C",
+      "jabr_khati": "C",
+      "ihsaa": "C",
+      "hasban2": "C"
+    }
+  },
+  {
+    "student_id": "22-11160529",
+    "semester": 3,
+    "total_hours": 21,
+    "points": 41.0,
+    "gpa": 1.95,
+    "status": "نجاح",
+    "extra_status": "ملحق",
+    "grades": {
+      "mabadi": "B",
+      "maharat": "B+",
+      "tahlil1": "B",
+      "asaleeb2": "C+",
+      "jabr_khati": "C",
+      "ihsaa": "F",
+      "hasban2": "F"
+    }
+  },
+  {
+    "student_id": "22-11148243",
+    "semester": 3,
+    "total_hours": 21,
+    "points": 43.5,
+    "gpa": 2.07,
+    "status": "نجاح",
+    "extra_status": "ملحق",
+    "grades": {
+      "mabadi": "B+",
+      "maharat": "C",
+      "tahlil1": "C+",
+      "asaleeb2": "C",
+      "jabr_khati": "C+",
+      "ihsaa": "F",
+      "hasban2": "C"
+    }
+  },
+  {
+    "student_id": "22-11140364",
+    "semester": 3,
+    "total_hours": 21,
+    "points": 57.0,
+    "gpa": 2.71,
+    "status": "نجاح",
+    "extra_status": "",
+    "grades": {
+      "mabadi": "B+",
+      "maharat": "C",
+      "tahlil1": "B",
+      "asaleeb2": "C",
+      "jabr_khati": "B",
+      "ihsaa": "C+",
+      "hasban2": "B"
+    }
+  },
+  {
+    "student_id": "22-11206603",
+    "semester": 3,
+    "total_hours": 21,
+    "points": 52.5,
+    "gpa": 2.5,
+    "status": "نجاح",
+    "extra_status": "CRO",
+    "grades": {
+      "mabadi": "B+",
+      "maharat": "C",
+      "tahlil1": "C",
+      "asaleeb2": "C",
+      "jabr_khati": "B",
+      "ihsaa": "C",
+      "hasban2": "B"
+    }
+  },
+  {
+    "student_id": "22-11135816",
+    "semester": 3,
+    "total_hours": 21,
+    "points": 19.5,
+    "gpa": 0.92,
+    "status": "إنذار",
+    "extra_status": "ملحق وCRO",
+    "grades": {
+      "mabadi": "C+",
+      "maharat": "B",
+      "tahlil1": "F",
+      "asaleeb2": "F",
+      "jabr_khati": "C",
+      "ihsaa": "F",
+      "hasban2": "F"
+    }
+  },
+  {
+    "student_id": "22-11375049",
+    "semester": 3,
+    "total_hours": 21,
+    "points": 34.0,
+    "gpa": 1.61,
+    "status": "نجاح",
+    "extra_status": "ملحق",
+    "grades": {
+      "mabadi": "B",
+      "maharat": "C",
+      "tahlil1": "B",
+      "asaleeb2": "F",
+      "jabr_khati": "C",
+      "ihsaa": "C",
+      "hasban2": "F"
+    }
+  },
+  {
+    "student_id": "22-11054074",
+    "semester": 3,
+    "total_hours": 21,
+    "points": 37.5,
+    "gpa": 1.78,
+    "status": "نجاح",
+    "extra_status": "ملحق",
+    "grades": {
+      "mabadi": "B+",
+      "maharat": "C+",
+      "tahlil1": "C",
+      "asaleeb2": "C+",
+      "jabr_khati": "C",
+      "ihsaa": "F",
+      "hasban2": "F"
+    }
+  },
+  {
+    "student_id": "22-11066004",
+    "semester": 3,
+    "total_hours": 21,
+    "points": 60.0,
+    "gpa": 2.85,
+    "status": "نجاح",
+    "extra_status": "",
+    "grades": {
+      "mabadi": "B+",
+      "maharat": "C+",
+      "tahlil1": "C+",
+      "asaleeb2": "C+",
+      "jabr_khati": "B",
+      "ihsaa": "B",
+      "hasban2": "B"
+    }
+  },
+  {
+    "student_id": "31011488",
+    "semester": 3,
+    "total_hours": 21,
+    "points": 45.0,
+    "gpa": 2.14,
+    "status": "نجاح",
+    "extra_status": "CRO",
+    "grades": {
+      "mabadi": "B+",
+      "maharat": "B",
+      "tahlil1": "C+",
+      "asaleeb2": "ل ي ر",
+      "jabr_khati": "C+",
+      "ihsaa": "C",
+      "hasban2": "C+"
+    }
+  },
+  {
+    "student_id": "22-11696880",
+    "semester": 3,
+    "total_hours": 21,
+    "points": 42.0,
+    "gpa": 2.0,
+    "status": "نجاح",
+    "extra_status": "ملحق",
+    "grades": {
+      "mabadi": "B+",
+      "maharat": "C",
+      "tahlil1": "C+",
+      "asaleeb2": "C",
+      "jabr_khati": "C",
+      "ihsaa": "F",
+      "hasban2": "C"
+    }
+  },
+  {
+    "student_id": "22-11152289",
+    "semester": 3,
+    "total_hours": 21,
+    "points": 67.5,
+    "gpa": 3.21,
+    "status": "نجاح",
+    "extra_status": "",
+    "grades": {
+      "mabadi": "A",
+      "maharat": "B+",
+      "tahlil1": "C+",
+      "asaleeb2": "B+",
+      "jabr_khati": "B",
+      "ihsaa": "C+",
+      "hasban2": "B+"
+    }
+  },
+  {
+    "student_id": "22-22002665",
+    "semester": 3,
+    "total_hours": 21,
+    "points": 64.0,
+    "gpa": 3.04,
+    "status": "نجاح",
+    "extra_status": "",
+    "grades": {
+      "mabadi": "B+",
+      "maharat": "B+",
+      "tahlil1": "C+",
+      "asaleeb2": "B",
+      "jabr_khati": "B",
+      "ihsaa": "C+",
+      "hasban2": "B+"
+    }
+  },
+  {
+    "student_id": "22-11299076",
+    "semester": 3,
+    "total_hours": 21,
+    "points": 41.0,
+    "gpa": 1.95,
+    "status": "نجاح",
+    "extra_status": "ملحق",
+    "grades": {
+      "mabadi": "B",
+      "maharat": "C",
+      "tahlil1": "F",
+      "asaleeb2": "C+",
+      "jabr_khati": "B",
+      "ihsaa": "F",
+      "hasban2": "B"
+    }
+  },
+  {
+    "student_id": "31023351",
+    "semester": 3,
+    "total_hours": 21,
+    "points": 35.0,
+    "gpa": 1.66,
+    "status": "نجاح",
+    "extra_status": "ملحق وCRO",
+    "grades": {
+      "mabadi": "B",
+      "maharat": "A",
+      "tahlil1": "C",
+      "asaleeb2": "ل ي ر",
+      "jabr_khati": "C",
+      "ihsaa": "F",
+      "hasban2": "C"
+    }
+  },
+  {
+    "student_id": "11429955",
+    "semester": 3,
+    "total_hours": 21,
+    "points": 55.0,
+    "gpa": 2.61,
+    "status": "نجاح",
+    "extra_status": "ملحق",
+    "grades": {
+      "mabadi": "B+",
+      "maharat": "C+",
+      "tahlil1": "A",
+      "asaleeb2": "B+",
+      "jabr_khati": "C+",
+      "ihsaa": "F",
+      "hasban2": "C"
+    }
+  },
+  {
+    "student_id": "22-31012333",
+    "semester": 3,
+    "total_hours": 21,
+    "points": 35.5,
+    "gpa": 1.69,
+    "status": "نجاح",
+    "extra_status": "ملحق",
+    "grades": {
+      "mabadi": "B",
+      "maharat": "B+",
+      "tahlil1": "C+",
+      "asaleeb2": "ل ي ر",
+      "jabr_khati": "C",
+      "ihsaa": "C",
+      "hasban2": "F"
+    }
+  },
+  {
+    "student_id": "22-32002471",
+    "semester": 3,
+    "total_hours": 21,
+    "points": 43.0,
+    "gpa": 2.04,
+    "status": "نجاح",
+    "extra_status": "ملحق",
+    "grades": {
+      "mabadi": "A",
+      "maharat": "C+",
+      "tahlil1": "C",
+      "asaleeb2": "C",
+      "jabr_khati": "C",
+      "ihsaa": "C",
+      "hasban2": "F"
+    }
+  },
+  {
+    "student_id": "31004725",
+    "semester": 3,
+    "total_hours": 21,
+    "points": 54.0,
+    "gpa": 2.57,
+    "status": "نجاح",
+    "extra_status": "",
+    "grades": {
+      "mabadi": "B+",
+      "maharat": "B+",
+      "tahlil1": "C",
+      "asaleeb2": "C",
+      "jabr_khati": "C+",
+      "ihsaa": "C",
+      "hasban2": "B"
+    }
+  },
+  {
+    "student_id": "22-11594076",
+    "semester": 3,
+    "total_hours": 21,
+    "points": 50.5,
+    "gpa": 2.4,
+    "status": "نجاح",
+    "extra_status": "ملحق",
+    "grades": {
+      "mabadi": "A",
+      "maharat": "A",
+      "tahlil1": "C+",
+      "asaleeb2": "C",
+      "jabr_khati": "B",
+      "ihsaa": "C",
+      "hasban2": "F"
+    }
+  },
+  {
+    "student_id": "31901579",
+    "semester": 3,
+    "total_hours": 21,
+    "points": 42.0,
+    "gpa": 2.0,
+    "status": "نجاح",
+    "extra_status": "",
+    "grades": {
+      "mabadi": "*C",
+      "maharat": "C",
+      "tahlil1": "**C",
+      "asaleeb2": "*C",
+      "jabr_khati": "*C",
+      "ihsaa": "*C",
+      "hasban2": "*C"
+    }
+  },
+  {
+    "student_id": "31812624",
+    "semester": 3,
+    "total_hours": 21,
+    "points": 0.0,
+    "gpa": 0.0,
+    "status": "فصل",
+    "extra_status": "ملحق وCRO",
+    "grades": {
+      "mabadi": "غ",
+      "maharat": "غ",
+      "tahlil1": "غ",
+      "asaleeb2": "غ",
+      "jabr_khati": "غ",
+      "ihsaa": "غ",
+      "hasban2": "غ"
+    }
+  },
+  {
+    "student_id": "22-11035851",
+    "semester": 3,
+    "total_hours": 21,
+    "points": 26.5,
+    "gpa": 1.26,
+    "status": "نجاح",
+    "extra_status": "ملحق",
+    "grades": {
+      "mabadi": "B+",
+      "maharat": "C",
+      "tahlil1": "C",
+      "asaleeb2": "F",
+      "jabr_khati": "F",
+      "ihsaa": "F",
+      "hasban2": "C"
+    }
+  },
+  {
+    "student_id": "22-11115298",
+    "semester": 3,
+    "total_hours": 21,
+    "points": 22.0,
+    "gpa": 1.04,
+    "status": "نجاح",
+    "extra_status": "ملحق",
+    "grades": {
+      "mabadi": "C",
+      "maharat": "C",
+      "tahlil1": "C",
+      "asaleeb2": "F",
+      "jabr_khati": "F",
+      "ihsaa": "C",
+      "hasban2": "F"
+    }
+  },
+  {
+    "student_id": "31801820",
+    "semester": 3,
+    "total_hours": 21,
+    "points": 29.5,
+    "gpa": 1.4,
+    "status": "نجاح",
+    "extra_status": "ملحق",
+    "grades": {
+      "mabadi": "B+",
+      "maharat": "C+",
+      "tahlil1": "C",
+      "asaleeb2": "C",
+      "jabr_khati": "F",
+      "ihsaa": "F",
+      "hasban2": "F"
+    }
+  },
+  {
+    "student_id": "22-11403839",
+    "semester": 3,
+    "total_hours": 21,
+    "points": 13.0,
+    "gpa": 0.61,
+    "status": "إنذار",
+    "extra_status": "ملحق وCRO",
+    "grades": {
+      "mabadi": "B",
+      "maharat": "C",
+      "tahlil1": "F",
+      "asaleeb2": "F",
+      "jabr_khati": "F",
+      "ihsaa": "F",
+      "hasban2": "F"
+    }
+  },
+  {
+    "student_id": "22-11402785",
+    "semester": 3,
+    "total_hours": 21,
+    "points": 17.5,
+    "gpa": 0.83,
+    "status": "إنذار",
+    "extra_status": "ملحق وCRO",
+    "grades": {
+      "mabadi": "C+",
+      "maharat": "C",
+      "tahlil1": "C",
+      "asaleeb2": "F",
+      "jabr_khati": "F",
+      "ihsaa": "F",
+      "hasban2": "F"
+    }
+  },
+  {
+    "student_id": "22-32005171",
+    "semester": 3,
+    "total_hours": 21,
+    "points": 57.0,
+    "gpa": 2.71,
+    "status": "نجاح",
+    "extra_status": "ملحق",
+    "grades": {
+      "mabadi": "B+",
+      "maharat": "F",
+      "tahlil1": "B+",
+      "asaleeb2": "B",
+      "jabr_khati": "B",
+      "ihsaa": "C",
+      "hasban2": "B"
+    }
+  },
+  {
+    "student_id": "22-31017289",
+    "semester": 3,
+    "total_hours": 21,
+    "points": 56.5,
+    "gpa": 2.69,
+    "status": "نجاح",
+    "extra_status": "",
+    "grades": {
+      "mabadi": "B",
+      "maharat": "C",
+      "tahlil1": "B",
+      "asaleeb2": "B",
+      "jabr_khati": "B+",
+      "ihsaa": "C",
+      "hasban2": "C"
+    }
+  },
+  {
+    "student_id": "22-32007194",
+    "semester": 3,
+    "total_hours": 21,
+    "points": 70.0,
+    "gpa": 3.33,
+    "status": "نجاح",
+    "extra_status": "ملحق",
+    "grades": {
+      "mabadi": "A",
+      "maharat": "F",
+      "tahlil1": "B+",
+      "asaleeb2": "A",
+      "jabr_khati": "A",
+      "ihsaa": "B",
+      "hasban2": "B+"
+    }
+  },
+  {
+    "student_id": "22-11207520",
+    "semester": 3,
+    "total_hours": 21,
+    "points": 58.0,
+    "gpa": 2.76,
+    "status": "نجاح",
+    "extra_status": "",
+    "grades": {
+      "mabadi": "B+",
+      "maharat": "C",
+      "tahlil1": "A",
+      "asaleeb2": "B",
+      "jabr_khati": "C",
+      "ihsaa": "C",
+      "hasban2": "C+"
+    }
+  },
+  {
+    "student_id": "22-11421487",
+    "semester": 3,
+    "total_hours": 21,
+    "points": 75.0,
+    "gpa": 3.57,
+    "status": "نجاح",
+    "extra_status": "",
+    "grades": {
+      "mabadi": "A",
+      "maharat": "C",
+      "tahlil1": "B+",
+      "asaleeb2": "B+",
+      "jabr_khati": "A",
+      "ihsaa": "A",
+      "hasban2": "B+"
+    }
+  },
+  {
+    "student_id": "31810865",
+    "semester": 3,
+    "total_hours": 21,
+    "points": 73.5,
+    "gpa": 3.5,
+    "status": "نجاح",
+    "extra_status": "",
+    "grades": {
+      "mabadi": "A",
+      "maharat": "C+",
+      "tahlil1": "A",
+      "asaleeb2": "A",
+      "jabr_khati": "A",
+      "ihsaa": "C",
+      "hasban2": "B+"
+    }
+  },
+  {
+    "student_id": "22-11383898",
+    "semester": 3,
+    "total_hours": 21,
+    "points": 69.0,
+    "gpa": 3.28,
+    "status": "نجاح",
+    "extra_status": "",
+    "grades": {
+      "mabadi": "A",
+      "maharat": "C+",
+      "tahlil1": "B",
+      "asaleeb2": "C+",
+      "jabr_khati": "B+",
+      "ihsaa": "B+",
+      "hasban2": "A"
+    }
+  },
+  {
+    "student_id": "22-11610067",
+    "semester": 3,
+    "total_hours": 21,
+    "points": 15.0,
+    "gpa": 0.71,
+    "status": "نجاح",
+    "extra_status": "ملحق وCRO",
+    "grades": {
+      "mabadi": "B",
+      "maharat": "F",
+      "tahlil1": "C",
+      "asaleeb2": "F",
+      "jabr_khati": "F",
+      "ihsaa": "F",
+      "hasban2": "F"
+    }
+  },
+  {
+    "student_id": "22-11679876",
+    "semester": 3,
+    "total_hours": 21,
+    "points": 13.0,
+    "gpa": 0.61,
+    "status": "إنذار",
+    "extra_status": "ملحق",
+    "grades": {
+      "mabadi": "B",
+      "maharat": "C",
+      "tahlil1": "F",
+      "asaleeb2": "F",
+      "jabr_khati": "F",
+      "ihsaa": "F",
+      "hasban2": "F"
+    }
+  },
+  {
+    "student_id": "31009648",
+    "semester": 3,
+    "total_hours": 21,
+    "points": 41.0,
+    "gpa": 1.95,
+    "status": "نجاح",
+    "extra_status": "ملحق",
+    "grades": {
+      "mabadi": "B+",
+      "maharat": "F",
+      "tahlil1": "C+",
+      "asaleeb2": "C",
+      "jabr_khati": "F",
+      "ihsaa": "C",
+      "hasban2": "B"
+    }
+  },
+  {
+    "student_id": "11317272",
+    "semester": 3,
+    "total_hours": 21,
+    "points": 30.5,
+    "gpa": 1.45,
+    "status": "إنذار",
+    "extra_status": "ملحق وCRO",
+    "grades": {
+      "mabadi": "B+",
+      "maharat": "C",
+      "tahlil1": "C",
+      "asaleeb2": "C+",
+      "jabr_khati": "F",
+      "ihsaa": "F",
+      "hasban2": "F"
+    }
+  },
+  {
+    "student_id": "22-11036773",
+    "semester": 3,
+    "total_hours": 21,
+    "points": 37.0,
+    "gpa": 1.76,
+    "status": "نجاح",
+    "extra_status": "ملحق",
+    "grades": {
+      "mabadi": "B+",
+      "maharat": "C+",
+      "tahlil1": "C+",
+      "asaleeb2": "B+",
+      "jabr_khati": "F",
+      "ihsaa": "F",
+      "hasban2": "F"
+    }
+  },
+  {
+    "student_id": "22-11270915",
+    "semester": 3,
+    "total_hours": 21,
+    "points": 28.0,
+    "gpa": 1.33,
+    "status": "نجاح",
+    "extra_status": "ملحق وCRO",
+    "grades": {
+      "mabadi": "C+",
+      "maharat": "C+",
+      "tahlil1": "C+",
+      "asaleeb2": "C",
+      "jabr_khati": "F",
+      "ihsaa": "F",
+      "hasban2": "F"
+    }
+  },
+  {
+    "student_id": "22-11025286",
+    "semester": 3,
+    "total_hours": 21,
+    "points": 27.0,
+    "gpa": 1.28,
+    "status": "إنذار",
+    "extra_status": "ملحق وCRO",
+    "grades": {
+      "mabadi": "B",
+      "maharat": "C",
+      "tahlil1": "F",
+      "asaleeb2": "C",
+      "jabr_khati": "C",
+      "ihsaa": "F",
+      "hasban2": "F"
+    }
+  },
+  {
+    "student_id": "22-22003442",
+    "semester": 3,
+    "total_hours": 21,
+    "points": 13.0,
+    "gpa": 0.61,
+    "status": "إنذار",
+    "extra_status": "ملحق",
+    "grades": {
+      "mabadi": "B",
+      "maharat": "C",
+      "tahlil1": "F",
+      "asaleeb2": "F",
+      "jabr_khati": "F",
+      "ihsaa": "F",
+      "hasban2": "F"
+    }
+  },
+  {
+    "student_id": "22-11134792",
+    "semester": 3,
+    "total_hours": 21,
+    "points": 50.0,
+    "gpa": 2.38,
+    "status": "نجاح",
+    "extra_status": "",
+    "grades": {
+      "mabadi": "B",
+      "maharat": "C+",
+      "tahlil1": "C",
+      "asaleeb2": "B",
+      "jabr_khati": "C",
+      "ihsaa": "C",
+      "hasban2": "C"
+    }
+  },
+  {
+    "student_id": "22-11299812",
+    "semester": 3,
+    "total_hours": 21,
+    "points": 32.5,
+    "gpa": 1.54,
+    "status": "نجاح",
+    "extra_status": "ملحق",
+    "grades": {
+      "mabadi": "B+",
+      "maharat": "C",
+      "tahlil1": "F",
+      "asaleeb2": "F",
+      "jabr_khati": "C",
+      "ihsaa": "C",
+      "hasban2": "C"
+    }
+  },
+  {
+    "student_id": "22-31009477",
+    "semester": 3,
+    "total_hours": 21,
+    "points": 34.5,
+    "gpa": 1.64,
+    "status": "نجاح",
+    "extra_status": "ملحق",
+    "grades": {
+      "mabadi": "B",
+      "maharat": "C",
+      "tahlil1": "F",
+      "asaleeb2": "C",
+      "jabr_khati": "C+",
+      "ihsaa": "C",
+      "hasban2": "F"
+    }
+  },
+  {
+    "student_id": "22-11589663",
+    "semester": 3,
+    "total_hours": 21,
+    "points": 43.0,
+    "gpa": 2.04,
+    "status": "نجاح",
+    "extra_status": "ملحق",
+    "grades": {
+      "mabadi": "B",
+      "maharat": "C",
+      "tahlil1": "F",
+      "asaleeb2": "B",
+      "jabr_khati": "C",
+      "ihsaa": "C",
+      "hasban2": "C"
+    }
+  },
+  {
+    "student_id": "22-11021721",
+    "semester": 3,
+    "total_hours": 21,
+    "points": 26.0,
+    "gpa": 1.23,
+    "status": "نجاح",
+    "extra_status": "ملحق وCRO",
+    "grades": {
+      "mabadi": "B",
+      "maharat": "C+",
+      "tahlil1": "C",
+      "asaleeb2": "F",
+      "jabr_khati": "F",
+      "ihsaa": "C",
+      "hasban2": "F"
+    }
+  },
+  {
+    "student_id": "22-22002645",
+    "semester": 3,
+    "total_hours": 21,
+    "points": 44.0,
+    "gpa": 2.09,
+    "status": "نجاح",
+    "extra_status": "ملحق",
+    "grades": {
+      "mabadi": "A",
+      "maharat": "C",
+      "tahlil1": "F",
+      "asaleeb2": "C+",
+      "jabr_khati": "C",
+      "ihsaa": "C",
+      "hasban2": "C"
+    }
+  },
+  {
+    "student_id": "22-11643135",
+    "semester": 3,
+    "total_hours": 21,
+    "points": 42.0,
+    "gpa": 2.0,
+    "status": "نجاح",
+    "extra_status": "ملحق",
+    "grades": {
+      "mabadi": "B",
+      "maharat": "C+",
+      "tahlil1": "C",
+      "asaleeb2": "C+",
+      "jabr_khati": "F",
+      "ihsaa": "C",
+      "hasban2": "C"
+    }
+  },
+  {
+    "student_id": "31018130",
+    "semester": 3,
+    "total_hours": 21,
+    "points": 47.5,
+    "gpa": 2.26,
+    "status": "نجاح",
+    "extra_status": "ملحق",
+    "grades": {
+      "mabadi": "B",
+      "maharat": "F",
+      "tahlil1": "C",
+      "asaleeb2": "C+",
+      "jabr_khati": "B+",
+      "ihsaa": "C",
+      "hasban2": "C"
+    }
+  },
+  {
+    "student_id": "31027796",
+    "semester": 3,
+    "total_hours": 21,
+    "points": 39.0,
+    "gpa": 1.85,
+    "status": "نجاح",
+    "extra_status": "ملحق",
+    "grades": {
+      "mabadi": "B",
+      "maharat": "F",
+      "tahlil1": "C",
+      "asaleeb2": "B",
+      "jabr_khati": "F",
+      "ihsaa": "C",
+      "hasban2": "C"
+    }
+  },
+  {
+    "student_id": "22-11674735",
+    "semester": 3,
+    "total_hours": 21,
+    "points": 35.5,
+    "gpa": 1.69,
+    "status": "نجاح",
+    "extra_status": "ملحق",
+    "grades": {
+      "mabadi": "B",
+      "maharat": "C",
+      "tahlil1": "C",
+      "asaleeb2": "F",
+      "jabr_khati": "B+",
+      "ihsaa": "C",
+      "hasban2": "F"
+    }
+  },
+  {
+    "student_id": "22-11633135",
+    "semester": 3,
+    "total_hours": 9,
+    "points": 18.0,
+    "gpa": 2.0,
+    "status": "نجاح",
+    "extra_status": "وCRO\nبديل وملحق",
+    "grades": {
+      "mabadi": "I",
+      "maharat": "I",
+      "tahlil1": "F",
+      "asaleeb2": "I",
+      "jabr_khati": "B+",
+      "ihsaa": "C+",
+      "hasban2": "I"
+    }
+  },
+  {
+    "student_id": "22-11484747",
+    "semester": 3,
+    "total_hours": 21,
+    "points": 22.0,
+    "gpa": 1.04,
+    "status": "إنذار",
+    "extra_status": "ملحق وCRO",
+    "grades": {
+      "mabadi": "B",
+      "maharat": "C+",
+      "tahlil1": "F",
+      "asaleeb2": "C",
+      "jabr_khati": "F",
+      "ihsaa": "F",
+      "hasban2": "F"
+    }
+  },
+  {
+    "student_id": "31804615",
+    "semester": 3,
+    "total_hours": 21,
+    "points": 48.0,
+    "gpa": 2.28,
+    "status": "نجاح",
+    "extra_status": "ملحق",
+    "grades": {
+      "mabadi": "A",
+      "maharat": "C",
+      "tahlil1": "F",
+      "asaleeb2": "C",
+      "jabr_khati": "C+",
+      "ihsaa": "C+",
+      "hasban2": "B"
+    }
+  },
+  {
+    "student_id": "22-11465336",
+    "semester": 3,
+    "total_hours": 21,
+    "points": 26.0,
+    "gpa": 1.23,
+    "status": "إنذار",
+    "extra_status": "ملحق وCRO",
+    "grades": {
+      "mabadi": "A",
+      "maharat": "F",
+      "tahlil1": "F",
+      "asaleeb2": "C",
+      "jabr_khati": "F",
+      "ihsaa": "C",
+      "hasban2": "F"
+    }
+  },
+  {
+    "student_id": "31804709",
+    "semester": 3,
+    "total_hours": 21,
+    "points": 27.0,
+    "gpa": 1.28,
+    "status": "نجاح",
+    "extra_status": "ملحق",
+    "grades": {
+      "mabadi": "A",
+      "maharat": "C+",
+      "tahlil1": "F",
+      "asaleeb2": "C+",
+      "jabr_khati": "F",
+      "ihsaa": "F",
+      "hasban2": "F"
+    }
+  },
+  {
+    "student_id": "22-11033429",
+    "semester": 3,
+    "total_hours": 21,
+    "points": 34.5,
+    "gpa": 1.64,
+    "status": "نجاح",
+    "extra_status": "ملحق",
+    "grades": {
+      "mabadi": "B+",
+      "maharat": "C",
+      "tahlil1": "C",
+      "asaleeb2": "C",
+      "jabr_khati": "C",
+      "ihsaa": "F",
+      "hasban2": "F"
+    }
+  },
+  {
+    "student_id": "22-11315841",
+    "semester": 3,
+    "total_hours": 21,
+    "points": 56.0,
+    "gpa": 2.66,
+    "status": "نجاح",
+    "extra_status": "CRO",
+    "grades": {
+      "mabadi": "A",
+      "maharat": "C",
+      "tahlil1": "B+",
+      "asaleeb2": "C+",
+      "jabr_khati": "C+",
+      "ihsaa": "C",
+      "hasban2": "C"
+    }
+  },
+  {
+    "student_id": "22-32006817",
+    "semester": 3,
+    "total_hours": 21,
+    "points": 57.0,
+    "gpa": 2.71,
+    "status": "نجاح",
+    "extra_status": "ملحق",
+    "grades": {
+      "mabadi": "A",
+      "maharat": "C+",
+      "tahlil1": "F",
+      "asaleeb2": "A",
+      "jabr_khati": "C+",
+      "ihsaa": "C+",
+      "hasban2": "B"
+    }
+  },
+  {
+    "student_id": "31902035",
+    "semester": 3,
+    "total_hours": 21,
+    "points": 45.5,
+    "gpa": 2.16,
+    "status": "نجاح",
+    "extra_status": "ملحق",
+    "grades": {
+      "mabadi": "B+",
+      "maharat": "C+",
+      "tahlil1": "C",
+      "asaleeb2": "B",
+      "jabr_khati": "غ",
+      "ihsaa": "C",
+      "hasban2": "C"
+    }
+  },
+  {
+    "student_id": "11528992",
+    "semester": 3,
+    "total_hours": 21,
+    "points": 27.0,
+    "gpa": 1.28,
+    "status": "نجاح",
+    "extra_status": "ملحق",
+    "grades": {
+      "mabadi": "B",
+      "maharat": "C",
+      "tahlil1": "F",
+      "asaleeb2": "C",
+      "jabr_khati": "F",
+      "ihsaa": "F",
+      "hasban2": "C"
+    }
+  },
+  {
+    "student_id": "11029362",
+    "semester": 3,
+    "total_hours": 21,
+    "points": 56.5,
+    "gpa": 2.69,
+    "status": "نجاح",
+    "extra_status": "CRO",
+    "grades": {
+      "mabadi": "B+",
+      "maharat": "C",
+      "tahlil1": "C+",
+      "asaleeb2": "B",
+      "jabr_khati": "C",
+      "ihsaa": "B+",
+      "hasban2": "C"
+    }
+  },
+  {
+    "student_id": "22-11179850",
+    "semester": 3,
+    "total_hours": 21,
+    "points": 32.5,
+    "gpa": 1.54,
+    "status": "نجاح",
+    "extra_status": "ملحق",
+    "grades": {
+      "mabadi": "B+",
+      "maharat": "C",
+      "tahlil1": "F",
+      "asaleeb2": "F",
+      "jabr_khati": "C",
+      "ihsaa": "C",
+      "hasban2": "C"
+    }
+  },
+  {
+    "student_id": "22-11097142",
+    "semester": 3,
+    "total_hours": 21,
+    "points": 43.0,
+    "gpa": 2.04,
+    "status": "نجاح",
+    "extra_status": "ملحق وCRO",
+    "grades": {
+      "mabadi": "B",
+      "maharat": "C",
+      "tahlil1": "F",
+      "asaleeb2": "B",
+      "jabr_khati": "C",
+      "ihsaa": "A",
+      "hasban2": "F"
+    }
+  },
+  {
+    "student_id": "22-11609573",
+    "semester": 3,
+    "total_hours": 21,
+    "points": 40.5,
+    "gpa": 1.92,
+    "status": "نجاح",
+    "extra_status": "ملحق وCRO",
+    "grades": {
+      "mabadi": "B",
+      "maharat": "F",
+      "tahlil1": "C",
+      "asaleeb2": "B",
+      "jabr_khati": "C",
+      "ihsaa": "C+",
+      "hasban2": "F"
+    }
+  },
+  {
+    "student_id": "31009609",
+    "semester": 3,
+    "total_hours": 21,
+    "points": 38.0,
+    "gpa": 1.8,
+    "status": "نجاح",
+    "extra_status": "ملحق",
+    "grades": {
+      "mabadi": "B+",
+      "maharat": "F",
+      "tahlil1": "F",
+      "asaleeb2": "C",
+      "jabr_khati": "C",
+      "ihsaa": "C+",
+      "hasban2": "C"
+    }
+  },
+  {
+    "student_id": "22-11647274",
+    "semester": 3,
+    "total_hours": 21,
+    "points": 32.0,
+    "gpa": 1.52,
+    "status": "نجاح",
+    "extra_status": "ملحق",
+    "grades": {
+      "mabadi": "B",
+      "maharat": "C",
+      "tahlil1": "F",
+      "asaleeb2": "C+",
+      "jabr_khati": "F",
+      "ihsaa": "B",
+      "hasban2": "F"
+    }
+  },
+  {
+    "student_id": "22-11477839",
+    "semester": 3,
+    "total_hours": 21,
+    "points": 51.0,
+    "gpa": 2.42,
+    "status": "نجاح",
+    "extra_status": "ملحق",
+    "grades": {
+      "mabadi": "B+",
+      "maharat": "C",
+      "tahlil1": "F",
+      "asaleeb2": "B+",
+      "jabr_khati": "C",
+      "ihsaa": "B+",
+      "hasban2": "C"
+    }
+  },
+  {
+    "student_id": "22-11352534",
+    "semester": 3,
+    "total_hours": 21,
+    "points": 48.0,
+    "gpa": 2.28,
+    "status": "نجاح",
+    "extra_status": "ملحق",
+    "grades": {
+      "mabadi": "B",
+      "maharat": "C",
+      "tahlil1": "F",
+      "asaleeb2": "B+",
+      "jabr_khati": "B",
+      "ihsaa": "C",
+      "hasban2": "C"
+    }
+  },
+  {
+    "student_id": "22-11070458",
+    "semester": 3,
+    "total_hours": 21,
+    "points": 59.0,
+    "gpa": 2.8,
+    "status": "نجاح",
+    "extra_status": "",
+    "grades": {
+      "mabadi": "B+",
+      "maharat": "C",
+      "tahlil1": "C",
+      "asaleeb2": "A",
+      "jabr_khati": "B+",
+      "ihsaa": "C",
+      "hasban2": "C"
+    }
+  },
+  {
+    "student_id": "22-22003528",
+    "semester": 3,
+    "total_hours": 21,
+    "points": 40.5,
+    "gpa": 1.92,
+    "status": "نجاح",
+    "extra_status": "ملحق",
+    "grades": {
+      "mabadi": "B+",
+      "maharat": "C",
+      "tahlil1": "C",
+      "asaleeb2": "C",
+      "jabr_khati": "C",
+      "ihsaa": "C",
+      "hasban2": "F"
+    }
+  },
+  {
+    "student_id": "22-11112802",
+    "semester": 3,
+    "total_hours": 21,
+    "points": 54.5,
+    "gpa": 2.59,
+    "status": "نجاح",
+    "extra_status": "ملحق",
+    "grades": {
+      "mabadi": "A",
+      "maharat": "F",
+      "tahlil1": "C",
+      "asaleeb2": "B+",
+      "jabr_khati": "B",
+      "ihsaa": "C",
+      "hasban2": "C+"
+    }
+  },
+  {
+    "student_id": "22-11215965",
+    "semester": 3,
+    "total_hours": 21,
+    "points": 57.5,
+    "gpa": 2.73,
+    "status": "نجاح",
+    "extra_status": "ملحق",
+    "grades": {
+      "mabadi": "B",
+      "maharat": "F",
+      "tahlil1": "C",
+      "asaleeb2": "C",
+      "jabr_khati": "A",
+      "ihsaa": "A",
+      "hasban2": "B+"
+    }
+  },
+  {
+    "student_id": "22-11597862",
+    "semester": 3,
+    "total_hours": 21,
+    "points": 16.5,
+    "gpa": 0.78,
+    "status": "إنذار",
+    "extra_status": "ملحق وCRO",
+    "grades": {
+      "mabadi": "B+",
+      "maharat": "B",
+      "tahlil1": "F",
+      "asaleeb2": "F",
+      "jabr_khati": "F",
+      "ihsaa": "F",
+      "hasban2": "F"
+    }
+  },
+  {
+    "student_id": "31009113",
+    "semester": 3,
+    "total_hours": 21,
+    "points": 33.0,
+    "gpa": 1.57,
+    "status": "إنذار",
+    "extra_status": "ملحق وCRO",
+    "grades": {
+      "mabadi": "B",
+      "maharat": "C",
+      "tahlil1": "F",
+      "asaleeb2": "C",
+      "jabr_khati": "F",
+      "ihsaa": "C",
+      "hasban2": "C"
+    }
+  },
+  {
+    "student_id": "11571787",
+    "semester": 3,
+    "total_hours": 21,
+    "points": 26.5,
+    "gpa": 1.26,
+    "status": "نجاح",
+    "extra_status": "ملحق وCRO",
+    "grades": {
+      "mabadi": "B+",
+      "maharat": "C",
+      "tahlil1": "C",
+      "asaleeb2": "F",
+      "jabr_khati": "F",
+      "ihsaa": "C",
+      "hasban2": "F"
+    }
+  },
+  {
+    "student_id": "31902016",
+    "semester": 3,
+    "total_hours": 21,
+    "points": 24.0,
+    "gpa": 1.14,
+    "status": "نجاح",
+    "extra_status": "ملحق",
+    "grades": {
+      "mabadi": "A",
+      "maharat": "C",
+      "tahlil1": "F",
+      "asaleeb2": "C",
+      "jabr_khati": "غ",
+      "ihsaa": "F",
+      "hasban2": "F"
+    }
+  },
+  {
+    "student_id": "22-11400801",
+    "semester": 3,
+    "total_hours": 21,
+    "points": 45.0,
+    "gpa": 2.14,
+    "status": "نجاح",
+    "extra_status": "ملحق",
+    "grades": {
+      "mabadi": "B+",
+      "maharat": "C+",
+      "tahlil1": "C+",
+      "asaleeb2": "C+",
+      "jabr_khati": "C",
+      "ihsaa": "F",
+      "hasban2": "C"
+    }
+  },
+  {
+    "student_id": "11440803",
+    "semester": 3,
+    "total_hours": 21,
+    "points": 35.0,
+    "gpa": 1.66,
+    "status": "نجاح",
+    "extra_status": "ملحق وCRO",
+    "grades": {
+      "mabadi": "B",
+      "maharat": "F",
+      "tahlil1": "C",
+      "asaleeb2": "C",
+      "jabr_khati": "C",
+      "ihsaa": "F",
+      "hasban2": "C"
+    }
+  },
+  {
+    "student_id": "22-11684734",
+    "semester": 3,
+    "total_hours": 21,
+    "points": 36.0,
+    "gpa": 1.71,
+    "status": "نجاح",
+    "extra_status": "ملحق",
+    "grades": {
+      "mabadi": "B",
+      "maharat": "C",
+      "tahlil1": "F",
+      "asaleeb2": "C",
+      "jabr_khati": "B",
+      "ihsaa": "F",
+      "hasban2": "C"
+    }
+  },
+  {
+    "student_id": "22-22003926",
+    "semester": 3,
+    "total_hours": 21,
+    "points": 37.0,
+    "gpa": 1.76,
+    "status": "نجاح",
+    "extra_status": "",
+    "grades": {
+      "mabadi": "B",
+      "maharat": "C",
+      "tahlil1": "C",
+      "asaleeb2": "ل ي ر",
+      "jabr_khati": "C",
+      "ihsaa": "C",
+      "hasban2": "C"
+    }
+  },
+  {
+    "student_id": "22-11088657",
+    "semester": 3,
+    "total_hours": 21,
+    "points": 39.5,
+    "gpa": 1.88,
+    "status": "نجاح",
+    "extra_status": "ملحق",
+    "grades": {
+      "mabadi": "A",
+      "maharat": "C+",
+      "tahlil1": "C+",
+      "asaleeb2": "ل ي ر",
+      "jabr_khati": "B",
+      "ihsaa": "F",
+      "hasban2": "C"
+    }
+  },
+  {
+    "student_id": "BIT20022",
+    "semester": 3,
+    "total_hours": 21,
+    "points": 24.0,
+    "gpa": 1.14,
+    "status": "إنذار",
+    "extra_status": "ملحق",
+    "grades": {
+      "mabadi": "*C",
+      "maharat": "C",
+      "tahlil1": "*F",
+      "asaleeb2": "*C",
+      "jabr_khati": "*F",
+      "ihsaa": "*C",
+      "hasban2": "*F"
+    }
+  },
+  {
+    "student_id": "BIT20038",
+    "semester": 3,
+    "total_hours": 21,
+    "points": 37.5,
+    "gpa": 1.78,
+    "status": "إنذار",
+    "extra_status": "ملحق وCRO",
+    "grades": {
+      "mabadi": "B",
+      "maharat": "B+",
+      "tahlil1": "C+",
+      "asaleeb2": "C",
+      "jabr_khati": "F",
+      "ihsaa": "F",
+      "hasban2": "C"
+    }
+  },
+  {
+    "student_id": "BIT20047",
+    "semester": 3,
+    "total_hours": 21,
+    "points": 46.0,
+    "gpa": 2.19,
+    "status": "نجاح",
+    "extra_status": "",
+    "grades": {
+      "mabadi": "*C",
+      "maharat": "A",
+      "tahlil1": "*C",
+      "asaleeb2": "*C",
+      "jabr_khati": "C",
+      "ihsaa": "*C",
+      "hasban2": "*C"
+    }
+  },
+  {
+    "student_id": "31044931",
+    "semester": 3,
+    "total_hours": 21,
+    "points": 48.0,
+    "gpa": 2.28,
+    "status": "نجاح",
+    "extra_status": "ملحق وCRO",
+    "grades": {
+      "mabadi": "A",
+      "maharat": "B+",
+      "tahlil1": "C+",
+      "asaleeb2": "C",
+      "jabr_khati": "C",
+      "ihsaa": "F",
+      "hasban2": "C+"
+    }
+  },
+  {
+    "student_id": "22-11392147",
+    "semester": 3,
+    "total_hours": 21,
+    "points": 0.0,
+    "gpa": 0.0,
+    "status": "فصل",
+    "extra_status": "ملحق وCRO",
+    "grades": {
+      "mabadi": "غ",
+      "maharat": "غ",
+      "tahlil1": "غ",
+      "asaleeb2": "غ",
+      "jabr_khati": "غ",
+      "ihsaa": "غ",
+      "hasban2": "غ"
+    }
+  },
+  {
+    "student_id": "22-11064045",
+    "semester": 3,
+    "total_hours": 21,
+    "points": 0.0,
+    "gpa": 0.0,
+    "status": "فصل",
+    "extra_status": "ملحق",
+    "grades": {
+      "mabadi": "غ",
+      "maharat": "غ",
+      "tahlil1": "غ",
+      "asaleeb2": "غ",
+      "jabr_khati": "غ",
+      "ihsaa": "غ",
+      "hasban2": "غ"
+    }
+  },
+  {
+    "student_id": "22-11498174",
+    "semester": 3,
+    "total_hours": 21,
+    "points": 0.0,
+    "gpa": 0.0,
+    "status": "فصل",
+    "extra_status": "ملحق وCRO",
+    "grades": {
+      "mabadi": "غ",
+      "maharat": "غ",
+      "tahlil1": "غ",
+      "asaleeb2": "غ",
+      "jabr_khati": "غ",
+      "ihsaa": "غ",
+      "hasban2": "غ"
+    }
+  },
+  {
+    "student_id": "22-11454004",
+    "semester": 3,
+    "total_hours": 21,
+    "points": 0.0,
+    "gpa": 0.0,
+    "status": "فصل",
+    "extra_status": "ملحق وCRO",
+    "grades": {
+      "mabadi": "غ",
+      "maharat": "غ",
+      "tahlil1": "غ",
+      "asaleeb2": "غ",
+      "jabr_khati": "غ",
+      "ihsaa": "غ",
+      "hasban2": "غ"
+    }
+  },
+  {
+    "student_id": "22-11611967",
+    "semester": 4,
+    "total_hours": 24,
+    "points": 9.0,
+    "gpa": 0.37,
+    "status": "نجاح",
+    "extra_status": "ملحق",
+    "grades": {
+      "buhooth": "F",
+      "tafa3ul": "B",
+      "databases1": "ل ي ر",
+      "tahlil2": "ل ي ر",
+      "hayaakil": "ل ي ر",
+      "oop": "ل ي ر",
+      "ihsaa_tatbiqi": "ل ي ر"
+    }
+  },
+  {
+    "student_id": "11283435",
+    "semester": 4,
+    "total_hours": 24,
+    "points": 68.0,
+    "gpa": 2.83,
+    "status": "نجاح",
+    "extra_status": "",
+    "grades": {
+      "buhooth": "C",
+      "tafa3ul": "A",
+      "databases1": "C+",
+      "tahlil2": "C",
+      "hayaakil": "C",
+      "oop": "B+",
+      "ihsaa_tatbiqi": "A"
+    }
+  },
+  {
+    "student_id": "22-11160529",
+    "semester": 4,
+    "total_hours": 24,
+    "points": 53.5,
+    "gpa": 2.22,
+    "status": "نجاح",
+    "extra_status": "ملحق وCRO",
+    "grades": {
+      "buhooth": "B",
+      "tafa3ul": "B",
+      "databases1": "C+",
+      "tahlil2": "C",
+      "hayaakil": "F",
+      "oop": "B",
+      "ihsaa_tatbiqi": "C+"
+    }
+  },
+  {
+    "student_id": "22-11148243",
+    "semester": 4,
+    "total_hours": 24,
+    "points": 51.0,
+    "gpa": 2.12,
+    "status": "نجاح",
+    "extra_status": "ملحق وCRO",
+    "grades": {
+      "buhooth": "B",
+      "tafa3ul": "B+",
+      "databases1": "B+",
+      "tahlil2": "C+",
+      "hayaakil": "F",
+      "oop": "C+",
+      "ihsaa_tatbiqi": "F"
+    }
+  },
+  {
+    "student_id": "22-11140364",
+    "semester": 4,
+    "total_hours": 24,
+    "points": 66.5,
+    "gpa": 2.77,
+    "status": "نجاح",
+    "extra_status": "",
+    "grades": {
+      "buhooth": "C+",
+      "tafa3ul": "B",
+      "databases1": "B+",
+      "tahlil2": "B+",
+      "hayaakil": "C",
+      "oop": "C+",
+      "ihsaa_tatbiqi": "C+"
+    }
+  },
+  {
+    "student_id": "22-11206603",
+    "semester": 4,
+    "total_hours": 24,
+    "points": 50.5,
+    "gpa": 2.1,
+    "status": "نجاح",
+    "extra_status": "ملحق وCRO",
+    "grades": {
+      "buhooth": "B",
+      "tafa3ul": "C+",
+      "databases1": "C",
+      "tahlil2": "C+",
+      "hayaakil": "C",
+      "oop": "F",
+      "ihsaa_tatbiqi": "B+"
+    }
+  },
+  {
+    "student_id": "22-11135816",
+    "semester": 4,
+    "total_hours": 24,
+    "points": 24.0,
+    "gpa": 1.0,
+    "status": "نجاح",
+    "extra_status": "ملحق وCRO",
+    "grades": {
+      "buhooth": "C",
+      "tafa3ul": "F",
+      "databases1": "B",
+      "tahlil2": "C",
+      "hayaakil": "F",
+      "oop": "F",
+      "ihsaa_tatbiqi": "F"
+    }
+  },
+  {
+    "student_id": "31812624",
+    "semester": 4,
+    "total_hours": 24,
+    "points": 0.0,
+    "gpa": 0.0,
+    "status": "نجاح",
+    "extra_status": "ملحق وCRO",
+    "grades": {
+      "buhooth": "غ",
+      "tafa3ul": "غ",
+      "databases1": "غ",
+      "tahlil2": "غ",
+      "hayaakil": "غ",
+      "oop": "غ",
+      "ihsaa_tatbiqi": "غ"
+    }
+  },
+  {
+    "student_id": "22-11375049",
+    "semester": 4,
+    "total_hours": 24,
+    "points": 51.0,
+    "gpa": 2.12,
+    "status": "نجاح",
+    "extra_status": "ملحق وCRO",
+    "grades": {
+      "buhooth": "F",
+      "tafa3ul": "B",
+      "databases1": "B",
+      "tahlil2": "C",
+      "hayaakil": "C",
+      "oop": "C+",
+      "ihsaa_tatbiqi": "C"
+    }
+  },
+  {
+    "student_id": "22-11054074",
+    "semester": 4,
+    "total_hours": 24,
+    "points": 52.5,
+    "gpa": 2.18,
+    "status": "نجاح",
+    "extra_status": "ملحق وCRO",
+    "grades": {
+      "buhooth": "F",
+      "tafa3ul": "B",
+      "databases1": "B",
+      "tahlil2": "C+",
+      "hayaakil": "C+",
+      "oop": "C",
+      "ihsaa_tatbiqi": "C"
+    }
+  },
+  {
+    "student_id": "22-11066004",
+    "semester": 4,
+    "total_hours": 24,
+    "points": 75.5,
+    "gpa": 3.14,
+    "status": "نجاح",
+    "extra_status": "",
+    "grades": {
+      "buhooth": "C+",
+      "tafa3ul": "B+",
+      "databases1": "B",
+      "tahlil2": "C+",
+      "hayaakil": "B+",
+      "oop": "B",
+      "ihsaa_tatbiqi": "A"
+    }
+  },
+  {
+    "student_id": "31011488",
+    "semester": 4,
+    "total_hours": 21,
+    "points": 28.0,
+    "gpa": 1.33,
+    "status": "نجاح",
+    "extra_status": "وCRO\nبديل وملحق",
+    "grades": {
+      "buhooth": "F",
+      "tafa3ul": "C",
+      "databases1": "ل ي ر",
+      "tahlil2": "I",
+      "hayaakil": "C+",
+      "oop": "F",
+      "ihsaa_tatbiqi": "A"
+    }
+  },
+  {
+    "student_id": "22-11696880",
+    "semester": 4,
+    "total_hours": 24,
+    "points": 39.0,
+    "gpa": 1.62,
+    "status": "نجاح",
+    "extra_status": "ملحق وCRO",
+    "grades": {
+      "buhooth": "B",
+      "tafa3ul": "C",
+      "databases1": "غ",
+      "tahlil2": "غ",
+      "hayaakil": "C+",
+      "oop": "C",
+      "ihsaa_tatbiqi": "C"
+    }
+  },
+  {
+    "student_id": "22-11152289",
+    "semester": 4,
+    "total_hours": 24,
+    "points": 89.0,
+    "gpa": 3.7,
+    "status": "نجاح",
+    "extra_status": "",
+    "grades": {
+      "buhooth": "A",
+      "tafa3ul": "A",
+      "databases1": "A",
+      "tahlil2": "B",
+      "hayaakil": "B+",
+      "oop": "B+",
+      "ihsaa_tatbiqi": "A"
+    }
+  },
+  {
+    "student_id": "22-22002665",
+    "semester": 4,
+    "total_hours": 24,
+    "points": 90.5,
+    "gpa": 3.77,
+    "status": "نجاح",
+    "extra_status": "",
+    "grades": {
+      "buhooth": "A",
+      "tafa3ul": "A",
+      "databases1": "A",
+      "tahlil2": "B+",
+      "hayaakil": "B+",
+      "oop": "B+",
+      "ihsaa_tatbiqi": "A"
+    }
+  },
+  {
+    "student_id": "22-11299076",
+    "semester": 4,
+    "total_hours": 24,
+    "points": 45.0,
+    "gpa": 1.87,
+    "status": "نجاح",
+    "extra_status": "ملحق وCRO",
+    "grades": {
+      "buhooth": "F",
+      "tafa3ul": "C",
+      "databases1": "B+",
+      "tahlil2": "C",
+      "hayaakil": "غ",
+      "oop": "C+",
+      "ihsaa_tatbiqi": "B"
+    }
+  },
+  {
+    "student_id": "31023351",
+    "semester": 4,
+    "total_hours": 24,
+    "points": 23.0,
+    "gpa": 0.95,
+    "status": "نجاح",
+    "extra_status": "ملحق وCRO",
+    "grades": {
+      "buhooth": "F",
+      "tafa3ul": "C+",
+      "databases1": "C",
+      "tahlil2": "C+",
+      "hayaakil": "F",
+      "oop": "F",
+      "ihsaa_tatbiqi": "F"
+    }
+  },
+  {
+    "student_id": "11429955",
+    "semester": 4,
+    "total_hours": 24,
+    "points": 73.5,
+    "gpa": 3.06,
+    "status": "نجاح",
+    "extra_status": "CRO",
+    "grades": {
+      "buhooth": "C",
+      "tafa3ul": "B",
+      "databases1": "A",
+      "tahlil2": "B",
+      "hayaakil": "B",
+      "oop": "B+",
+      "ihsaa_tatbiqi": "C+"
+    }
+  },
+  {
+    "student_id": "22-31012333",
+    "semester": 4,
+    "total_hours": 24,
+    "points": 52.0,
+    "gpa": 2.16,
+    "status": "نجاح",
+    "extra_status": "ملحق وCRO",
+    "grades": {
+      "buhooth": "C+",
+      "tafa3ul": "C+",
+      "databases1": "B",
+      "tahlil2": "C+",
+      "hayaakil": "C+",
+      "oop": "F",
+      "ihsaa_tatbiqi": "C+"
+    }
+  },
+  {
+    "student_id": "22-32002471",
+    "semester": 4,
+    "total_hours": 24,
+    "points": 55.0,
+    "gpa": 2.29,
+    "status": "نجاح",
+    "extra_status": "CRO",
+    "grades": {
+      "buhooth": "B",
+      "tafa3ul": "B+",
+      "databases1": "B",
+      "tahlil2": "ل ي ر",
+      "hayaakil": "C",
+      "oop": "C",
+      "ihsaa_tatbiqi": "C+"
+    }
+  },
+  {
+    "student_id": "31004725",
+    "semester": 4,
+    "total_hours": 24,
+    "points": 57.0,
+    "gpa": 2.37,
+    "status": "نجاح",
+    "extra_status": "",
+    "grades": {
+      "buhooth": "C+",
+      "tafa3ul": "C+",
+      "databases1": "C",
+      "tahlil2": "C+",
+      "hayaakil": "C",
+      "oop": "C",
+      "ihsaa_tatbiqi": "B+"
+    }
+  },
+  {
+    "student_id": "22-11594076",
+    "semester": 4,
+    "total_hours": 24,
+    "points": 54.0,
+    "gpa": 2.25,
+    "status": "نجاح",
+    "extra_status": "CRO",
+    "grades": {
+      "buhooth": "B",
+      "tafa3ul": "B",
+      "databases1": "C",
+      "tahlil2": "C",
+      "hayaakil": "C",
+      "oop": "C",
+      "ihsaa_tatbiqi": "C"
+    }
+  },
+  {
+    "student_id": "31901579",
+    "semester": 4,
+    "total_hours": 24,
+    "points": 48.0,
+    "gpa": 2.0,
+    "status": "نجاح",
+    "extra_status": "",
+    "grades": {
+      "buhooth": "*C",
+      "tafa3ul": "*C",
+      "databases1": "*C",
+      "tahlil2": "*C",
+      "hayaakil": "*C",
+      "oop": "C",
+      "ihsaa_tatbiqi": "*C"
+    }
+  },
+  {
+    "student_id": "22-11035851",
+    "semester": 4,
+    "total_hours": 24,
+    "points": 40.0,
+    "gpa": 1.66,
+    "status": "نجاح",
+    "extra_status": "ملحق وCRO",
+    "grades": {
+      "buhooth": "C",
+      "tafa3ul": "C+",
+      "databases1": "C",
+      "tahlil2": "B+",
+      "hayaakil": "F",
+      "oop": "C",
+      "ihsaa_tatbiqi": "F"
+    }
+  },
+  {
+    "student_id": "22-11115298",
+    "semester": 4,
+    "total_hours": 24,
+    "points": 28.0,
+    "gpa": 1.16,
+    "status": "نجاح",
+    "extra_status": "ملحق وCRO",
+    "grades": {
+      "buhooth": "F",
+      "tafa3ul": "C",
+      "databases1": "C",
+      "tahlil2": "C",
+      "hayaakil": "F",
+      "oop": "C",
+      "ihsaa_tatbiqi": "F"
+    }
+  },
+  {
+    "student_id": "31801820",
+    "semester": 4,
+    "total_hours": 24,
+    "points": 28.0,
+    "gpa": 1.16,
+    "status": "نجاح",
+    "extra_status": "ملحق وCRO",
+    "grades": {
+      "buhooth": "A",
+      "tafa3ul": "C",
+      "databases1": "C+",
+      "tahlil2": "ل ي ر",
+      "hayaakil": "F",
+      "oop": "F",
+      "ihsaa_tatbiqi": "ل ي ر"
+    }
+  },
+  {
+    "student_id": "22-11403839",
+    "semester": 4,
+    "total_hours": 24,
+    "points": 12.0,
+    "gpa": 0.5,
+    "status": "نجاح",
+    "extra_status": "ملحق وCRO",
+    "grades": {
+      "buhooth": "F",
+      "tafa3ul": "C",
+      "databases1": "F",
+      "tahlil2": "C",
+      "hayaakil": "F",
+      "oop": "F",
+      "ihsaa_tatbiqi": "F"
+    }
+  },
+  {
+    "student_id": "22-11402785",
+    "semester": 4,
+    "total_hours": 24,
+    "points": 26.0,
+    "gpa": 1.08,
+    "status": "نجاح",
+    "extra_status": "ملحق وCRO",
+    "grades": {
+      "buhooth": "C",
+      "tafa3ul": "C",
+      "databases1": "C",
+      "tahlil2": "C",
+      "hayaakil": "F",
+      "oop": "F",
+      "ihsaa_tatbiqi": "F"
+    }
+  },
+  {
+    "student_id": "22-32005171",
+    "semester": 4,
+    "total_hours": 24,
+    "points": 69.0,
+    "gpa": 2.87,
+    "status": "نجاح",
+    "extra_status": "ملحق وCRO",
+    "grades": {
+      "buhooth": "A",
+      "tafa3ul": "A",
+      "databases1": "B",
+      "tahlil2": "B",
+      "hayaakil": "A",
+      "oop": "C",
+      "ihsaa_tatbiqi": "F"
+    }
+  },
+  {
+    "student_id": "22-31017289",
+    "semester": 4,
+    "total_hours": 24,
+    "points": 56.0,
+    "gpa": 2.33,
+    "status": "نجاح",
+    "extra_status": "ملحق",
+    "grades": {
+      "buhooth": "A",
+      "tafa3ul": "C+",
+      "databases1": "C",
+      "tahlil2": "B+",
+      "hayaakil": "C+",
+      "oop": "C",
+      "ihsaa_tatbiqi": "F"
+    }
+  },
+  {
+    "student_id": "22-32007194",
+    "semester": 4,
+    "total_hours": 24,
+    "points": 81.5,
+    "gpa": 3.39,
+    "status": "نجاح",
+    "extra_status": "CRO",
+    "grades": {
+      "buhooth": "B+",
+      "tafa3ul": "C+",
+      "databases1": "B+",
+      "tahlil2": "A",
+      "hayaakil": "B+",
+      "oop": "A",
+      "ihsaa_tatbiqi": "C+"
+    }
+  },
+  {
+    "student_id": "22-11207520",
+    "semester": 4,
+    "total_hours": 24,
+    "points": 33.0,
+    "gpa": 1.37,
+    "status": "نجاح",
+    "extra_status": "ملحق",
+    "grades": {
+      "buhooth": "F",
+      "tafa3ul": "C",
+      "databases1": "B",
+      "tahlil2": "B",
+      "hayaakil": "F",
+      "oop": "F",
+      "ihsaa_tatbiqi": "C"
+    }
+  },
+  {
+    "student_id": "22-11421487",
+    "semester": 4,
+    "total_hours": 24,
+    "points": 82.0,
+    "gpa": 3.41,
+    "status": "نجاح",
+    "extra_status": "",
+    "grades": {
+      "buhooth": "B+",
+      "tafa3ul": "B",
+      "databases1": "B+",
+      "tahlil2": "A",
+      "hayaakil": "C+",
+      "oop": "A",
+      "ihsaa_tatbiqi": "B+"
+    }
+  },
+  {
+    "student_id": "31810865",
+    "semester": 4,
+    "total_hours": 24,
+    "points": 79.0,
+    "gpa": 3.29,
+    "status": "نجاح",
+    "extra_status": "",
+    "grades": {
+      "buhooth": "B+",
+      "tafa3ul": "B",
+      "databases1": "B+",
+      "tahlil2": "B+",
+      "hayaakil": "B",
+      "oop": "B+",
+      "ihsaa_tatbiqi": "B"
+    }
+  },
+  {
+    "student_id": "22-11383898",
+    "semester": 4,
+    "total_hours": 24,
+    "points": 53.5,
+    "gpa": 2.22,
+    "status": "نجاح",
+    "extra_status": "ملحق",
+    "grades": {
+      "buhooth": "A",
+      "tafa3ul": "B",
+      "databases1": "A",
+      "tahlil2": "B+",
+      "hayaakil": "F",
+      "oop": "F",
+      "ihsaa_tatbiqi": "C"
+    }
+  },
+  {
+    "student_id": "22-11610067",
+    "semester": 4,
+    "total_hours": 24,
+    "points": 27.5,
+    "gpa": 1.14,
+    "status": "نجاح",
+    "extra_status": "ملحق وCRO",
+    "grades": {
+      "buhooth": "C",
+      "tafa3ul": "C",
+      "databases1": "C",
+      "tahlil2": "C+",
+      "hayaakil": "F",
+      "oop": "F",
+      "ihsaa_tatbiqi": "F"
+    }
+  },
+  {
+    "student_id": "22-11679876",
+    "semester": 4,
+    "total_hours": 24,
+    "points": 31.0,
+    "gpa": 1.29,
+    "status": "نجاح",
+    "extra_status": "ملحق وCRO",
+    "grades": {
+      "buhooth": "C",
+      "tafa3ul": "C",
+      "databases1": "C+",
+      "tahlil2": "B",
+      "hayaakil": "F",
+      "oop": "F",
+      "ihsaa_tatbiqi": "F"
+    }
+  },
+  {
+    "student_id": "31009648",
+    "semester": 4,
+    "total_hours": 24,
+    "points": 47.0,
+    "gpa": 1.95,
+    "status": "نجاح",
+    "extra_status": "ملحق وCRO",
+    "grades": {
+      "buhooth": "B",
+      "tafa3ul": "C+",
+      "databases1": "B",
+      "tahlil2": "B+",
+      "hayaakil": "F",
+      "oop": "C",
+      "ihsaa_tatbiqi": "F"
+    }
+  },
+  {
+    "student_id": "11317272",
+    "semester": 4,
+    "total_hours": 24,
+    "points": 23.0,
+    "gpa": 0.95,
+    "status": "نجاح",
+    "extra_status": "ملحق وCRO",
+    "grades": {
+      "buhooth": "C",
+      "tafa3ul": "B",
+      "databases1": "C",
+      "tahlil2": "F",
+      "hayaakil": "F",
+      "oop": "F",
+      "ihsaa_tatbiqi": "F"
+    }
+  },
+  {
+    "student_id": "22-11036773",
+    "semester": 4,
+    "total_hours": 24,
+    "points": 75.5,
+    "gpa": 3.14,
+    "status": "نجاح",
+    "extra_status": "CRO",
+    "grades": {
+      "buhooth": "C+",
+      "tafa3ul": "B+",
+      "databases1": "B",
+      "tahlil2": "A",
+      "hayaakil": "A",
+      "oop": "C+",
+      "ihsaa_tatbiqi": "C+"
+    }
+  },
+  {
+    "student_id": "22-11270915",
+    "semester": 4,
+    "total_hours": 24,
+    "points": 53.0,
+    "gpa": 2.2,
+    "status": "نجاح",
+    "extra_status": "ملحق وCRO",
+    "grades": {
+      "buhooth": "C",
+      "tafa3ul": "A",
+      "databases1": "C+",
+      "tahlil2": "B",
+      "hayaakil": "A",
+      "oop": "F",
+      "ihsaa_tatbiqi": "F"
+    }
+  },
+  {
+    "student_id": "22-11025286",
+    "semester": 4,
+    "total_hours": 24,
+    "points": 23.0,
+    "gpa": 0.95,
+    "status": "نجاح",
+    "extra_status": "ملحق وCRO",
+    "grades": {
+      "buhooth": "B",
+      "tafa3ul": "C",
+      "databases1": "غ",
+      "tahlil2": "ل ي ر",
+      "hayaakil": "F",
+      "oop": "C",
+      "ihsaa_tatbiqi": "F"
+    }
+  },
+  {
+    "student_id": "22-22003442",
+    "semester": 4,
+    "total_hours": 24,
+    "points": 26.0,
+    "gpa": 1.08,
+    "status": "نجاح",
+    "extra_status": "ملحق وCRO",
+    "grades": {
+      "buhooth": "F",
+      "tafa3ul": "C",
+      "databases1": "C",
+      "tahlil2": "C",
+      "hayaakil": "F",
+      "oop": "F",
+      "ihsaa_tatbiqi": "C"
+    }
+  },
+  {
+    "student_id": "22-11134792",
+    "semester": 4,
+    "total_hours": 24,
+    "points": 65.5,
+    "gpa": 2.72,
+    "status": "نجاح",
+    "extra_status": "",
+    "grades": {
+      "buhooth": "B+",
+      "tafa3ul": "C+",
+      "databases1": "B",
+      "tahlil2": "C+",
+      "hayaakil": "C+",
+      "oop": "B",
+      "ihsaa_tatbiqi": "C"
+    }
+  },
+  {
+    "student_id": "22-11299812",
+    "semester": 4,
+    "total_hours": 24,
+    "points": 29.0,
+    "gpa": 1.2,
+    "status": "نجاح",
+    "extra_status": "ملحق وCRO",
+    "grades": {
+      "buhooth": "F",
+      "tafa3ul": "C+",
+      "databases1": "B+",
+      "tahlil2": "C+",
+      "hayaakil": "F",
+      "oop": "F",
+      "ihsaa_tatbiqi": "F"
+    }
+  },
+  {
+    "student_id": "22-31009477",
+    "semester": 4,
+    "total_hours": 24,
+    "points": 29.0,
+    "gpa": 1.2,
+    "status": "نجاح",
+    "extra_status": "ملحق وCRO",
+    "grades": {
+      "buhooth": "C",
+      "tafa3ul": "C+",
+      "databases1": "C",
+      "tahlil2": "C+",
+      "hayaakil": "F",
+      "oop": "F",
+      "ihsaa_tatbiqi": "F"
+    }
+  },
+  {
+    "student_id": "22-11589663",
+    "semester": 4,
+    "total_hours": 24,
+    "points": 56.5,
+    "gpa": 2.35,
+    "status": "نجاح",
+    "extra_status": "ملحق وCRO",
+    "grades": {
+      "buhooth": "C",
+      "tafa3ul": "B",
+      "databases1": "B",
+      "tahlil2": "C+",
+      "hayaakil": "C",
+      "oop": "B+",
+      "ihsaa_tatbiqi": "F"
+    }
+  },
+  {
+    "student_id": "22-11021721",
+    "semester": 4,
+    "total_hours": 24,
+    "points": 31.0,
+    "gpa": 1.29,
+    "status": "نجاح",
+    "extra_status": "ملحق وCRO",
+    "grades": {
+      "buhooth": "F",
+      "tafa3ul": "C+",
+      "databases1": "C",
+      "tahlil2": "C+",
+      "hayaakil": "C",
+      "oop": "F",
+      "ihsaa_tatbiqi": "F"
+    }
+  },
+  {
+    "student_id": "22-22002645",
+    "semester": 4,
+    "total_hours": 24,
+    "points": 50.0,
+    "gpa": 2.08,
+    "status": "نجاح",
+    "extra_status": "ملحق وCRO",
+    "grades": {
+      "buhooth": "B",
+      "tafa3ul": "C+",
+      "databases1": "B",
+      "tahlil2": "C+",
+      "hayaakil": "C",
+      "oop": "F",
+      "ihsaa_tatbiqi": "C"
+    }
+  },
+  {
+    "student_id": "22-11643135",
+    "semester": 4,
+    "total_hours": 24,
+    "points": 44.5,
+    "gpa": 1.85,
+    "status": "نجاح",
+    "extra_status": "ملحق وCRO",
+    "grades": {
+      "buhooth": "B+",
+      "tafa3ul": "B+",
+      "databases1": "C",
+      "tahlil2": "C+",
+      "hayaakil": "F",
+      "oop": "C",
+      "ihsaa_tatbiqi": "F"
+    }
+  },
+  {
+    "student_id": "31018130",
+    "semester": 4,
+    "total_hours": 24,
+    "points": 47.5,
+    "gpa": 1.97,
+    "status": "نجاح",
+    "extra_status": "CRO",
+    "grades": {
+      "buhooth": "B",
+      "tafa3ul": "B",
+      "databases1": "ل ي ر",
+      "tahlil2": "C+",
+      "hayaakil": "C",
+      "oop": "C",
+      "ihsaa_tatbiqi": "C"
+    }
+  },
+  {
+    "student_id": "31027796",
+    "semester": 4,
+    "total_hours": 24,
+    "points": 58.5,
+    "gpa": 2.43,
+    "status": "نجاح",
+    "extra_status": "CRO",
+    "grades": {
+      "buhooth": "C+",
+      "tafa3ul": "B+",
+      "databases1": "C",
+      "tahlil2": "C+",
+      "hayaakil": "C",
+      "oop": "C",
+      "ihsaa_tatbiqi": "B"
+    }
+  },
+  {
+    "student_id": "22-11674735",
+    "semester": 4,
+    "total_hours": 24,
+    "points": 27.5,
+    "gpa": 1.14,
+    "status": "نجاح",
+    "extra_status": "ملحق وCRO",
+    "grades": {
+      "buhooth": "F",
+      "tafa3ul": "C+",
+      "databases1": "ل ي ر",
+      "tahlil2": "C",
+      "hayaakil": "F",
+      "oop": "C",
+      "ihsaa_tatbiqi": "C"
+    }
+  },
+  {
+    "student_id": "22-11633135",
+    "semester": 4,
+    "total_hours": 0,
+    "points": 0.0,
+    "gpa": 0.0,
+    "status": "نجاح",
+    "extra_status": "بديل وCRO",
+    "grades": {
+      "buhooth": "I",
+      "tafa3ul": "I",
+      "databases1": "I",
+      "tahlil2": "I",
+      "hayaakil": "I",
+      "oop": "I",
+      "ihsaa_tatbiqi": "I"
+    }
+  },
+  {
+    "student_id": "22-11484747",
+    "semester": 4,
+    "total_hours": 24,
+    "points": 29.0,
+    "gpa": 1.2,
+    "status": "نجاح",
+    "extra_status": "ملحق وCRO",
+    "grades": {
+      "buhooth": "C",
+      "tafa3ul": "C+",
+      "databases1": "C",
+      "tahlil2": "C+",
+      "hayaakil": "F",
+      "oop": "F",
+      "ihsaa_tatbiqi": "F"
+    }
+  },
+  {
+    "student_id": "31804615",
+    "semester": 4,
+    "total_hours": 24,
+    "points": 27.5,
+    "gpa": 1.14,
+    "status": "نجاح",
+    "extra_status": "ملحق وCRO",
+    "grades": {
+      "buhooth": "C",
+      "tafa3ul": "C",
+      "databases1": "F",
+      "tahlil2": "C+",
+      "hayaakil": "C",
+      "oop": "F",
+      "ihsaa_tatbiqi": "F"
+    }
+  },
+  {
+    "student_id": "22-11465336",
+    "semester": 4,
+    "total_hours": 24,
+    "points": 23.5,
+    "gpa": 0.97,
+    "status": "نجاح",
+    "extra_status": "ملحق وCRO",
+    "grades": {
+      "buhooth": "C",
+      "tafa3ul": "F",
+      "databases1": "C+",
+      "tahlil2": "C+",
+      "hayaakil": "F",
+      "oop": "F",
+      "ihsaa_tatbiqi": "F"
+    }
+  },
+  {
+    "student_id": "31804709",
+    "semester": 4,
+    "total_hours": 24,
+    "points": 28.5,
+    "gpa": 1.18,
+    "status": "نجاح",
+    "extra_status": "ملحق وCRO",
+    "grades": {
+      "buhooth": "F",
+      "tafa3ul": "B+",
+      "databases1": "C+",
+      "tahlil2": "ل ي ر",
+      "hayaakil": "C",
+      "oop": "F",
+      "ihsaa_tatbiqi": "F"
+    }
+  },
+  {
+    "student_id": "22-11033429",
+    "semester": 4,
+    "total_hours": 24,
+    "points": 21.0,
+    "gpa": 0.87,
+    "status": "نجاح",
+    "extra_status": "ملحق وCRO",
+    "grades": {
+      "buhooth": "C+",
+      "tafa3ul": "C+",
+      "databases1": "F",
+      "tahlil2": "C",
+      "hayaakil": "F",
+      "oop": "F",
+      "ihsaa_tatbiqi": "F"
+    }
+  },
+  {
+    "student_id": "22-11315841",
+    "semester": 4,
+    "total_hours": 24,
+    "points": 43.5,
+    "gpa": 1.81,
+    "status": "نجاح",
+    "extra_status": "ملحق وCRO",
+    "grades": {
+      "buhooth": "B",
+      "tafa3ul": "B",
+      "databases1": "C+",
+      "tahlil2": "C+",
+      "hayaakil": "F",
+      "oop": "C",
+      "ihsaa_tatbiqi": "F"
+    }
+  },
+  {
+    "student_id": "22-32006817",
+    "semester": 4,
+    "total_hours": 24,
+    "points": 66.5,
+    "gpa": 2.77,
+    "status": "نجاح",
+    "extra_status": "CRO",
+    "grades": {
+      "buhooth": "B",
+      "tafa3ul": "C",
+      "databases1": "A",
+      "tahlil2": "C+",
+      "hayaakil": "C",
+      "oop": "B+",
+      "ihsaa_tatbiqi": "C"
+    }
+  },
+  {
+    "student_id": "31902035",
+    "semester": 4,
+    "total_hours": 24,
+    "points": 32.5,
+    "gpa": 1.35,
+    "status": "نجاح",
+    "extra_status": "ملحق وCRO",
+    "grades": {
+      "buhooth": "غ",
+      "tafa3ul": "B+",
+      "databases1": "B",
+      "tahlil2": "غ",
+      "hayaakil": "غ",
+      "oop": "C+",
+      "ihsaa_tatbiqi": "F"
+    }
+  },
+  {
+    "student_id": "11528992",
+    "semester": 4,
+    "total_hours": 24,
+    "points": 23.0,
+    "gpa": 0.95,
+    "status": "نجاح",
+    "extra_status": "ملحق وCRO",
+    "grades": {
+      "buhooth": "F",
+      "tafa3ul": "C",
+      "databases1": "C",
+      "tahlil2": "B",
+      "hayaakil": "F",
+      "oop": "F",
+      "ihsaa_tatbiqi": "F"
+    }
+  },
+  {
+    "student_id": "11029362",
+    "semester": 4,
+    "total_hours": 24,
+    "points": 64.0,
+    "gpa": 2.66,
+    "status": "نجاح",
+    "extra_status": "CRO",
+    "grades": {
+      "buhooth": "A",
+      "tafa3ul": "C",
+      "databases1": "B",
+      "tahlil2": "ل ي ر",
+      "hayaakil": "C",
+      "oop": "B+",
+      "ihsaa_tatbiqi": "A"
+    }
+  },
+  {
+    "student_id": "22-11179850",
+    "semester": 4,
+    "total_hours": 24,
+    "points": 48.0,
+    "gpa": 2.0,
+    "status": "نجاح",
+    "extra_status": "ملحق وCRO",
+    "grades": {
+      "buhooth": "C",
+      "tafa3ul": "C",
+      "databases1": "B",
+      "tahlil2": "C",
+      "hayaakil": "C+",
+      "oop": "C",
+      "ihsaa_tatbiqi": "F"
+    }
+  },
+  {
+    "student_id": "22-11097142",
+    "semester": 4,
+    "total_hours": 24,
+    "points": 57.0,
+    "gpa": 2.37,
+    "status": "نجاح",
+    "extra_status": "ملحق وCRO",
+    "grades": {
+      "buhooth": "C",
+      "tafa3ul": "C+",
+      "databases1": "B",
+      "tahlil2": "C+",
+      "hayaakil": "C+",
+      "oop": "B+",
+      "ihsaa_tatbiqi": "F"
+    }
+  },
+  {
+    "student_id": "22-11609573",
+    "semester": 4,
+    "total_hours": 24,
+    "points": 41.5,
+    "gpa": 1.72,
+    "status": "نجاح",
+    "extra_status": "ملحق وCRO",
+    "grades": {
+      "buhooth": "B",
+      "tafa3ul": "B",
+      "databases1": "F",
+      "tahlil2": "C+",
+      "hayaakil": "C+",
+      "oop": "F",
+      "ihsaa_tatbiqi": "C"
+    }
+  },
+  {
+    "student_id": "31009609",
+    "semester": 4,
+    "total_hours": 24,
+    "points": 26.0,
+    "gpa": 1.08,
+    "status": "نجاح",
+    "extra_status": "ملحق وCRO",
+    "grades": {
+      "buhooth": "F",
+      "tafa3ul": "C",
+      "databases1": "B",
+      "tahlil2": "ل ي ر",
+      "hayaakil": "C",
+      "oop": "F",
+      "ihsaa_tatbiqi": "ل ي ر"
+    }
+  },
+  {
+    "student_id": "22-11647274",
+    "semester": 4,
+    "total_hours": 24,
+    "points": 31.5,
+    "gpa": 1.31,
+    "status": "نجاح",
+    "extra_status": "ملحق وCRO",
+    "grades": {
+      "buhooth": "F",
+      "tafa3ul": "C",
+      "databases1": "C",
+      "tahlil2": "C+",
+      "hayaakil": "C+",
+      "oop": "F",
+      "ihsaa_tatbiqi": "F"
+    }
+  },
+  {
+    "student_id": "22-11477839",
+    "semester": 4,
+    "total_hours": 24,
+    "points": 65.5,
+    "gpa": 2.72,
+    "status": "نجاح",
+    "extra_status": "CRO",
+    "grades": {
+      "buhooth": "B",
+      "tafa3ul": "B",
+      "databases1": "B",
+      "tahlil2": "C+",
+      "hayaakil": "C+",
+      "oop": "B",
+      "ihsaa_tatbiqi": "C"
+    }
+  },
+  {
+    "student_id": "22-11352534",
+    "semester": 4,
+    "total_hours": 24,
+    "points": 65.0,
+    "gpa": 2.7,
+    "status": "نجاح",
+    "extra_status": "CRO",
+    "grades": {
+      "buhooth": "C",
+      "tafa3ul": "C+",
+      "databases1": "B+",
+      "tahlil2": "C+",
+      "hayaakil": "C+",
+      "oop": "B+",
+      "ihsaa_tatbiqi": "C"
+    }
+  },
+  {
+    "student_id": "22-11070458",
+    "semester": 4,
+    "total_hours": 24,
+    "points": 74.0,
+    "gpa": 3.08,
+    "status": "نجاح",
+    "extra_status": "",
+    "grades": {
+      "buhooth": "A",
+      "tafa3ul": "B",
+      "databases1": "B+",
+      "tahlil2": "B",
+      "hayaakil": "B",
+      "oop": "B",
+      "ihsaa_tatbiqi": "C"
+    }
+  },
+  {
+    "student_id": "22-22003528",
+    "semester": 4,
+    "total_hours": 24,
+    "points": 39.0,
+    "gpa": 1.62,
+    "status": "نجاح",
+    "extra_status": "ملحق وCRO",
+    "grades": {
+      "buhooth": "C",
+      "tafa3ul": "C+",
+      "databases1": "C+",
+      "tahlil2": "C+",
+      "hayaakil": "F",
+      "oop": "C",
+      "ihsaa_tatbiqi": "F"
+    }
+  },
+  {
+    "student_id": "22-11112802",
+    "semester": 4,
+    "total_hours": 24,
+    "points": 62.5,
+    "gpa": 2.6,
+    "status": "نجاح",
+    "extra_status": "CRO",
+    "grades": {
+      "buhooth": "C+",
+      "tafa3ul": "B",
+      "databases1": "B+",
+      "tahlil2": "C",
+      "hayaakil": "C",
+      "oop": "B",
+      "ihsaa_tatbiqi": "C"
+    }
+  },
+  {
+    "student_id": "22-11215965",
+    "semester": 4,
+    "total_hours": 24,
+    "points": 36.5,
+    "gpa": 1.52,
+    "status": "نجاح",
+    "extra_status": "ملحق وCRO",
+    "grades": {
+      "buhooth": "B",
+      "tafa3ul": "C+",
+      "databases1": "ل ي ر",
+      "tahlil2": "ل ي ر",
+      "hayaakil": "C",
+      "oop": "B",
+      "ihsaa_tatbiqi": "F"
+    }
+  },
+  {
+    "student_id": "22-11597862",
+    "semester": 4,
+    "total_hours": 24,
+    "points": 29.0,
+    "gpa": 1.2,
+    "status": "نجاح",
+    "extra_status": "ملحق وCRO",
+    "grades": {
+      "buhooth": "C",
+      "tafa3ul": "C+",
+      "databases1": "C",
+      "tahlil2": "C+",
+      "hayaakil": "F",
+      "oop": "F",
+      "ihsaa_tatbiqi": "F"
+    }
+  },
+  {
+    "student_id": "31009113",
+    "semester": 4,
+    "total_hours": 24,
+    "points": 39.0,
+    "gpa": 1.62,
+    "status": "نجاح",
+    "extra_status": "ملحق وCRO",
+    "grades": {
+      "buhooth": "C",
+      "tafa3ul": "B",
+      "databases1": "C+",
+      "tahlil2": "C",
+      "hayaakil": "F",
+      "oop": "C",
+      "ihsaa_tatbiqi": "F"
+    }
+  },
+  {
+    "student_id": "11571787",
+    "semester": 4,
+    "total_hours": 24,
+    "points": 34.5,
+    "gpa": 1.43,
+    "status": "نجاح",
+    "extra_status": "ملحق وCRO",
+    "grades": {
+      "buhooth": "C",
+      "tafa3ul": "C+",
+      "databases1": "B",
+      "tahlil2": "B",
+      "hayaakil": "F",
+      "oop": "F",
+      "ihsaa_tatbiqi": "F"
+    }
+  },
+  {
+    "student_id": "31902016",
+    "semester": 4,
+    "total_hours": 24,
+    "points": 24.0,
+    "gpa": 1.0,
+    "status": "نجاح",
+    "extra_status": "ملحق وCRO",
+    "grades": {
+      "buhooth": "غ",
+      "tafa3ul": "A",
+      "databases1": "ل ي ر",
+      "tahlil2": "C",
+      "hayaakil": "ل ي ر",
+      "oop": "غ",
+      "ihsaa_tatbiqi": "C"
+    }
+  },
+  {
+    "student_id": "22-11400801",
+    "semester": 4,
+    "total_hours": 24,
+    "points": 31.0,
+    "gpa": 1.29,
+    "status": "نجاح",
+    "extra_status": "ملحق وCRO",
+    "grades": {
+      "buhooth": "C+",
+      "tafa3ul": "C+",
+      "databases1": "C",
+      "tahlil2": "ل ي ر",
+      "hayaakil": "F",
+      "oop": "C",
+      "ihsaa_tatbiqi": "ل ي ر"
+    }
+  },
+  {
+    "student_id": "11440803",
+    "semester": 4,
+    "total_hours": 24,
+    "points": 27.5,
+    "gpa": 1.14,
+    "status": "نجاح",
+    "extra_status": "ملحق وCRO",
+    "grades": {
+      "buhooth": "C+",
+      "tafa3ul": "C",
+      "databases1": "C",
+      "tahlil2": "C",
+      "hayaakil": "F",
+      "oop": "F",
+      "ihsaa_tatbiqi": "F"
+    }
+  },
+  {
+    "student_id": "22-11684734",
+    "semester": 4,
+    "total_hours": 24,
+    "points": 22.0,
+    "gpa": 0.91,
+    "status": "نجاح",
+    "extra_status": "ملحق وCRO",
+    "grades": {
+      "buhooth": "F",
+      "tafa3ul": "C",
+      "databases1": "C",
+      "tahlil2": "F",
+      "hayaakil": "C",
+      "oop": "F",
+      "ihsaa_tatbiqi": "F"
+    }
+  },
+  {
+    "student_id": "22-22003926",
+    "semester": 4,
+    "total_hours": 24,
+    "points": 48.0,
+    "gpa": 2.0,
+    "status": "نجاح",
+    "extra_status": "CRO",
+    "grades": {
+      "buhooth": "C",
+      "tafa3ul": "B+",
+      "databases1": "ل ي ر",
+      "tahlil2": "C+",
+      "hayaakil": "C+",
+      "oop": "C",
+      "ihsaa_tatbiqi": "C"
+    }
+  },
+  {
+    "student_id": "22-11392147",
+    "semester": 4,
+    "total_hours": 24,
+    "points": 0.0,
+    "gpa": 0.0,
+    "status": "نجاح",
+    "extra_status": "ملحق وCRO",
+    "grades": {
+      "buhooth": "غ",
+      "tafa3ul": "غ",
+      "databases1": "غ",
+      "tahlil2": "غ",
+      "hayaakil": "غ",
+      "oop": "غ",
+      "ihsaa_tatbiqi": "غ"
+    }
+  },
+  {
+    "student_id": "22-11088657",
+    "semester": 4,
+    "total_hours": 24,
+    "points": 15.0,
+    "gpa": 0.62,
+    "status": "نجاح",
+    "extra_status": "CRO",
+    "grades": {
+      "buhooth": "B",
+      "tafa3ul": "C",
+      "databases1": "ل ي ر",
+      "tahlil2": "ل ي ر",
+      "hayaakil": "ل ي ر",
+      "oop": "ل ي ر",
+      "ihsaa_tatbiqi": "ل ي ر"
+    }
+  },
+  {
+    "student_id": "BIT20022",
+    "semester": 4,
+    "total_hours": 24,
+    "points": 24.0,
+    "gpa": 1.0,
+    "status": "نجاح",
+    "extra_status": "ملحق وCRO",
+    "grades": {
+      "buhooth": "F",
+      "tafa3ul": "B+",
+      "databases1": "F",
+      "tahlil2": "C+",
+      "hayaakil": "F",
+      "oop": "F",
+      "ihsaa_tatbiqi": "C"
+    }
+  },
+  {
+    "student_id": "22-11064045",
+    "semester": 4,
+    "total_hours": 24,
+    "points": 0.0,
+    "gpa": 0.0,
+    "status": "نجاح",
+    "extra_status": "ملحق وCRO",
+    "grades": {
+      "buhooth": "غ",
+      "tafa3ul": "غ",
+      "databases1": "غ",
+      "tahlil2": "غ",
+      "hayaakil": "غ",
+      "oop": "غ",
+      "ihsaa_tatbiqi": "غ"
+    }
+  },
+  {
+    "student_id": "22-11498174",
+    "semester": 4,
+    "total_hours": 24,
+    "points": 0.0,
+    "gpa": 0.0,
+    "status": "نجاح",
+    "extra_status": "ملحق وCRO",
+    "grades": {
+      "buhooth": "غ",
+      "tafa3ul": "غ",
+      "databases1": "غ",
+      "tahlil2": "غ",
+      "hayaakil": "غ",
+      "oop": "غ",
+      "ihsaa_tatbiqi": "غ"
+    }
+  },
+  {
+    "student_id": "BIT20038",
+    "semester": 4,
+    "total_hours": 24,
+    "points": 47.5,
+    "gpa": 1.97,
+    "status": "نجاح",
+    "extra_status": "ملحق وCRO",
+    "grades": {
+      "buhooth": "F",
+      "tafa3ul": "B",
+      "databases1": "B",
+      "tahlil2": "C+",
+      "hayaakil": "F",
+      "oop": "C+",
+      "ihsaa_tatbiqi": "B"
+    }
+  },
+  {
+    "student_id": "BIT20047",
+    "semester": 4,
+    "total_hours": 24,
+    "points": 50.5,
+    "gpa": 2.1,
+    "status": "نجاح",
+    "extra_status": "",
+    "grades": {
+      "buhooth": "C+",
+      "tafa3ul": "B",
+      "databases1": "B+",
+      "tahlil2": "ل ي ر",
+      "hayaakil": "C",
+      "oop": "B",
+      "ihsaa_tatbiqi": "ل ي ر"
+    }
+  },
+  {
+    "student_id": "22-11454004",
+    "semester": 4,
+    "total_hours": 24,
+    "points": 0.0,
+    "gpa": 0.0,
+    "status": "نجاح",
+    "extra_status": "ملحق وCRO",
+    "grades": {
+      "buhooth": "غ",
+      "tafa3ul": "غ",
+      "databases1": "غ",
+      "tahlil2": "غ",
+      "hayaakil": "غ",
+      "oop": "غ",
+      "ihsaa_tatbiqi": "غ"
+    }
+  },
+  {
+    "student_id": "31044931",
+    "semester": 4,
+    "total_hours": 24,
+    "points": 15.0,
+    "gpa": 0.62,
+    "status": "نجاح",
+    "extra_status": "ملحق وCRO",
+    "grades": {
+      "buhooth": "F",
+      "tafa3ul": "C+",
+      "databases1": "ل ي ر",
+      "tahlil2": "C+",
+      "hayaakil": "ل ي ر",
+      "oop": "ل ي ر",
+      "ihsaa_tatbiqi": "ل ي ر"
+    }
+  },
+  {
+    "student_id": "O20BSCO003",
+    "semester": 3,
+    "total_hours": 22,
+    "points": 0.0,
+    "gpa": 0.0,
+    "status": "ملحق",
+    "extra_status": "",
+    "grades": {
+      "ihsaa": "غ",
+      "asaleeb2": "غ",
+      "jabr_khati": "غ",
+      "hasban2": "غ",
+      "tahlil1": "غ",
+      "tasmeem_raqmi": "غ",
+      "maharat": "غ"
+    },
+    "from_db": true
+  },
+  {
+    "student_id": "O20BSCO003",
+    "semester": 4,
+    "total_hours": 24,
+    "points": 0.0,
+    "gpa": 0.0,
+    "status": "ملحق",
+    "extra_status": "",
+    "grades": {
+      "idarat_milafat": "غ",
+      "oop": "غ",
+      "buhooth": "غ",
+      "tahlil2": "غ",
+      "tafa3ul": "غ",
+      "databases1": "غ",
+      "hayaakil": "غ"
+    },
+    "from_db": true
+  },
+  {
+    "student_id": "H22-11584027",
+    "semester": 3,
+    "total_hours": 22,
+    "points": 0.0,
+    "gpa": 0.0,
+    "status": "ملحق",
+    "extra_status": "",
+    "grades": {
+      "ihsaa": "غ",
+      "asaleeb2": "غ",
+      "jabr_khati": "غ",
+      "hasban2": "غ",
+      "tahlil1": "غ",
+      "tasmeem_raqmi": "غ",
+      "maharat": "غ"
+    },
+    "from_db": true
+  },
+  {
+    "student_id": "H22-11584027",
+    "semester": 4,
+    "total_hours": 24,
+    "points": 0.0,
+    "gpa": 0.0,
+    "status": "ملحق",
+    "extra_status": "",
+    "grades": {
+      "idarat_milafat": "غ",
+      "oop": "غ",
+      "buhooth": "غ",
+      "tahlil2": "غ",
+      "tafa3ul": "غ",
+      "databases1": "غ",
+      "hayaakil": "غ"
+    },
+    "from_db": true
+  },
+  {
+    "student_id": "H22-11488802",
+    "semester": 3,
+    "total_hours": 22,
+    "points": 0.0,
+    "gpa": 0.0,
+    "status": "ملحق",
+    "extra_status": "",
+    "grades": {
+      "ihsaa": "غ",
+      "asaleeb2": "غ",
+      "jabr_khati": "غ",
+      "hasban2": "غ",
+      "tahlil1": "غ",
+      "tasmeem_raqmi": "غ",
+      "maharat": "غ"
+    },
+    "from_db": true
+  },
+  {
+    "student_id": "H22-11488802",
+    "semester": 4,
+    "total_hours": 24,
+    "points": 0.0,
+    "gpa": 0.0,
+    "status": "ملحق",
+    "extra_status": "",
+    "grades": {
+      "idarat_milafat": "غ",
+      "oop": "غ",
+      "buhooth": "غ",
+      "tahlil2": "غ",
+      "tafa3ul": "غ",
+      "databases1": "غ",
+      "hayaakil": "غ"
+    },
+    "from_db": true
+  },
+  {
+    "student_id": "H22-31036302",
+    "semester": 3,
+    "total_hours": 22,
+    "points": 0.0,
+    "gpa": 0.0,
+    "status": "ملحق",
+    "extra_status": "",
+    "grades": {
+      "ihsaa": "غ",
+      "asaleeb2": "غ",
+      "jabr_khati": "غ",
+      "hasban2": "غ",
+      "tahlil1": "غ",
+      "tasmeem_raqmi": "غ",
+      "maharat": "غ"
+    },
+    "from_db": true
+  },
+  {
+    "student_id": "H22-31036302",
+    "semester": 4,
+    "total_hours": 24,
+    "points": 0.0,
+    "gpa": 0.0,
+    "status": "ملحق",
+    "extra_status": "",
+    "grades": {
+      "idarat_milafat": "غ",
+      "oop": "غ",
+      "buhooth": "غ",
+      "tahlil2": "غ",
+      "tafa3ul": "غ",
+      "databases1": "غ",
+      "hayaakil": "غ"
+    },
+    "from_db": true
+  },
+  {
+    "student_id": "H22-31009027",
+    "semester": 3,
+    "total_hours": 22,
+    "points": 0.0,
+    "gpa": 0.0,
+    "status": "ملحق",
+    "extra_status": "",
+    "grades": {
+      "ihsaa": "غ",
+      "asaleeb2": "غ",
+      "jabr_khati": "غ",
+      "hasban2": "غ",
+      "tahlil1": "غ",
+      "tasmeem_raqmi": "غ",
+      "maharat": "غ"
+    },
+    "from_db": true
+  },
+  {
+    "student_id": "H22-31009027",
+    "semester": 4,
+    "total_hours": 24,
+    "points": 0.0,
+    "gpa": 0.0,
+    "status": "ملحق",
+    "extra_status": "",
+    "grades": {
+      "idarat_milafat": "غ",
+      "oop": "غ",
+      "buhooth": "غ",
+      "tahlil2": "غ",
+      "tafa3ul": "غ",
+      "databases1": "غ",
+      "hayaakil": "غ"
+    },
+    "from_db": true
+  },
+  {
+    "student_id": "H22-32005556",
+    "semester": 3,
+    "total_hours": 22,
+    "points": 0.0,
+    "gpa": 0.0,
+    "status": "ملحق",
+    "extra_status": "",
+    "grades": {
+      "ihsaa": "غ",
+      "asaleeb2": "غ",
+      "jabr_khati": "غ",
+      "hasban2": "غ",
+      "tahlil1": "غ",
+      "tasmeem_raqmi": "غ",
+      "maharat": "غ"
+    },
+    "from_db": true
+  },
+  {
+    "student_id": "H22-32005556",
+    "semester": 4,
+    "total_hours": 24,
+    "points": 0.0,
+    "gpa": 0.0,
+    "status": "ملحق",
+    "extra_status": "",
+    "grades": {
+      "idarat_milafat": "غ",
+      "oop": "غ",
+      "buhooth": "غ",
+      "tahlil2": "غ",
+      "tafa3ul": "غ",
+      "databases1": "غ",
+      "hayaakil": "غ"
+    },
+    "from_db": true
+  },
+  {
+    "student_id": "H22-11190136",
+    "semester": 3,
+    "total_hours": 22,
+    "points": 0.0,
+    "gpa": 0.0,
+    "status": "ملحق",
+    "extra_status": "",
+    "grades": {
+      "ihsaa": "غ",
+      "asaleeb2": "غ",
+      "jabr_khati": "غ",
+      "hasban2": "غ",
+      "tahlil1": "غ",
+      "tasmeem_raqmi": "غ",
+      "maharat": "غ"
+    },
+    "from_db": true
+  },
+  {
+    "student_id": "H22-11190136",
+    "semester": 4,
+    "total_hours": 24,
+    "points": 0.0,
+    "gpa": 0.0,
+    "status": "ملحق",
+    "extra_status": "",
+    "grades": {
+      "idarat_milafat": "غ",
+      "oop": "غ",
+      "buhooth": "غ",
+      "tahlil2": "غ",
+      "tafa3ul": "غ",
+      "databases1": "غ",
+      "hayaakil": "غ"
+    },
+    "from_db": true
+  },
+  {
+    "student_id": "H22-22002063",
+    "semester": 3,
+    "total_hours": 22,
+    "points": 0.0,
+    "gpa": 0.0,
+    "status": "ملحق",
+    "extra_status": "",
+    "grades": {
+      "ihsaa": "غ",
+      "asaleeb2": "غ",
+      "jabr_khati": "غ",
+      "hasban2": "غ",
+      "tahlil1": "غ",
+      "tasmeem_raqmi": "غ",
+      "maharat": "غ"
+    },
+    "from_db": true
+  },
+  {
+    "student_id": "H22-22002063",
+    "semester": 4,
+    "total_hours": 24,
+    "points": 0.0,
+    "gpa": 0.0,
+    "status": "ملحق",
+    "extra_status": "",
+    "grades": {
+      "idarat_milafat": "غ",
+      "oop": "غ",
+      "buhooth": "غ",
+      "tahlil2": "غ",
+      "tafa3ul": "غ",
+      "databases1": "غ",
+      "hayaakil": "غ"
+    },
+    "from_db": true
+  },
+  {
+    "student_id": "H22-31032126",
+    "semester": 3,
+    "total_hours": 22,
+    "points": 0.0,
+    "gpa": 0.0,
+    "status": "ملحق",
+    "extra_status": "",
+    "grades": {
+      "ihsaa": "غ",
+      "asaleeb2": "غ",
+      "jabr_khati": "غ",
+      "hasban2": "غ",
+      "tahlil1": "غ",
+      "tasmeem_raqmi": "غ",
+      "maharat": "غ"
+    },
+    "from_db": true
+  },
+  {
+    "student_id": "H22-31032126",
+    "semester": 4,
+    "total_hours": 24,
+    "points": 0.0,
+    "gpa": 0.0,
+    "status": "ملحق",
+    "extra_status": "",
+    "grades": {
+      "idarat_milafat": "غ",
+      "oop": "غ",
+      "buhooth": "غ",
+      "tahlil2": "غ",
+      "tafa3ul": "غ",
+      "databases1": "غ",
+      "hayaakil": "غ"
+    },
+    "from_db": true
+  },
+  {
+    "student_id": "H22-32001244",
+    "semester": 3,
+    "total_hours": 22,
+    "points": 0.0,
+    "gpa": 0.0,
+    "status": "ملحق",
+    "extra_status": "",
+    "grades": {
+      "ihsaa": "غ",
+      "asaleeb2": "غ",
+      "jabr_khati": "غ",
+      "hasban2": "غ",
+      "tahlil1": "غ",
+      "tasmeem_raqmi": "غ",
+      "maharat": "غ"
+    },
+    "from_db": true
+  },
+  {
+    "student_id": "H22-32001244",
+    "semester": 4,
+    "total_hours": 24,
+    "points": 0.0,
+    "gpa": 0.0,
+    "status": "ملحق",
+    "extra_status": "",
+    "grades": {
+      "idarat_milafat": "غ",
+      "oop": "غ",
+      "buhooth": "غ",
+      "tahlil2": "غ",
+      "tafa3ul": "غ",
+      "databases1": "غ",
+      "hayaakil": "غ"
+    },
+    "from_db": true
+  },
+  {
+    "student_id": "H22-11485345",
+    "semester": 3,
+    "total_hours": 22,
+    "points": 0.0,
+    "gpa": 0.0,
+    "status": "ملحق",
+    "extra_status": "",
+    "grades": {
+      "ihsaa": "غ",
+      "asaleeb2": "غ",
+      "jabr_khati": "غ",
+      "hasban2": "غ",
+      "tahlil1": "غ",
+      "tasmeem_raqmi": "غ",
+      "maharat": "غ"
+    },
+    "from_db": true
+  },
+  {
+    "student_id": "H22-11485345",
+    "semester": 4,
+    "total_hours": 24,
+    "points": 0.0,
+    "gpa": 0.0,
+    "status": "ملحق",
+    "extra_status": "",
+    "grades": {
+      "idarat_milafat": "غ",
+      "oop": "غ",
+      "buhooth": "غ",
+      "tahlil2": "غ",
+      "tafa3ul": "غ",
+      "databases1": "غ",
+      "hayaakil": "غ"
+    },
+    "from_db": true
+  },
+  {
+    "student_id": "H22-11257363",
+    "semester": 3,
+    "total_hours": 22,
+    "points": 0.0,
+    "gpa": 0.0,
+    "status": "ملحق",
+    "extra_status": "",
+    "grades": {
+      "ihsaa": "غ",
+      "asaleeb2": "غ",
+      "jabr_khati": "غ",
+      "hasban2": "غ",
+      "tahlil1": "غ",
+      "tasmeem_raqmi": "غ",
+      "maharat": "غ"
+    },
+    "from_db": true
+  },
+  {
+    "student_id": "H22-11257363",
+    "semester": 4,
+    "total_hours": 24,
+    "points": 0.0,
+    "gpa": 0.0,
+    "status": "ملحق",
+    "extra_status": "",
+    "grades": {
+      "idarat_milafat": "غ",
+      "oop": "غ",
+      "buhooth": "غ",
+      "tahlil2": "غ",
+      "tafa3ul": "غ",
+      "databases1": "غ",
+      "hayaakil": "غ"
+    },
+    "from_db": true
+  },
+  {
+    "student_id": "H22-11082682",
+    "semester": 3,
+    "total_hours": 22,
+    "points": 0.0,
+    "gpa": 0.0,
+    "status": "ملحق",
+    "extra_status": "",
+    "grades": {
+      "ihsaa": "غ",
+      "asaleeb2": "غ",
+      "jabr_khati": "غ",
+      "hasban2": "غ",
+      "tahlil1": "غ",
+      "tasmeem_raqmi": "غ",
+      "maharat": "غ"
+    },
+    "from_db": true
+  },
+  {
+    "student_id": "H22-11082682",
+    "semester": 4,
+    "total_hours": 24,
+    "points": 0.0,
+    "gpa": 0.0,
+    "status": "ملحق",
+    "extra_status": "",
+    "grades": {
+      "idarat_milafat": "غ",
+      "oop": "غ",
+      "buhooth": "غ",
+      "tahlil2": "غ",
+      "tafa3ul": "غ",
+      "databases1": "غ",
+      "hayaakil": "غ"
+    },
+    "from_db": true
+  },
+  {
+    "student_id": "H22-31027792",
+    "semester": 3,
+    "total_hours": 22,
+    "points": 0.0,
+    "gpa": 0.0,
+    "status": "ملحق",
+    "extra_status": "",
+    "grades": {
+      "ihsaa": "غ",
+      "asaleeb2": "غ",
+      "jabr_khati": "غ",
+      "hasban2": "غ",
+      "tahlil1": "غ",
+      "tasmeem_raqmi": "غ",
+      "maharat": "غ"
+    },
+    "from_db": true
+  },
+  {
+    "student_id": "H22-31027792",
+    "semester": 4,
+    "total_hours": 24,
+    "points": 0.0,
+    "gpa": 0.0,
+    "status": "ملحق",
+    "extra_status": "",
+    "grades": {
+      "idarat_milafat": "غ",
+      "oop": "غ",
+      "buhooth": "غ",
+      "tahlil2": "غ",
+      "tafa3ul": "غ",
+      "databases1": "غ",
+      "hayaakil": "غ"
+    },
+    "from_db": true
+  },
+  {
+    "student_id": "H22-11531722",
+    "semester": 3,
+    "total_hours": 22,
+    "points": 0.0,
+    "gpa": 0.0,
+    "status": "ملحق",
+    "extra_status": "",
+    "grades": {
+      "ihsaa": "غ",
+      "asaleeb2": "غ",
+      "jabr_khati": "غ",
+      "hasban2": "غ",
+      "tahlil1": "غ",
+      "tasmeem_raqmi": "غ",
+      "maharat": "غ"
+    },
+    "from_db": true
+  },
+  {
+    "student_id": "H22-11531722",
+    "semester": 4,
+    "total_hours": 24,
+    "points": 0.0,
+    "gpa": 0.0,
+    "status": "ملحق",
+    "extra_status": "",
+    "grades": {
+      "idarat_milafat": "غ",
+      "oop": "غ",
+      "buhooth": "غ",
+      "tahlil2": "غ",
+      "tafa3ul": "غ",
+      "databases1": "غ",
+      "hayaakil": "غ"
+    },
+    "from_db": true
+  },
+  {
+    "student_id": "H22-11901000",
+    "semester": 3,
+    "total_hours": 22,
+    "points": 0.0,
+    "gpa": 0.0,
+    "status": "ملحق",
+    "extra_status": "",
+    "grades": {
+      "ihsaa": "غ",
+      "asaleeb2": "غ",
+      "jabr_khati": "غ",
+      "hasban2": "غ",
+      "tahlil1": "غ",
+      "tasmeem_raqmi": "غ",
+      "maharat": "غ"
+    },
+    "from_db": true
+  },
+  {
+    "student_id": "H22-11901000",
+    "semester": 4,
+    "total_hours": 24,
+    "points": 0.0,
+    "gpa": 0.0,
+    "status": "ملحق",
+    "extra_status": "",
+    "grades": {
+      "idarat_milafat": "غ",
+      "oop": "غ",
+      "buhooth": "غ",
+      "tahlil2": "غ",
+      "tafa3ul": "غ",
+      "databases1": "غ",
+      "hayaakil": "غ"
+    },
+    "from_db": true
+  },
+  {
+    "student_id": "H22-11053108",
+    "semester": 3,
+    "total_hours": 22,
+    "points": 0.0,
+    "gpa": 0.0,
+    "status": "ملحق",
+    "extra_status": "",
+    "grades": {
+      "ihsaa": "غ",
+      "asaleeb2": "غ",
+      "jabr_khati": "غ",
+      "hasban2": "غ",
+      "tahlil1": "غ",
+      "tasmeem_raqmi": "غ",
+      "maharat": "غ"
+    },
+    "from_db": true
+  },
+  {
+    "student_id": "H22-11053108",
+    "semester": 4,
+    "total_hours": 24,
+    "points": 0.0,
+    "gpa": 0.0,
+    "status": "ملحق",
+    "extra_status": "",
+    "grades": {
+      "idarat_milafat": "غ",
+      "oop": "غ",
+      "buhooth": "غ",
+      "tahlil2": "غ",
+      "tafa3ul": "غ",
+      "databases1": "غ",
+      "hayaakil": "غ"
+    },
+    "from_db": true
+  },
+  {
+    "student_id": "H22-11031564",
+    "semester": 3,
+    "total_hours": 22,
+    "points": 0.0,
+    "gpa": 0.0,
+    "status": "ملحق",
+    "extra_status": "",
+    "grades": {
+      "ihsaa": "غ",
+      "asaleeb2": "غ",
+      "jabr_khati": "غ",
+      "hasban2": "غ",
+      "tahlil1": "غ",
+      "tasmeem_raqmi": "غ",
+      "maharat": "غ"
+    },
+    "from_db": true
+  },
+  {
+    "student_id": "H22-11031564",
+    "semester": 4,
+    "total_hours": 24,
+    "points": 0.0,
+    "gpa": 0.0,
+    "status": "ملحق",
+    "extra_status": "",
+    "grades": {
+      "idarat_milafat": "غ",
+      "oop": "غ",
+      "buhooth": "غ",
+      "tahlil2": "غ",
+      "tafa3ul": "غ",
+      "databases1": "غ",
+      "hayaakil": "غ"
+    },
+    "from_db": true
+  },
+  {
+    "student_id": "H22-31901303",
+    "semester": 3,
+    "total_hours": 22,
+    "points": 0.0,
+    "gpa": 0.0,
+    "status": "ملحق",
+    "extra_status": "",
+    "grades": {
+      "ihsaa": "غ",
+      "asaleeb2": "غ",
+      "jabr_khati": "غ",
+      "hasban2": "غ",
+      "tahlil1": "غ",
+      "tasmeem_raqmi": "غ",
+      "maharat": "غ"
+    },
+    "from_db": true
+  },
+  {
+    "student_id": "H22-31901303",
+    "semester": 4,
+    "total_hours": 24,
+    "points": 0.0,
+    "gpa": 0.0,
+    "status": "ملحق",
+    "extra_status": "",
+    "grades": {
+      "idarat_milafat": "غ",
+      "oop": "غ",
+      "buhooth": "غ",
+      "tahlil2": "غ",
+      "tafa3ul": "غ",
+      "databases1": "غ",
+      "hayaakil": "غ"
+    },
+    "from_db": true
+  },
+  {
+    "student_id": "H22-11182434",
+    "semester": 3,
+    "total_hours": 22,
+    "points": 0.0,
+    "gpa": 0.0,
+    "status": "ملحق",
+    "extra_status": "",
+    "grades": {
+      "ihsaa": "غ",
+      "asaleeb2": "غ",
+      "jabr_khati": "غ",
+      "hasban2": "غ",
+      "tahlil1": "غ",
+      "tasmeem_raqmi": "غ",
+      "maharat": "غ"
+    },
+    "from_db": true
+  },
+  {
+    "student_id": "H22-11182434",
+    "semester": 4,
+    "total_hours": 24,
+    "points": 0.0,
+    "gpa": 0.0,
+    "status": "ملحق",
+    "extra_status": "",
+    "grades": {
+      "idarat_milafat": "غ",
+      "oop": "غ",
+      "buhooth": "غ",
+      "tahlil2": "غ",
+      "tafa3ul": "غ",
+      "databases1": "غ",
+      "hayaakil": "غ"
+    },
+    "from_db": true
+  },
+  {
+    "student_id": "H22-11205738",
+    "semester": 3,
+    "total_hours": 22,
+    "points": 0.0,
+    "gpa": 0.0,
+    "status": "ملحق",
+    "extra_status": "",
+    "grades": {
+      "ihsaa": "غ",
+      "asaleeb2": "غ",
+      "jabr_khati": "غ",
+      "hasban2": "غ",
+      "tahlil1": "غ",
+      "tasmeem_raqmi": "غ",
+      "maharat": "غ"
+    },
+    "from_db": true
+  },
+  {
+    "student_id": "H22-11205738",
+    "semester": 4,
+    "total_hours": 24,
+    "points": 0.0,
+    "gpa": 0.0,
+    "status": "ملحق",
+    "extra_status": "",
+    "grades": {
+      "idarat_milafat": "غ",
+      "oop": "غ",
+      "buhooth": "غ",
+      "tahlil2": "غ",
+      "tafa3ul": "غ",
+      "databases1": "غ",
+      "hayaakil": "غ"
+    },
+    "from_db": true
+  },
+  {
+    "student_id": "H22-32000919",
+    "semester": 3,
+    "total_hours": 22,
+    "points": 0.0,
+    "gpa": 0.0,
+    "status": "ملحق",
+    "extra_status": "",
+    "grades": {
+      "ihsaa": "غ",
+      "asaleeb2": "غ",
+      "jabr_khati": "غ",
+      "hasban2": "غ",
+      "tahlil1": "غ",
+      "tasmeem_raqmi": "غ",
+      "maharat": "غ"
+    },
+    "from_db": true
+  },
+  {
+    "student_id": "H22-32000919",
+    "semester": 4,
+    "total_hours": 24,
+    "points": 0.0,
+    "gpa": 0.0,
+    "status": "ملحق",
+    "extra_status": "",
+    "grades": {
+      "idarat_milafat": "غ",
+      "oop": "غ",
+      "buhooth": "غ",
+      "tahlil2": "غ",
+      "tafa3ul": "غ",
+      "databases1": "غ",
+      "hayaakil": "غ"
+    },
+    "from_db": true
+  },
+  {
+    "student_id": "H22-31000204",
+    "semester": 3,
+    "total_hours": 22,
+    "points": 0.0,
+    "gpa": 0.0,
+    "status": "ملحق",
+    "extra_status": "",
+    "grades": {
+      "ihsaa": "غ",
+      "asaleeb2": "غ",
+      "jabr_khati": "غ",
+      "hasban2": "غ",
+      "tahlil1": "غ",
+      "tasmeem_raqmi": "غ",
+      "maharat": "غ"
+    },
+    "from_db": true
+  },
+  {
+    "student_id": "H22-31000204",
+    "semester": 4,
+    "total_hours": 24,
+    "points": 0.0,
+    "gpa": 0.0,
+    "status": "ملحق",
+    "extra_status": "",
+    "grades": {
+      "idarat_milafat": "غ",
+      "oop": "غ",
+      "buhooth": "غ",
+      "tahlil2": "غ",
+      "tafa3ul": "غ",
+      "databases1": "غ",
+      "hayaakil": "غ"
+    },
+    "from_db": true
+  },
+  {
+    "student_id": "H22-31036832",
+    "semester": 3,
+    "total_hours": 22,
+    "points": 0.0,
+    "gpa": 0.0,
+    "status": "ملحق",
+    "extra_status": "",
+    "grades": {
+      "ihsaa": "غ",
+      "asaleeb2": "غ",
+      "jabr_khati": "غ",
+      "hasban2": "غ",
+      "tahlil1": "غ",
+      "tasmeem_raqmi": "غ",
+      "maharat": "غ"
+    },
+    "from_db": true
+  },
+  {
+    "student_id": "H22-31036832",
+    "semester": 4,
+    "total_hours": 24,
+    "points": 0.0,
+    "gpa": 0.0,
+    "status": "ملحق",
+    "extra_status": "",
+    "grades": {
+      "idarat_milafat": "غ",
+      "oop": "غ",
+      "buhooth": "غ",
+      "tahlil2": "غ",
+      "tafa3ul": "غ",
+      "databases1": "غ",
+      "hayaakil": "غ"
+    },
+    "from_db": true
+  },
+  {
+    "student_id": "H22-22003068",
+    "semester": 3,
+    "total_hours": 22,
+    "points": 0.0,
+    "gpa": 0.0,
+    "status": "ملحق",
+    "extra_status": "",
+    "grades": {
+      "ihsaa": "غ",
+      "asaleeb2": "غ",
+      "jabr_khati": "غ",
+      "hasban2": "غ",
+      "tahlil1": "غ",
+      "tasmeem_raqmi": "غ",
+      "maharat": "غ"
+    },
+    "from_db": true
+  },
+  {
+    "student_id": "H22-22003068",
+    "semester": 4,
+    "total_hours": 24,
+    "points": 0.0,
+    "gpa": 0.0,
+    "status": "ملحق",
+    "extra_status": "",
+    "grades": {
+      "idarat_milafat": "غ",
+      "oop": "غ",
+      "buhooth": "غ",
+      "tahlil2": "غ",
+      "tafa3ul": "غ",
+      "databases1": "غ",
+      "hayaakil": "غ"
+    },
+    "from_db": true
+  },
+  {
+    "student_id": "H22-31807863",
+    "semester": 3,
+    "total_hours": 22,
+    "points": 0.0,
+    "gpa": 0.0,
+    "status": "ملحق",
+    "extra_status": "",
+    "grades": {
+      "ihsaa": "غ",
+      "asaleeb2": "غ",
+      "jabr_khati": "غ",
+      "hasban2": "غ",
+      "tahlil1": "غ",
+      "tasmeem_raqmi": "غ",
+      "maharat": "غ"
+    },
+    "from_db": true
+  },
+  {
+    "student_id": "H22-31807863",
+    "semester": 4,
+    "total_hours": 24,
+    "points": 0.0,
+    "gpa": 0.0,
+    "status": "ملحق",
+    "extra_status": "",
+    "grades": {
+      "idarat_milafat": "غ",
+      "oop": "غ",
+      "buhooth": "غ",
+      "tahlil2": "غ",
+      "tafa3ul": "غ",
+      "databases1": "غ",
+      "hayaakil": "غ"
+    },
+    "from_db": true
+  },
+  {
+    "student_id": "H22-31804424",
+    "semester": 3,
+    "total_hours": 22,
+    "points": 0.0,
+    "gpa": 0.0,
+    "status": "ملحق",
+    "extra_status": "",
+    "grades": {
+      "ihsaa": "غ",
+      "asaleeb2": "غ",
+      "jabr_khati": "غ",
+      "hasban2": "غ",
+      "tahlil1": "غ",
+      "tasmeem_raqmi": "غ",
+      "maharat": "غ"
+    },
+    "from_db": true
+  },
+  {
+    "student_id": "H22-31804424",
+    "semester": 4,
+    "total_hours": 24,
+    "points": 0.0,
+    "gpa": 0.0,
+    "status": "ملحق",
+    "extra_status": "",
+    "grades": {
+      "idarat_milafat": "غ",
+      "oop": "غ",
+      "buhooth": "غ",
+      "tahlil2": "غ",
+      "tafa3ul": "غ",
+      "databases1": "غ",
+      "hayaakil": "غ"
+    },
+    "from_db": true
+  },
+  {
+    "student_id": "H22-31008961",
+    "semester": 3,
+    "total_hours": 22,
+    "points": 0.0,
+    "gpa": 0.0,
+    "status": "ملحق",
+    "extra_status": "",
+    "grades": {
+      "ihsaa": "غ",
+      "asaleeb2": "غ",
+      "jabr_khati": "غ",
+      "hasban2": "غ",
+      "tahlil1": "غ",
+      "tasmeem_raqmi": "غ",
+      "maharat": "غ"
+    },
+    "from_db": true
+  },
+  {
+    "student_id": "H22-31008961",
+    "semester": 4,
+    "total_hours": 24,
+    "points": 0.0,
+    "gpa": 0.0,
+    "status": "ملحق",
+    "extra_status": "",
+    "grades": {
+      "idarat_milafat": "غ",
+      "oop": "غ",
+      "buhooth": "غ",
+      "tahlil2": "غ",
+      "tafa3ul": "غ",
+      "databases1": "غ",
+      "hayaakil": "غ"
+    },
+    "from_db": true
+  },
+  {
+    "student_id": "H22-11180239",
+    "semester": 3,
+    "total_hours": 22,
+    "points": 0.0,
+    "gpa": 0.0,
+    "status": "ملحق",
+    "extra_status": "",
+    "grades": {
+      "ihsaa": "غ",
+      "asaleeb2": "غ",
+      "jabr_khati": "غ",
+      "hasban2": "غ",
+      "tahlil1": "غ",
+      "tasmeem_raqmi": "غ",
+      "maharat": "غ"
+    },
+    "from_db": true
+  },
+  {
+    "student_id": "H22-11180239",
+    "semester": 4,
+    "total_hours": 24,
+    "points": 0.0,
+    "gpa": 0.0,
+    "status": "ملحق",
+    "extra_status": "",
+    "grades": {
+      "idarat_milafat": "غ",
+      "oop": "غ",
+      "buhooth": "غ",
+      "tahlil2": "غ",
+      "tafa3ul": "غ",
+      "databases1": "غ",
+      "hayaakil": "غ"
+    },
+    "from_db": true
+  },
+  {
+    "student_id": "H22-11398582",
+    "semester": 3,
+    "total_hours": 22,
+    "points": 0.0,
+    "gpa": 0.0,
+    "status": "ملحق",
+    "extra_status": "",
+    "grades": {
+      "ihsaa": "غ",
+      "asaleeb2": "غ",
+      "jabr_khati": "غ",
+      "hasban2": "غ",
+      "tahlil1": "غ",
+      "tasmeem_raqmi": "غ",
+      "maharat": "غ"
+    },
+    "from_db": true
+  },
+  {
+    "student_id": "H22-11398582",
+    "semester": 4,
+    "total_hours": 24,
+    "points": 0.0,
+    "gpa": 0.0,
+    "status": "ملحق",
+    "extra_status": "",
+    "grades": {
+      "idarat_milafat": "غ",
+      "oop": "غ",
+      "buhooth": "غ",
+      "tahlil2": "غ",
+      "tafa3ul": "غ",
+      "databases1": "غ",
+      "hayaakil": "غ"
+    },
+    "from_db": true
+  },
+  {
+    "student_id": "H20-11263563",
+    "semester": 3,
+    "total_hours": 22,
+    "points": 0.0,
+    "gpa": 0.0,
+    "status": "ملحق",
+    "extra_status": "",
+    "grades": {
+      "ihsaa": "غ",
+      "asaleeb2": "غ",
+      "jabr_khati": "غ",
+      "hasban2": "غ",
+      "tahlil1": "غ",
+      "tasmeem_raqmi": "غ",
+      "maharat": "غ"
+    },
+    "from_db": true
+  },
+  {
+    "student_id": "H20-11263563",
+    "semester": 4,
+    "total_hours": 24,
+    "points": 0.0,
+    "gpa": 0.0,
+    "status": "ملحق",
+    "extra_status": "",
+    "grades": {
+      "idarat_milafat": "غ",
+      "oop": "غ",
+      "buhooth": "غ",
+      "tahlil2": "غ",
+      "tafa3ul": "غ",
+      "databases1": "غ",
+      "hayaakil": "غ"
+    },
+    "from_db": true
+  },
+  {
+    "student_id": "H20-3105725",
+    "semester": 3,
+    "total_hours": 22,
+    "points": 0.0,
+    "gpa": 0.0,
+    "status": "ملحق",
+    "extra_status": "",
+    "grades": {
+      "ihsaa": "غ",
+      "asaleeb2": "غ",
+      "jabr_khati": "غ",
+      "hasban2": "غ",
+      "tahlil1": "غ",
+      "tasmeem_raqmi": "غ",
+      "maharat": "غ"
+    },
+    "from_db": true
+  },
+  {
+    "student_id": "H20-3105725",
+    "semester": 4,
+    "total_hours": 24,
+    "points": 0.0,
+    "gpa": 0.0,
+    "status": "ملحق",
+    "extra_status": "",
+    "grades": {
+      "idarat_milafat": "غ",
+      "oop": "غ",
+      "buhooth": "غ",
+      "tahlil2": "غ",
+      "tafa3ul": "غ",
+      "databases1": "غ",
+      "hayaakil": "غ"
+    },
+    "from_db": true
+  },
+  {
+    "student_id": "H20-22001199",
+    "semester": 3,
+    "total_hours": 22,
+    "points": 0.0,
+    "gpa": 0.0,
+    "status": "ملحق",
+    "extra_status": "",
+    "grades": {
+      "ihsaa": "غ",
+      "asaleeb2": "غ",
+      "jabr_khati": "غ",
+      "hasban2": "غ",
+      "tahlil1": "غ",
+      "tasmeem_raqmi": "غ",
+      "maharat": "غ"
+    },
+    "from_db": true
+  },
+  {
+    "student_id": "H20-22001199",
+    "semester": 4,
+    "total_hours": 24,
+    "points": 0.0,
+    "gpa": 0.0,
+    "status": "ملحق",
+    "extra_status": "",
+    "grades": {
+      "idarat_milafat": "غ",
+      "oop": "غ",
+      "buhooth": "غ",
+      "tahlil2": "غ",
+      "tafa3ul": "غ",
+      "databases1": "غ",
+      "hayaakil": "غ"
+    },
+    "from_db": true
+  },
+  {
+    "student_id": "H21-11394302",
+    "semester": 3,
+    "total_hours": 22,
+    "points": 0.0,
+    "gpa": 0.0,
+    "status": "ملحق",
+    "extra_status": "",
+    "grades": {
+      "ihsaa": "غ",
+      "asaleeb2": "غ",
+      "jabr_khati": "غ",
+      "hasban2": "غ",
+      "tahlil1": "غ",
+      "tasmeem_raqmi": "غ",
+      "maharat": "غ"
+    },
+    "from_db": true
+  },
+  {
+    "student_id": "H21-11394302",
+    "semester": 4,
+    "total_hours": 24,
+    "points": 0.0,
+    "gpa": 0.0,
+    "status": "ملحق",
+    "extra_status": "",
+    "grades": {
+      "idarat_milafat": "غ",
+      "oop": "غ",
+      "buhooth": "غ",
+      "tahlil2": "غ",
+      "tafa3ul": "غ",
+      "databases1": "غ",
+      "hayaakil": "غ"
+    },
+    "from_db": true
+  },
+  {
+    "student_id": "H21-11442153",
+    "semester": 3,
+    "total_hours": 22,
+    "points": 0.0,
+    "gpa": 0.0,
+    "status": "ملحق",
+    "extra_status": "",
+    "grades": {
+      "ihsaa": "غ",
+      "asaleeb2": "غ",
+      "jabr_khati": "غ",
+      "hasban2": "غ",
+      "tahlil1": "غ",
+      "tasmeem_raqmi": "غ",
+      "maharat": "غ"
+    },
+    "from_db": true
+  },
+  {
+    "student_id": "H21-11442153",
+    "semester": 4,
+    "total_hours": 24,
+    "points": 0.0,
+    "gpa": 0.0,
+    "status": "ملحق",
+    "extra_status": "",
+    "grades": {
+      "idarat_milafat": "غ",
+      "oop": "غ",
+      "buhooth": "غ",
+      "tahlil2": "غ",
+      "tafa3ul": "غ",
+      "databases1": "غ",
+      "hayaakil": "غ"
+    },
+    "from_db": true
+  },
+  {
+    "student_id": "H21-11493484",
+    "semester": 3,
+    "total_hours": 22,
+    "points": 0.0,
+    "gpa": 0.0,
+    "status": "ملحق",
+    "extra_status": "",
+    "grades": {
+      "ihsaa": "غ",
+      "asaleeb2": "غ",
+      "jabr_khati": "غ",
+      "hasban2": "غ",
+      "tahlil1": "غ",
+      "tasmeem_raqmi": "غ",
+      "maharat": "غ"
+    },
+    "from_db": true
+  },
+  {
+    "student_id": "H21-11493484",
+    "semester": 4,
+    "total_hours": 24,
+    "points": 0.0,
+    "gpa": 0.0,
+    "status": "ملحق",
+    "extra_status": "",
+    "grades": {
+      "idarat_milafat": "غ",
+      "oop": "غ",
+      "buhooth": "غ",
+      "tahlil2": "غ",
+      "tafa3ul": "غ",
+      "databases1": "غ",
+      "hayaakil": "غ"
+    },
+    "from_db": true
+  },
+  {
+    "student_id": "H21-31011846",
+    "semester": 3,
+    "total_hours": 22,
+    "points": 0.0,
+    "gpa": 0.0,
+    "status": "ملحق",
+    "extra_status": "",
+    "grades": {
+      "ihsaa": "غ",
+      "asaleeb2": "غ",
+      "jabr_khati": "غ",
+      "hasban2": "غ",
+      "tahlil1": "غ",
+      "tasmeem_raqmi": "غ",
+      "maharat": "غ"
+    },
+    "from_db": true
+  },
+  {
+    "student_id": "H21-31011846",
+    "semester": 4,
+    "total_hours": 24,
+    "points": 0.0,
+    "gpa": 0.0,
+    "status": "ملحق",
+    "extra_status": "",
+    "grades": {
+      "idarat_milafat": "غ",
+      "oop": "غ",
+      "buhooth": "غ",
+      "tahlil2": "غ",
+      "tafa3ul": "غ",
+      "databases1": "غ",
+      "hayaakil": "غ"
+    },
+    "from_db": true
+  },
+  {
+    "student_id": "H21-11556455",
+    "semester": 3,
+    "total_hours": 22,
+    "points": 0.0,
+    "gpa": 0.0,
+    "status": "ملحق",
+    "extra_status": "",
+    "grades": {
+      "ihsaa": "غ",
+      "asaleeb2": "غ",
+      "jabr_khati": "غ",
+      "hasban2": "غ",
+      "tahlil1": "غ",
+      "tasmeem_raqmi": "غ",
+      "maharat": "غ"
+    },
+    "from_db": true
+  },
+  {
+    "student_id": "H21-11556455",
+    "semester": 4,
+    "total_hours": 24,
+    "points": 0.0,
+    "gpa": 0.0,
+    "status": "ملحق",
+    "extra_status": "",
+    "grades": {
+      "idarat_milafat": "غ",
+      "oop": "غ",
+      "buhooth": "غ",
+      "tahlil2": "غ",
+      "tafa3ul": "غ",
+      "databases1": "غ",
+      "hayaakil": "غ"
+    },
+    "from_db": true
+  },
+  {
+    "student_id": "H21-11002600",
+    "semester": 3,
+    "total_hours": 22,
+    "points": 0.0,
+    "gpa": 0.0,
+    "status": "ملحق",
+    "extra_status": "",
+    "grades": {
+      "ihsaa": "غ",
+      "asaleeb2": "غ",
+      "jabr_khati": "غ",
+      "hasban2": "غ",
+      "tahlil1": "غ",
+      "tasmeem_raqmi": "غ",
+      "maharat": "غ"
+    },
+    "from_db": true
+  },
+  {
+    "student_id": "H21-11002600",
+    "semester": 4,
+    "total_hours": 24,
+    "points": 0.0,
+    "gpa": 0.0,
+    "status": "ملحق",
+    "extra_status": "",
+    "grades": {
+      "idarat_milafat": "غ",
+      "oop": "غ",
+      "buhooth": "غ",
+      "tahlil2": "غ",
+      "tafa3ul": "غ",
+      "databases1": "غ",
+      "hayaakil": "غ"
+    },
+    "from_db": true
+  }
+]

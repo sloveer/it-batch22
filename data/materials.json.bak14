@@ -1,0 +1,73 @@
+{
+  "hasban2": [],
+  "ihsaa": [],
+  "jabr_khati": [],
+  "asaleeb2": [],
+  "tahlil1": [],
+  "maharat": [],
+  "mabadi": [],
+  "ihsaa_tatbiqi": [
+    {
+      "title": "امتحان احصاء تطبيقي",
+      "type": "ZIP",
+      "file": "materials/ihsaa_tatbiqi/امتحان_احصاء_تطبيقي.zip"
+    }
+  ],
+  "oop": [
+    {
+      "title": "OOP",
+      "type": "ZIP",
+      "file": "materials/oop/OOP.zip"
+    }
+  ],
+  "hayaakil": [
+    {
+      "title": "هياكل البيانات",
+      "type": "ZIP",
+      "file": "materials/hayaakil/هياكل_البيانات.zip"
+    }
+  ],
+  "tahlil2": [
+    {
+      "title": "تحليل وتصميم النظم2",
+      "type": "ZIP",
+      "file": "materials/tahlil2/تحليل_وتصميم_النظم2.zip"
+    }
+  ],
+  "databases1": [
+    {
+      "title": "إدارة الملفات",
+      "type": "ZIP",
+      "file": "materials/databases1/إدارة_الملفات.zip"
+    },
+    {
+      "title": "قواعد البيانات1",
+      "type": "ZIP",
+      "file": "materials/databases1/قواعد_البيانات1.zip"
+    }
+  ],
+  "tafa3ul": [
+    {
+      "title": "تفاعل الإنسان والحاسوب",
+      "type": "ZIP",
+      "file": "materials/tafa3ul/تفاعل_الإنسان_والحاسوب.zip"
+    }
+  ],
+  "buhooth": [
+    {
+      "title": "بحوث العمليات - الجزء 1",
+      "type": "ZIP",
+      "file": "materials/buhooth/level1.zip"
+    },
+    {
+      "title": "بحوث العمليات - الجزء 2",
+      "type": "ZIP",
+      "file": "materials/buhooth/level2.zip"
+    },
+    {
+      "title": "بحوث العمليات - الجزء 3",
+      "type": "ZIP",
+      "file": "materials/buhooth/level3.zip"
+    }
+  ]
+}

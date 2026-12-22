@@ -1,0 +1,667 @@
+{
+  "asaleeb2": [
+    {
+      "path": "sem3/اساليب_برمجة/1.pdf",
+      "name": "1.pdf",
+      "rel": "1.pdf",
+      "size": 4205432,
+      "type": "pdf"
+    },
+    {
+      "path": "sem3/اساليب_برمجة/2&3.pdf",
+      "name": "2&3.pdf",
+      "rel": "2&3.pdf",
+      "size": 2888465,
+      "type": "pdf"
+    },
+    {
+      "path": "sem3/اساليب_برمجة/4.pdf",
+      "name": "4.pdf",
+      "rel": "4.pdf",
+      "size": 1755697,
+      "type": "pdf"
+    },
+    {
+      "path": "sem3/اساليب_برمجة/6.pdf",
+      "name": "6.pdf",
+      "rel": "6.pdf",
+      "size": 3182448,
+      "type": "pdf"
+    }
+  ],
+  "ihsaa": [
+    {
+      "path": "sem3/الاحصاء_الاحتمالات/Level1/1.pptx",
+      "name": "1.pptx",
+      "rel": "Level1/1.pptx",
+      "size": 4484488,
+      "type": "ppt"
+    },
+    {
+      "path": "sem3/الاحصاء_الاحتمالات/Level1/2.pptx",
+      "name": "2.pptx",
+      "rel": "Level1/2.pptx",
+      "size": 15583031,
+      "type": "ppt"
+    },
+    {
+      "path": "sem3/الاحصاء_الاحتمالات/Level1/3.pptx",
+      "name": "3.pptx",
+      "rel": "Level1/3.pptx",
+      "size": 29825159,
+      "type": "ppt"
+    },
+    {
+      "path": "sem3/الاحصاء_الاحتمالات/Level1/4.pptx",
+      "name": "4.pptx",
+      "rel": "Level1/4.pptx",
+      "size": 23707159,
+      "type": "ppt"
+    },
+    {
+      "path": "sem3/الاحصاء_الاحتمالات/Level2/5.pptx",
+      "name": "5.pptx",
+      "rel": "Level2/5.pptx",
+      "size": 16744037,
+      "type": "ppt"
+    },
+    {
+      "path": "sem3/الاحصاء_الاحتمالات/Level2/6.pptx",
+      "name": "6.pptx",
+      "rel": "Level2/6.pptx",
+      "size": 15459352,
+      "type": "ppt"
+    },
+    {
+      "path": "sem3/الاحصاء_الاحتمالات/Level2/7.pptx",
+      "name": "7.pptx",
+      "rel": "Level2/7.pptx",
+      "size": 19864788,
+      "type": "ppt"
+    },
+    {
+      "path": "sem3/الاحصاء_الاحتمالات/Level2/8.pptx",
+      "name": "8.pptx",
+      "rel": "Level2/8.pptx",
+      "size": 28446522,
+      "type": "ppt"
+    },
+    {
+      "path": "sem3/الاحصاء_الاحتمالات/Level3/10.pptx",
+      "name": "10.pptx",
+      "rel": "Level3/10.pptx",
+      "size": 13059366,
+      "type": "ppt"
+    },
+    {
+      "path": "sem3/الاحصاء_الاحتمالات/Level3/11.pptx",
+      "name": "11.pptx",
+      "rel": "Level3/11.pptx",
+      "size": 14738268,
+      "type": "ppt"
+    },
+    {
+      "path": "sem3/الاحصاء_الاحتمالات/Level3/12.pptx",
+      "name": "12.pptx",
+      "rel": "Level3/12.pptx",
+      "size": 21470276,
+      "type": "ppt"
+    },
+    {
+      "path": "sem3/الاحصاء_الاحتمالات/Level3/9.pptx",
+      "name": "9.pptx",
+      "rel": "Level3/9.pptx",
+      "size": 18653107,
+      "type": "ppt"
+    }
+  ],
+  "jabr_khati": [
+    {
+      "path": "sem3/الجبر_الخطي/pdf/كورس الجبر الخطي دمحمد إسحق-1_251020_102346.pdf",
+      "name": "كورس الجبر الخطي دمحمد إسحق-1_251020_102346.pdf",
+      "rel": "pdf/كورس الجبر الخطي دمحمد إسحق-1_251020_102346.pdf",
+      "size": 276710,
+      "type": "pdf"
+    },
+    {
+      "path": "sem3/الجبر_الخطي/voice/الجبر الخطي . الباب الأول.m4a",
+      "name": "الجبر الخطي . الباب الأول.m4a",
+      "rel": "voice/الجبر الخطي . الباب الأول.m4a",
+      "size": 18664272,
+      "type": "audio"
+    },
+    {
+      "path": "sem3/الجبر_الخطي/voice/الجبر الخطي.  الباب الثالث.m4a",
+      "name": "الجبر الخطي.  الباب الثالث.m4a",
+      "rel": "voice/الجبر الخطي.  الباب الثالث.m4a",
+      "size": 7943291,
+      "type": "audio"
+    },
+    {
+      "path": "sem3/الجبر_الخطي/voice/الجبر الخطي.  الباب الرابع.m4a",
+      "name": "الجبر الخطي.  الباب الرابع.m4a",
+      "rel": "voice/الجبر الخطي.  الباب الرابع.m4a",
+      "size": 8362661,
+      "type": "audio"
+    },
+    {
+      "path": "sem3/الجبر_الخطي/voice/الجبر الخطي. الباب الثاني.m4a",
+      "name": "الجبر الخطي. الباب الثاني.m4a",
+      "rel": "voice/الجبر الخطي. الباب الثاني.m4a",
+      "size": 17298271,
+      "type": "audio"
+    }
+  ],
+  "hasban2": [
+    {
+      "path": "sem3/الحسبان/حسبان 2 الجزء الأول.m4a",
+      "name": "حسبان 2 الجزء الأول.m4a",
+      "rel": "حسبان 2 الجزء الأول.m4a",
+      "size": 21471134,
+      "type": "audio"
+    },
+    {
+      "path": "sem3/الحسبان/حسبان 2 الجزء الثاني (النهائي).m4a",
+      "name": "حسبان 2 الجزء الثاني (النهائي).m4a",
+      "rel": "حسبان 2 الجزء الثاني (النهائي).m4a",
+      "size": 22165780,
+      "type": "audio"
+    },
+    {
+      "path": "sem3/الحسبان/كورس حسبان2 دمحمد إسحق-1_251127_024507.pdf",
+      "name": "كورس حسبان2 دمحمد إسحق-1_251127_024507.pdf",
+      "rel": "كورس حسبان2 دمحمد إسحق-1_251127_024507.pdf",
+      "size": 240352,
+      "type": "pdf"
+    }
+  ],
+  "tahlil1": [
+    {
+      "path": "sem3/تحليل_تصميم_النظم/1/Record 1.m4a",
+      "name": "Record 1.m4a",
+      "rel": "1/Record 1.m4a",
+      "size": 15561244,
+      "type": "audio"
+    },
+    {
+      "path": "sem3/تحليل_تصميم_النظم/1/Record 2.m4a",
+      "name": "Record 2.m4a",
+      "rel": "1/Record 2.m4a",
+      "size": 10317884,
+      "type": "audio"
+    },
+    {
+      "path": "sem3/تحليل_تصميم_النظم/1/lec1.pptx",
+      "name": "lec1.pptx",
+      "rel": "1/lec1.pptx",
+      "size": 224966,
+      "type": "ppt"
+    },
+    {
+      "path": "sem3/تحليل_تصميم_النظم/2/Record 1_.m4a",
+      "name": "Record 1_.m4a",
+      "rel": "2/Record 1_.m4a",
+      "size": 16511912,
+      "type": "audio"
+    },
+    {
+      "path": "sem3/تحليل_تصميم_النظم/2/Record 2.m4a",
+      "name": "Record 2.m4a",
+      "rel": "2/Record 2.m4a",
+      "size": 4329195,
+      "type": "audio"
+    },
+    {
+      "path": "sem3/تحليل_تصميم_النظم/2/lec2.pptx",
+      "name": "lec2.pptx",
+      "rel": "2/lec2.pptx",
+      "size": 1136049,
+      "type": "ppt"
+    },
+    {
+      "path": "sem3/تحليل_تصميم_النظم/3/Record 1_.m4a",
+      "name": "Record 1_.m4a",
+      "rel": "3/Record 1_.m4a",
+      "size": 10037322,
+      "type": "audio"
+    },
+    {
+      "path": "sem3/تحليل_تصميم_النظم/3/Record 2.m4a",
+      "name": "Record 2.m4a",
+      "rel": "3/Record 2.m4a",
+      "size": 9333374,
+      "type": "audio"
+    },
+    {
+      "path": "sem3/تحليل_تصميم_النظم/3/Record 3.m4a",
+      "name": "Record 3.m4a",
+      "rel": "3/Record 3.m4a",
+      "size": 7445038,
+      "type": "audio"
+    },
+    {
+      "path": "sem3/تحليل_تصميم_النظم/3/lec3.pptx",
+      "name": "lec3.pptx",
+      "rel": "3/lec3.pptx",
+      "size": 236808,
+      "type": "ppt"
+    },
+    {
+      "path": "sem3/تحليل_تصميم_النظم/4/Record 1_.m4a",
+      "name": "Record 1_.m4a",
+      "rel": "4/Record 1_.m4a",
+      "size": 16443098,
+      "type": "audio"
+    },
+    {
+      "path": "sem3/تحليل_تصميم_النظم/4/Record 2.m4a",
+      "name": "Record 2.m4a",
+      "rel": "4/Record 2.m4a",
+      "size": 12682548,
+      "type": "audio"
+    },
+    {
+      "path": "sem3/تحليل_تصميم_النظم/4/lec4.pptx",
+      "name": "lec4.pptx",
+      "rel": "4/lec4.pptx",
+      "size": 100484,
+      "type": "ppt"
+    },
+    {
+      "path": "sem3/تحليل_تصميم_النظم/5/5.pptx",
+      "name": "5.pptx",
+      "rel": "5/5.pptx",
+      "size": 316489,
+      "type": "ppt"
+    },
+    {
+      "path": "sem3/تحليل_تصميم_النظم/5/Record 1.m4a",
+      "name": "Record 1.m4a",
+      "rel": "5/Record 1.m4a",
+      "size": 16015990,
+      "type": "audio"
+    },
+    {
+      "path": "sem3/تحليل_تصميم_النظم/5/Record 2.m4a",
+      "name": "Record 2.m4a",
+      "rel": "5/Record 2.m4a",
+      "size": 15711901,
+      "type": "audio"
+    },
+    {
+      "path": "sem3/تحليل_تصميم_النظم/5/Record 3.m4a",
+      "name": "Record 3.m4a",
+      "rel": "5/Record 3.m4a",
+      "size": 5640069,
+      "type": "audio"
+    },
+    {
+      "path": "sem3/تحليل_تصميم_النظم/6/6.pptx",
+      "name": "6.pptx",
+      "rel": "6/6.pptx",
+      "size": 1774481,
+      "type": "ppt"
+    },
+    {
+      "path": "sem3/تحليل_تصميم_النظم/6/Record 1.m4a",
+      "name": "Record 1.m4a",
+      "rel": "6/Record 1.m4a",
+      "size": 16289708,
+      "type": "audio"
+    },
+    {
+      "path": "sem3/تحليل_تصميم_النظم/6/Record 2.m4a",
+      "name": "Record 2.m4a",
+      "rel": "6/Record 2.m4a",
+      "size": 15081427,
+      "type": "audio"
+    },
+    {
+      "path": "sem3/تحليل_تصميم_النظم/6/Record 3.m4a",
+      "name": "Record 3.m4a",
+      "rel": "6/Record 3.m4a",
+      "size": 6594239,
+      "type": "audio"
+    },
+    {
+      "path": "sem3/تحليل_تصميم_النظم/7/7.pptx",
+      "name": "7.pptx",
+      "rel": "7/7.pptx",
+      "size": 736303,
+      "type": "ppt"
+    },
+    {
+      "path": "sem3/تحليل_تصميم_النظم/7/Record 1.m4a",
+      "name": "Record 1.m4a",
+      "rel": "7/Record 1.m4a",
+      "size": 13924275,
+      "type": "audio"
+    },
+    {
+      "path": "sem3/تحليل_تصميم_النظم/7/Record 2.m4a",
+      "name": "Record 2.m4a",
+      "rel": "7/Record 2.m4a",
+      "size": 10387466,
+      "type": "audio"
+    },
+    {
+      "path": "sem3/تحليل_تصميم_النظم/8/8.pptx",
+      "name": "8.pptx",
+      "rel": "8/8.pptx",
+      "size": 694646,
+      "type": "ppt"
+    },
+    {
+      "path": "sem3/تحليل_تصميم_النظم/8/Record 1.m4a",
+      "name": "Record 1.m4a",
+      "rel": "8/Record 1.m4a",
+      "size": 9759298,
+      "type": "audio"
+    },
+    {
+      "path": "sem3/تحليل_تصميم_النظم/8/Record 2.m4a",
+      "name": "Record 2.m4a",
+      "rel": "8/Record 2.m4a",
+      "size": 3298129,
+      "type": "audio"
+    }
+  ],
+  "mabadi": [
+    {
+      "path": "sem3/مبادئ_تقنية_معلومات/1.pptx",
+      "name": "1.pptx",
+      "rel": "1.pptx",
+      "size": 836148,
+      "type": "ppt"
+    },
+    {
+      "path": "sem3/مبادئ_تقنية_معلومات/2.ppt",
+      "name": "2.ppt",
+      "rel": "2.ppt",
+      "size": 1089536,
+      "type": "ppt"
+    },
+    {
+      "path": "sem3/مبادئ_تقنية_معلومات/3.pptx",
+      "name": "3.pptx",
+      "rel": "3.pptx",
+      "size": 2702460,
+      "type": "ppt"
+    },
+    {
+      "path": "sem3/مبادئ_تقنية_معلومات/4.pptx",
+      "name": "4.pptx",
+      "rel": "4.pptx",
+      "size": 337312,
+      "type": "ppt"
+    },
+    {
+      "path": "sem3/مبادئ_تقنية_معلومات/5.ppt",
+      "name": "5.ppt",
+      "rel": "5.ppt",
+      "size": 4332032,
+      "type": "ppt"
+    },
+    {
+      "path": "sem3/مبادئ_تقنية_معلومات/6.ppt",
+      "name": "6.ppt",
+      "rel": "6.ppt",
+      "size": 842752,
+      "type": "ppt"
+    },
+    {
+      "path": "sem3/مبادئ_تقنية_معلومات/7.pptx",
+      "name": "7.pptx",
+      "rel": "7.pptx",
+      "size": 356776,
+      "type": "ppt"
+    },
+    {
+      "path": "sem3/مبادئ_تقنية_معلومات/Audio/شرح محاضرة1.mp4",
+      "name": "شرح محاضرة1.mp4",
+      "rel": "Audio/شرح محاضرة1.mp4",
+      "size": 16747187,
+      "type": "video"
+    },
+    {
+      "path": "sem3/مبادئ_تقنية_معلومات/Audio/شرح محاضرة2.mp4",
+      "name": "شرح محاضرة2.mp4",
+      "rel": "Audio/شرح محاضرة2.mp4",
+      "size": 7800214,
+      "type": "video"
+    },
+    {
+      "path": "sem3/مبادئ_تقنية_معلومات/Audio/شرح_مبادئ_تقنية_المعلومات_الجزء_الاول.mp4",
+      "name": "شرح_مبادئ_تقنية_المعلومات_الجزء_الاول.mp4",
+      "rel": "Audio/شرح_مبادئ_تقنية_المعلومات_الجزء_الاول.mp4",
+      "size": 16747187,
+      "type": "video"
+    },
+    {
+      "path": "sem3/مبادئ_تقنية_معلومات/Audio/شرح_مبادئ_تقنية_المعلومات_الجزء_الثالث.mp4",
+      "name": "شرح_مبادئ_تقنية_المعلومات_الجزء_الثالث.mp4",
+      "rel": "Audio/شرح_مبادئ_تقنية_المعلومات_الجزء_الثالث.mp4",
+      "size": 13326093,
+      "type": "video"
+    },
+    {
+      "path": "sem3/مبادئ_تقنية_معلومات/Audio/شرح_مبادئ_تقنية_المعلومات_الجزء_الثاني.mp4",
+      "name": "شرح_مبادئ_تقنية_المعلومات_الجزء_الثاني.mp4",
+      "rel": "Audio/شرح_مبادئ_تقنية_المعلومات_الجزء_الثاني.mp4",
+      "size": 7800214,
+      "type": "video"
+    },
+    {
+      "path": "sem3/مبادئ_تقنية_معلومات/Audio/شرح_مبادئ_تقنية_المعلومات_الجزء_الرابع.m4a",
+      "name": "شرح_مبادئ_تقنية_المعلومات_الجزء_الرابع.m4a",
+      "rel": "Audio/شرح_مبادئ_تقنية_المعلومات_الجزء_الرابع.m4a",
+      "size": 13931964,
+      "type": "audio"
+    },
+    {
+      "path": "sem3/مبادئ_تقنية_معلومات/تنزيل_copy.pdf",
+      "name": "تنزيل_copy.pdf",
+      "rel": "تنزيل_copy.pdf",
+      "size": 141601,
+      "type": "pdf"
+    }
+  ],
+  "maharat": [
+    {
+      "path": "sem3/مهارات_اتصال/1&2&3.pdf",
+      "name": "1&2&3.pdf",
+      "rel": "1&2&3.pdf",
+      "size": 1405899,
+      "type": "pdf"
+    },
+    {
+      "path": "sem3/مهارات_اتصال/10.pdf",
+      "name": "10.pdf",
+      "rel": "10.pdf",
+      "size": 415263,
+      "type": "pdf"
+    },
+    {
+      "path": "sem3/مهارات_اتصال/4.pdf",
+      "name": "4.pdf",
+      "rel": "4.pdf",
+      "size": 502585,
+      "type": "pdf"
+    },
+    {
+      "path": "sem3/مهارات_اتصال/5.pdf",
+      "name": "5.pdf",
+      "rel": "5.pdf",
+      "size": 1168181,
+      "type": "pdf"
+    },
+    {
+      "path": "sem3/مهارات_اتصال/6.pdf",
+      "name": "6.pdf",
+      "rel": "6.pdf",
+      "size": 2811802,
+      "type": "pdf"
+    },
+    {
+      "path": "sem3/مهارات_اتصال/7.pdf",
+      "name": "7.pdf",
+      "rel": "7.pdf",
+      "size": 799749,
+      "type": "pdf"
+    },
+    {
+      "path": "sem3/مهارات_اتصال/8.pdf",
+      "name": "8.pdf",
+      "rel": "8.pdf",
+      "size": 407469,
+      "type": "pdf"
+    },
+    {
+      "path": "sem3/مهارات_اتصال/9.pdf",
+      "name": "9.pdf",
+      "rel": "9.pdf",
+      "size": 574359,
+      "type": "pdf"
+    },
+    {
+      "path": "sem3/مهارات_اتصال/Voice/Audio.ogg",
+      "name": "Audio.ogg",
+      "rel": "Voice/Audio.ogg",
+      "size": 2074331,
+      "type": "audio"
+    },
+    {
+      "path": "sem3/مهارات_اتصال/Voice/Audio1.ogg",
+      "name": "Audio1.ogg",
+      "rel": "Voice/Audio1.ogg",
+      "size": 4722076,
+      "type": "audio"
+    },
+    {
+      "path": "sem3/مهارات_اتصال/Voice/Audio10.ogg",
+      "name": "Audio10.ogg",
+      "rel": "Voice/Audio10.ogg",
+      "size": 3134607,
+      "type": "audio"
+    },
+    {
+      "path": "sem3/مهارات_اتصال/Voice/Audio2.ogg",
+      "name": "Audio2.ogg",
+      "rel": "Voice/Audio2.ogg",
+      "size": 1510691,
+      "type": "audio"
+    },
+    {
+      "path": "sem3/مهارات_اتصال/Voice/Audio4.ogg",
+      "name": "Audio4.ogg",
+      "rel": "Voice/Audio4.ogg",
+      "size": 1930747,
+      "type": "audio"
+    },
+    {
+      "path": "sem3/مهارات_اتصال/Voice/Audio5.ogg",
+      "name": "Audio5.ogg",
+      "rel": "Voice/Audio5.ogg",
+      "size": 1612407,
+      "type": "audio"
+    },
+    {
+      "path": "sem3/مهارات_اتصال/Voice/Audio7.ogg",
+      "name": "Audio7.ogg",
+      "rel": "Voice/Audio7.ogg",
+      "size": 2522182,
+      "type": "audio"
+    },
+    {
+      "path": "sem3/مهارات_اتصال/Voice/Audio7_.ogg",
+      "name": "Audio7_.ogg",
+      "rel": "Voice/Audio7_.ogg",
+      "size": 2522182,
+      "type": "audio"
+    }
+  ],
+  "buhooth": [
+    {
+      "path": "materials/buhooth/level1.zip",
+      "name": "level1.zip",
+      "rel": "level1.zip",
+      "size": 86555778,
+      "type": "zip"
+    },
+    {
+      "path": "materials/buhooth/level2.zip",
+      "name": "level2.zip",
+      "rel": "level2.zip",
+      "size": 78259260,
+      "type": "zip"
+    },
+    {
+      "path": "materials/buhooth/level3.zip",
+      "name": "level3.zip",
+      "rel": "level3.zip",
+      "size": 51086975,
+      "type": "zip"
+    }
+  ],
+  "databases1": [
+    {
+      "path": "materials/databases1/إدارة_الملفات.zip",
+      "name": "إدارة_الملفات.zip",
+      "rel": "إدارة_الملفات.zip",
+      "size": 9853778,
+      "type": "zip"
+    },
+    {
+      "path": "materials/databases1/قواعد_البيانات1.zip",
+      "name": "قواعد_البيانات1.zip",
+      "rel": "قواعد_البيانات1.zip",
+      "size": 19087679,
+      "type": "zip"
+    }
+  ],
+  "hayaakil": [
+    {
+      "path": "materials/hayaakil/هياكل_البيانات.zip",
+      "name": "هياكل_البيانات.zip",
+      "rel": "هياكل_البيانات.zip",
+      "size": 44197925,
+      "type": "zip"
+    }
+  ],
+  "ihsaa_tatbiqi": [
+    {
+      "path": "materials/ihsaa_tatbiqi/امتحان_احصاء_تطبيقي.zip",
+      "name": "امتحان_احصاء_تطبيقي.zip",
+      "rel": "امتحان_احصاء_تطبيقي.zip",
+      "size": 293076,
+      "type": "zip"
+    }
+  ],
+  "oop": [
+    {
+      "path": "materials/oop/OOP.zip",
+      "name": "OOP.zip",
+      "rel": "OOP.zip",
+      "size": 7550956,
+      "type": "zip"
+    }
+  ],
+  "tafa3ul": [
+    {
+      "path": "materials/tafa3ul/تفاعل_الإنسان_والحاسوب.zip",
+      "name": "تفاعل_الإنسان_والحاسوب.zip",
+      "rel": "تفاعل_الإنسان_والحاسوب.zip",
+      "size": 3785840,
+      "type": "zip"
+    }
+  ],
+  "tahlil2": [
+    {
+      "path": "materials/tahlil2/تحليل_وتصميم_النظم2.zip",
+      "name": "تحليل_وتصميم_النظم2.zip",
+      "rel": "تحليل_وتصميم_النظم2.zip",
+      "size": 1728805,
+      "type": "zip"
+    }
+  ]
+}

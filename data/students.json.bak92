@@ -1,0 +1,646 @@
+{
+  "11029362": {
+    "full_name": "مبارك محمد احمد سرف",
+    "cumulative_gpa": 2.63,
+    "cumulative_points": 237.0,
+    "cumulative_hours": 90,
+    "status": "نجاح - CRO"
+  },
+  "11283435": {
+    "full_name": "أمنية عبدالغالي آدم عبدالله",
+    "cumulative_gpa": 3.03,
+    "cumulative_points": 273.5,
+    "cumulative_hours": 90,
+    "status": "نجاح"
+  },
+  "11317272": {
+    "full_name": "احمد ايمن احمد محمد",
+    "cumulative_gpa": 1.66,
+    "cumulative_points": 149.5,
+    "cumulative_hours": 90,
+    "status": "نجاح - ملحق وCRO"
+  },
+  "11429955": {
+    "full_name": "محمد عمار سعيد صالح",
+    "cumulative_gpa": 3.18,
+    "cumulative_points": 286.5,
+    "cumulative_hours": 90,
+    "status": "نجاح - CRO"
+  },
+  "11440803": {
+    "full_name": "نور عبدالرحمن إبراهيم محمد",
+    "cumulative_gpa": 1.92,
+    "cumulative_points": 173.0,
+    "cumulative_hours": 90,
+    "status": "نجاح - ملحق وCRO"
+  },
+  "11528992": {
+    "full_name": "مؤمن محمد سعيد مرجان",
+    "cumulative_gpa": 1.98,
+    "cumulative_points": 178.5,
+    "cumulative_hours": 90,
+    "status": "نجاح - ملحق وCRO"
+  },
+  "11571787": {
+    "full_name": "ملهم ابراهيم عبدالله قسم الله",
+    "cumulative_gpa": 1.93,
+    "cumulative_points": 174.0,
+    "cumulative_hours": 90,
+    "status": "نجاح - ملحق وCRO"
+  },
+  "22-11021721": {
+    "full_name": "انس محمد ادم محمد",
+    "cumulative_gpa": 1.85,
+    "cumulative_points": 167.0,
+    "cumulative_hours": 90,
+    "status": "نجاح - ملحق وCRO"
+  },
+  "22-11025286": {
+    "full_name": "إبراهيم تاج السر إبراهيم محمد",
+    "cumulative_gpa": 1.67,
+    "cumulative_points": 150.5,
+    "cumulative_hours": 90,
+    "status": "نجاح - ملحق وCRO"
+  },
+  "22-11033429": {
+    "full_name": "عثمان عبدالواحد محمد الطيب",
+    "cumulative_gpa": 2.1,
+    "cumulative_points": 189.0,
+    "cumulative_hours": 90,
+    "status": "نجاح - ملحق وCRO"
+  },
+  "22-11035851": {
+    "full_name": "البراء عصام فضل السيد مساعد",
+    "cumulative_gpa": 2.21,
+    "cumulative_points": 199.0,
+    "cumulative_hours": 90,
+    "status": "نجاح - ملحق وCRO"
+  },
+  "22-11036773": {
+    "full_name": "مازن نصرالدين احمد محمد",
+    "cumulative_gpa": 2.67,
+    "cumulative_points": 241.0,
+    "cumulative_hours": 90,
+    "status": "نجاح - CRO"
+  },
+  "22-11054074": {
+    "full_name": "ضياءالحق صلاح عبدالعزيز محمد",
+    "cumulative_gpa": 2.55,
+    "cumulative_points": 229.5,
+    "cumulative_hours": 90,
+    "status": "نجاح - ملحق وCRO"
+  },
+  "22-11064045": {
+    "full_name": "تبيان الأمين احمد حامد",
+    "cumulative_gpa": 1.46,
+    "cumulative_points": 131.5,
+    "cumulative_hours": 90,
+    "status": "نجاح - ملحق وCRO"
+  },
+  "22-11066004": {
+    "full_name": "عبدالرحيم عبدالمحسن بدوى محمداحمد",
+    "cumulative_gpa": 2.96,
+    "cumulative_points": 267.0,
+    "cumulative_hours": 90,
+    "status": "نجاح"
+  },
+  "22-11070458": {
+    "full_name": "محمدالمصطفى جبريل كرشوم شجر",
+    "cumulative_gpa": 3.05,
+    "cumulative_points": 274.5,
+    "cumulative_hours": 90,
+    "status": "نجاح"
+  },
+  "22-11088657": {
+    "full_name": "امال الفاتح الطيب محمد",
+    "cumulative_gpa": 2.28,
+    "cumulative_points": 205.5,
+    "cumulative_hours": 90,
+    "status": "نجاح - CRO"
+  },
+  "22-11097142": {
+    "full_name": "محمد أحمد الوليد محمد أحمد حبيب الله",
+    "cumulative_gpa": 2.53,
+    "cumulative_points": 228.0,
+    "cumulative_hours": 90,
+    "status": "نجاح - ملحق وCRO"
+  },
+  "22-11112802": {
+    "full_name": "مريم الباقر علي الصديق",
+    "cumulative_gpa": 2.89,
+    "cumulative_points": 260.5,
+    "cumulative_hours": 90,
+    "status": "نجاح - CRO"
+  },
+  "22-11115298": {
+    "full_name": "جميلة جمال جعفر عبيدالله",
+    "cumulative_gpa": 1.86,
+    "cumulative_points": 168.0,
+    "cumulative_hours": 90,
+    "status": "نجاح - ملحق وCRO"
+  },
+  "22-11134792": {
+    "full_name": "أنفال محمد عبدالسند عجبان",
+    "cumulative_gpa": 2.76,
+    "cumulative_points": 248.5,
+    "cumulative_hours": 90,
+    "status": "نجاح"
+  },
+  "22-11135816": {
+    "full_name": "زينب إبراهيم النور حسين",
+    "cumulative_gpa": 1.62,
+    "cumulative_points": 146.0,
+    "cumulative_hours": 90,
+    "status": "نجاح - ملحق وCRO"
+  },
+  "22-11140364": {
+    "full_name": "اسلام يحى إبراهيم الحسن",
+    "cumulative_gpa": 2.65,
+    "cumulative_points": 238.5,
+    "cumulative_hours": 90,
+    "status": "نجاح"
+  },
+  "22-11148243": {
+    "full_name": "اريج مبارك عبدالرحمن عبدالعزيز",
+    "cumulative_gpa": 2.46,
+    "cumulative_points": 222.0,
+    "cumulative_hours": 90,
+    "status": "نجاح - ملحق وCRO"
+  },
+  "22-11152289": {
+    "full_name": "فاطمة حسن احمد محمد",
+    "cumulative_gpa": 3.45,
+    "cumulative_points": 311.0,
+    "cumulative_hours": 90,
+    "status": "نجاح"
+  },
+  "22-11160529": {
+    "full_name": "ابوبكر سيف الدين الأمين عبدالخالق",
+    "cumulative_gpa": 2.41,
+    "cumulative_points": 217.0,
+    "cumulative_hours": 90,
+    "status": "نجاح - ملحق وCRO"
+  },
+  "22-11179850": {
+    "full_name": "مبشر رافع عمر محمد",
+    "cumulative_gpa": 2.11,
+    "cumulative_points": 190.5,
+    "cumulative_hours": 90,
+    "status": "نجاح - ملحق وCRO"
+  },
+  "22-11206603": {
+    "full_name": "امنية نصرالدين سالم إسماعيل",
+    "cumulative_gpa": 2.16,
+    "cumulative_points": 194.5,
+    "cumulative_hours": 90,
+    "status": "نجاح - ملحق وCRO"
+  },
+  "22-11207520": {
+    "full_name": "مؤمن بكري عزالدين الهادي",
+    "cumulative_gpa": 2.43,
+    "cumulative_points": 219.0,
+    "cumulative_hours": 90,
+    "status": "نجاح - ملحق"
+  },
+  "22-11215965": {
+    "full_name": "مصطفى الصافي عثمان التوم",
+    "cumulative_gpa": 2.37,
+    "cumulative_points": 213.5,
+    "cumulative_hours": 90,
+    "status": "نجاح - ملحق وCRO"
+  },
+  "22-11270915": {
+    "full_name": "نهاد محمد عبدالله عمر",
+    "cumulative_gpa": 2.1,
+    "cumulative_points": 189.5,
+    "cumulative_hours": 90,
+    "status": "نجاح - ملحق وCRO"
+  },
+  "22-11299076": {
+    "full_name": "مأب إبراهيم محمد إبراهيم",
+    "cumulative_gpa": 2.46,
+    "cumulative_points": 222.0,
+    "cumulative_hours": 90,
+    "status": "نجاح - ملحق وCRO"
+  },
+  "22-11299812": {
+    "full_name": "ابوبكرعبدالله إبراهيم بابكر",
+    "cumulative_gpa": 2.08,
+    "cumulative_points": 187.5,
+    "cumulative_hours": 90,
+    "status": "نجاح - ملحق وCRO"
+  },
+  "22-11315841": {
+    "full_name": "علي عبدالله عوض الله يوسف",
+    "cumulative_gpa": 2.34,
+    "cumulative_points": 211.0,
+    "cumulative_hours": 90,
+    "status": "نجاح - ملحق وCRO"
+  },
+  "22-11352534": {
+    "full_name": "محمدالمجتبى احمد ادم محمد",
+    "cumulative_gpa": 2.95,
+    "cumulative_points": 265.5,
+    "cumulative_hours": 90,
+    "status": "نجاح - CRO"
+  },
+  "22-11375049": {
+    "full_name": "شهد نورين عثمان ادم",
+    "cumulative_gpa": 2.43,
+    "cumulative_points": 219.0,
+    "cumulative_hours": 90,
+    "status": "نجاح - ملحق وCRO"
+  },
+  "22-11383898": {
+    "full_name": "ملك حسين عثمان عساف",
+    "cumulative_gpa": 2.97,
+    "cumulative_points": 267.5,
+    "cumulative_hours": 90,
+    "status": "نجاح - ملحق"
+  },
+  "22-11392147": {
+    "full_name": "اسراء فتح الرحمن عبد الحي",
+    "cumulative_gpa": 0.96,
+    "cumulative_points": 84.0,
+    "cumulative_hours": 87,
+    "status": "نجاح - ملحق وCRO"
+  },
+  "22-11400801": {
+    "full_name": "مودة فضل عبده فضل",
+    "cumulative_gpa": 2.21,
+    "cumulative_points": 199.5,
+    "cumulative_hours": 90,
+    "status": "نجاح - ملحق وCRO"
+  },
+  "22-11402785": {
+    "full_name": "راشد معتصم الشيخ محمداحمد",
+    "cumulative_gpa": 1.73,
+    "cumulative_points": 156.0,
+    "cumulative_hours": 90,
+    "status": "نجاح - ملحق وCRO"
+  },
+  "22-11403839": {
+    "full_name": "حمزة عبدالمتعال خضر محمد",
+    "cumulative_gpa": 1.56,
+    "cumulative_points": 140.5,
+    "cumulative_hours": 90,
+    "status": "نجاح - ملحق وCRO"
+  },
+  "22-11421487": {
+    "full_name": "محمد جمال سيد احمد عبدالله",
+    "cumulative_gpa": 3.43,
+    "cumulative_points": 309.5,
+    "cumulative_hours": 90,
+    "status": "نجاح"
+  },
+  "22-11454004": {
+    "full_name": "محمد عادل إبراهيم ادريس",
+    "cumulative_gpa": 1.03,
+    "cumulative_points": 93.0,
+    "cumulative_hours": 90,
+    "status": "نجاح - ملحق وCRO"
+  },
+  "22-11465336": {
+    "full_name": "عبدالاله بشرى إبراهيم محمد",
+    "cumulative_gpa": 1.7,
+    "cumulative_points": 153.0,
+    "cumulative_hours": 90,
+    "status": "نجاح - ملحق وCRO"
+  },
+  "22-11477839": {
+    "full_name": "محمد محسوب محمد علي حليل",
+    "cumulative_gpa": 2.61,
+    "cumulative_points": 235.0,
+    "cumulative_hours": 90,
+    "status": "نجاح - CRO"
+  },
+  "22-11484747": {
+    "full_name": "صديق مرزوق حاج بدري",
+    "cumulative_gpa": 1.56,
+    "cumulative_points": 141.0,
+    "cumulative_hours": 90,
+    "status": "نجاح - ملحق وCRO"
+  },
+  "22-11498174": {
+    "full_name": "ريان أنس طه الناطق",
+    "cumulative_gpa": 1.15,
+    "cumulative_points": 103.5,
+    "cumulative_hours": 90,
+    "status": "نجاح - ملحق وCRO"
+  },
+  "22-11589663": {
+    "full_name": "احمد ابوعبيدةعبدالرحيم مختار",
+    "cumulative_gpa": 2.41,
+    "cumulative_points": 217.0,
+    "cumulative_hours": 90,
+    "status": "نجاح - ملحق وCRO"
+  },
+  "22-11594076": {
+    "full_name": "هبه محمد عوض حسين",
+    "cumulative_gpa": 2.51,
+    "cumulative_points": 226.0,
+    "cumulative_hours": 90,
+    "status": "نجاح - CRO"
+  },
+  "22-11597862": {
+    "full_name": "مصطفى محمد مصطفى الشيخ",
+    "cumulative_gpa": 1.73,
+    "cumulative_points": 156.0,
+    "cumulative_hours": 90,
+    "status": "نجاح - ملحق وCRO"
+  },
+  "22-11609573": {
+    "full_name": "محمد جلال محمد عبده",
+    "cumulative_gpa": 2.04,
+    "cumulative_points": 184.0,
+    "cumulative_hours": 90,
+    "status": "نجاح - ملحق وCRO"
+  },
+  "22-11610067": {
+    "full_name": "وداد موسى الشريف مضوي",
+    "cumulative_gpa": 1.8,
+    "cumulative_points": 162.5,
+    "cumulative_hours": 90,
+    "status": "نجاح - ملحق وCRO"
+  },
+  "22-11611967": {
+    "full_name": "محمد المصطفى حاتم محمد الحسن",
+    "cumulative_gpa": 1.73,
+    "cumulative_points": 156.0,
+    "cumulative_hours": 90,
+    "status": "نجاح - ملحق"
+  },
+  "22-11633135": {
+    "full_name": "سوسن أنور الرشيد حسب الرسول",
+    "cumulative_gpa": 2.37,
+    "cumulative_points": 128.5,
+    "cumulative_hours": 54,
+    "status": "نجاح - بديل وCRO"
+  },
+  "22-11643135": {
+    "full_name": "باسل سيف اليزل احمد محمد",
+    "cumulative_gpa": 2.22,
+    "cumulative_points": 200.5,
+    "cumulative_hours": 90,
+    "status": "نجاح - ملحق وCRO"
+  },
+  "22-11647274": {
+    "full_name": "محمد صلاح إبراهيم ابكر",
+    "cumulative_gpa": 2.07,
+    "cumulative_points": 187.0,
+    "cumulative_hours": 90,
+    "status": "نجاح - ملحق وCRO"
+  },
+  "22-11674735": {
+    "full_name": "سجود محجوب عثمان احمد",
+    "cumulative_gpa": 2.24,
+    "cumulative_points": 202.0,
+    "cumulative_hours": 90,
+    "status": "نجاح - ملحق وCRO"
+  },
+  "22-11679876": {
+    "full_name": "وصال امين محمد زين احمد",
+    "cumulative_gpa": 1.63,
+    "cumulative_points": 147.5,
+    "cumulative_hours": 90,
+    "status": "نجاح - ملحق وCRO"
+  },
+  "22-11684734": {
+    "full_name": "هيام محمد احمد البحاري رحمة",
+    "cumulative_gpa": 1.87,
+    "cumulative_points": 169.0,
+    "cumulative_hours": 90,
+    "status": "نجاح - ملحق وCRO"
+  },
+  "22-11696880": {
+    "full_name": "عُلا عبدالرحمن عبدالله حميدان",
+    "cumulative_gpa": 2.15,
+    "cumulative_points": 194.0,
+    "cumulative_hours": 90,
+    "status": "نجاح - ملحق وCRO"
+  },
+  "22-22002645": {
+    "full_name": "انفال محي الدين خليل حسن",
+    "cumulative_gpa": 2.67,
+    "cumulative_points": 241.0,
+    "cumulative_hours": 90,
+    "status": "نجاح - ملحق وCRO"
+  },
+  "22-22002665": {
+    "full_name": "ليندا مجذوب ميرغني بادى",
+    "cumulative_gpa": 3.46,
+    "cumulative_points": 311.5,
+    "cumulative_hours": 90,
+    "status": "نجاح"
+  },
+  "22-22003442": {
+    "full_name": "أسماء خالد الشفيع عثمان",
+    "cumulative_gpa": 1.67,
+    "cumulative_points": 150.5,
+    "cumulative_hours": 90,
+    "status": "نجاح - ملحق وCRO"
+  },
+  "22-22003528": {
+    "full_name": "محمود الصديق محمود الزين",
+    "cumulative_gpa": 2.33,
+    "cumulative_points": 210.5,
+    "cumulative_hours": 90,
+    "status": "نجاح - ملحق وCRO"
+  },
+  "22-22003926": {
+    "full_name": "يوسف عزمى يوسف احمدون",
+    "cumulative_gpa": 2.43,
+    "cumulative_points": 219.5,
+    "cumulative_hours": 90,
+    "status": "نجاح - CRO"
+  },
+  "22-31009477": {
+    "full_name": "ابوعبيدة محمد فضل علي",
+    "cumulative_gpa": 2.25,
+    "cumulative_points": 203.0,
+    "cumulative_hours": 90,
+    "status": "نجاح - ملحق وCRO"
+  },
+  "22-31012333": {
+    "full_name": "محمد مهدي عبدالله جبريل",
+    "cumulative_gpa": 2.57,
+    "cumulative_points": 231.5,
+    "cumulative_hours": 90,
+    "status": "نجاح - ملحق وCRO"
+  },
+  "22-31017289": {
+    "full_name": "سكينة البشير حمد النيل حسين",
+    "cumulative_gpa": 2.64,
+    "cumulative_points": 238.0,
+    "cumulative_hours": 90,
+    "status": "نجاح - ملحق"
+  },
+  "22-32002471": {
+    "full_name": "ميادة محمد الحسن علي سعيد",
+    "cumulative_gpa": 2.39,
+    "cumulative_points": 215.5,
+    "cumulative_hours": 90,
+    "status": "نجاح - CRO"
+  },
+  "22-32005171": {
+    "full_name": "ريان ادم عثمان إبراهيم",
+    "cumulative_gpa": 2.71,
+    "cumulative_points": 244.5,
+    "cumulative_hours": 90,
+    "status": "نجاح - ملحق وCRO"
+  },
+  "22-32006817": {
+    "full_name": "فائزة محمد احمد محمد",
+    "cumulative_gpa": 2.98,
+    "cumulative_points": 268.5,
+    "cumulative_hours": 90,
+    "status": "نجاح - CRO"
+  },
+  "22-32007194": {
+    "full_name": "عوض محمد حمد ابوكوع",
+    "cumulative_gpa": 3.47,
+    "cumulative_points": 312.5,
+    "cumulative_hours": 90,
+    "status": "نجاح - CRO"
+  },
+  "31004725": {
+    "full_name": "نور صلاح الدين على عبدالمجيد",
+    "cumulative_gpa": 2.65,
+    "cumulative_points": 239.0,
+    "cumulative_hours": 90,
+    "status": "نجاح"
+  },
+  "31009113": {
+    "full_name": "مصعب عثمان عمر محمد",
+    "cumulative_gpa": 1.8,
+    "cumulative_points": 162.0,
+    "cumulative_hours": 90,
+    "status": "نجاح - ملحق وCRO"
+  },
+  "31009609": {
+    "full_name": "محمد خالد عبد الماجد الصادق",
+    "cumulative_gpa": 2.07,
+    "cumulative_points": 186.5,
+    "cumulative_hours": 90,
+    "status": "نجاح - ملحق وCRO"
+  },
+  "31009648": {
+    "full_name": "وعد ياسر علي موسى",
+    "cumulative_gpa": 2.39,
+    "cumulative_points": 215.5,
+    "cumulative_hours": 90,
+    "status": "نجاح - ملحق وCRO"
+  },
+  "31011488": {
+    "full_name": "عبداللطيف عبدالكريم محمد صالح محمدخير",
+    "cumulative_gpa": 2.39,
+    "cumulative_points": 208.5,
+    "cumulative_hours": 87,
+    "status": "نجاح - وCRO\nبديل وملحق"
+  },
+  "31018130": {
+    "full_name": "خالد احمد محمد الحسن عثمان",
+    "cumulative_gpa": 2.43,
+    "cumulative_points": 219.5,
+    "cumulative_hours": 90,
+    "status": "نجاح - CRO"
+  },
+  "31023351": {
+    "full_name": "محمد خالد محمد أحمد",
+    "cumulative_gpa": 1.76,
+    "cumulative_points": 159.0,
+    "cumulative_hours": 90,
+    "status": "نجاح - ملحق وCRO"
+  },
+  "31027796": {
+    "full_name": "رامى خالد الزبير سعد",
+    "cumulative_gpa": 2.33,
+    "cumulative_points": 210.5,
+    "cumulative_hours": 90,
+    "status": "نجاح - CRO"
+  },
+  "31044931": {
+    "full_name": "منى عبدالله محمد نعمان",
+    "cumulative_gpa": 1.8,
+    "cumulative_points": 162.5,
+    "cumulative_hours": 90,
+    "status": "نجاح - ملحق وCRO"
+  },
+  "31801820": {
+    "full_name": "حسنة جمعة محمد أحمد",
+    "cumulative_gpa": 2.17,
+    "cumulative_points": 196.0,
+    "cumulative_hours": 90,
+    "status": "نجاح - ملحق وCRO"
+  },
+  "31804615": {
+    "full_name": "طه محمد عبدالله محمود",
+    "cumulative_gpa": 2.17,
+    "cumulative_points": 195.5,
+    "cumulative_hours": 90,
+    "status": "نجاح - ملحق وCRO"
+  },
+  "31804709": {
+    "full_name": "عبدالرحمن خالد عبدالله محمد",
+    "cumulative_gpa": 1.96,
+    "cumulative_points": 177.0,
+    "cumulative_hours": 90,
+    "status": "نجاح - ملحق وCRO"
+  },
+  "31810865": {
+    "full_name": "مصعب بابكر آدم أحمد",
+    "cumulative_gpa": 3.21,
+    "cumulative_points": 289.0,
+    "cumulative_hours": 90,
+    "status": "نجاح"
+  },
+  "31812624": {
+    "full_name": "سنهوري الخليفة محمد الريح",
+    "cumulative_gpa": 1.05,
+    "cumulative_points": 94.5,
+    "cumulative_hours": 90,
+    "status": "نجاح - ملحق وCRO"
+  },
+  "31901579": {
+    "full_name": "صهيب احمد حسن يوسف",
+    "cumulative_gpa": 2.02,
+    "cumulative_points": 182.5,
+    "cumulative_hours": 90,
+    "status": "نجاح"
+  },
+  "31902016": {
+    "full_name": "منهل عوض سيد عثمان",
+    "cumulative_gpa": 2.37,
+    "cumulative_points": 213.5,
+    "cumulative_hours": 90,
+    "status": "نجاح - ملحق وCRO"
+  },
+  "31902035": {
+    "full_name": "مآب عوض سيد عثمان",
+    "cumulative_gpa": 2.65,
+    "cumulative_points": 238.5,
+    "cumulative_hours": 90,
+    "status": "نجاح - ملحق وCRO"
+  },
+  "BIT20022": {
+    "full_name": "بكري هاشم محمد ميرغنى",
+    "cumulative_gpa": 1.65,
+    "cumulative_points": 148.5,
+    "cumulative_hours": 90,
+    "status": "نجاح - ملحق وCRO"
+  },
+  "BIT20038": {
+    "full_name": "عسجد ابن عمر ادريس مالك",
+    "cumulative_gpa": 1.97,
+    "cumulative_points": 178.0,
+    "cumulative_hours": 90,
+    "status": "نجاح - ملحق وCRO"
+  },
+  "BIT20047": {
+    "full_name": "محمد حسن طالب حمد",
+    "cumulative_gpa": 2.26,
+    "cumulative_points": 204.0,
+    "cumulative_hours": 90,
+    "status": "نجاح"
+  }
+}

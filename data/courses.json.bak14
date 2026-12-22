@@ -1,0 +1,72 @@
+{
+  "hasban2": {
+    "name": "الحسبان (2)",
+    "semester": 3,
+    "hours": 3
+  },
+  "ihsaa": {
+    "name": "إحصاء وإحتمالات",
+    "semester": 3,
+    "hours": 3
+  },
+  "jabr_khati": {
+    "name": "الجبر الخطي",
+    "semester": 3,
+    "hours": 3
+  },
+  "asaleeb2": {
+    "name": "أساليب البرمجة (2)",
+    "semester": 3,
+    "hours": 4
+  },
+  "tahlil1": {
+    "name": "تحليل وتصميم النظم (1)",
+    "semester": 3,
+    "hours": 3
+  },
+  "maharat": {
+    "name": "مهارات الإتصال",
+    "semester": 3,
+    "hours": 2
+  },
+  "mabadi": {
+    "name": "مبادئ تقانة المعلومات",
+    "semester": 3,
+    "hours": 3
+  },
+  "ihsaa_tatbiqi": {
+    "name": "إحصاء تطبيقي",
+    "semester": 4,
+    "hours": 3
+  },
+  "oop": {
+    "name": "البرمجة الموجهة نحو الكائنات",
+    "semester": 4,
+    "hours": 4
+  },
+  "hayaakil": {
+    "name": "هياكل البيانات والخوارزميات",
+    "semester": 4,
+    "hours": 4
+  },
+  "tahlil2": {
+    "name": "تحليل وتصميم النظم (2)",
+    "semester": 4,
+    "hours": 3
+  },
+  "databases1": {
+    "name": "قواعد البيانات (1)",
+    "semester": 4,
+    "hours": 4
+  },
+  "tafa3ul": {
+    "name": "تفاعل الإنسان والحاسوب",
+    "semester": 4,
+    "hours": 3
+  },
+  "buhooth": {
+    "name": "بحوث العمليات",
+    "semester": 4,
+    "hours": 3
+  }
+}
