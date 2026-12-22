@@ -1,0 +1,588 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<title>امتحانات البرمجة 2</title>
+<meta name="claude:search" content="امتحانات تدريبية تفاعلية بالعربية في لغة C++ لمقرر Programming Methods 2: الدوال، المصفوفات، النداء الذاتي، المؤشرات، السجلات، ثم امتحان نهائي شامل. لكل موضوع 4 نماذج ونموذج عشوائي، مع تصحيح تلقائي وحلول نموذجية. Interactive C++ practice exams and quiz with a blue and red exam-paper look.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alexandria:wght@500;700&family=IBM+Plex+Sans+Arabic:wght@400;600&family=JetBrains+Mono:wght@400;600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#15161c);--ink:light-dark(#171a2b,#eceef8);--mut:light-dark(#596080,#a6acc8);--blue:light-dark(#2340c4,#2a3fae);--link:light-dark(#2340c4,#a3b3ff);--soft:light-dark(#eef1ff,#20243a);--line:light-dark(#cdd4f3,#3a4060);--red:light-dark(#cf1f3b,#ff7086);--redbg:light-dark(#ffeef0,#3a1c25);--ok:light-dark(#0b7a45,#5fd79a);--okbg:light-dark(#e6f7ee,#16342a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 "IBM Plex Sans Arabic",Tahoma,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Alexandria,Tahoma,sans-serif;line-height:1.25;margin:0}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer;min-height:44px}
+:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+code,pre,.mono{font-family:"JetBrains Mono",Consolas,monospace;font-size:14.5px}
+code{direction:ltr;unicode-bidi:isolate;background:var(--soft);border-radius:4px;padding:1px 5px;overflow-wrap:anywhere}
+pre{direction:ltr;text-align:left;overflow-x:auto;margin:10px 0;padding:14px;background:var(--soft);border-radius:8px;line-height:1.75;white-space:pre}
+.w{max-width:860px;margin:auto;padding-inline:16px}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>
+header{background:var(--blue);color:#fff;padding-top:26px}
+header h1{font-size:clamp(30px,7vw,44px)}
+header p{margin:6px 0 18px;max-width:60ch}
+.tabs{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}
+.tabs button{flex:none;border:0;background:none;color:#fff;padding:8px 14px;border-radius:10px 10px 0 0;font-weight:600}
+.tabs button[aria-selected=true]{background:var(--bg);color:var(--link)}
+</style>
+<header><div class="w"><h1>امتحانات البرمجة 2</h1>
+<p>امتحانات تدريبية من محاضرات C++، تصحّح نفسك فوراً وتغيّر النموذج متى شئت.</p>
+<div class="tabs" role="tablist" id="tabs"></div></div></header>
+<style>
+.head{padding-block:22px 6px}
+.head h2{font-size:26px}.head p{margin:4px 0 14px;color:var(--mut)}
+.forms{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px}
+.forms button{border:1.5px solid var(--line);background:none;border-radius:8px;padding:6px 2px;line-height:1.3;font-size:15px}
+.forms small{display:block;font-size:13px;color:var(--mut)}
+.forms [aria-pressed=true]{background:var(--soft);border-color:var(--link);color:var(--link);font-weight:600}
+.big{border:0;border-radius:10px;background:var(--red);color:light-dark(#fff,#24090f);font-weight:600;padding:10px 20px}
+.alt{border:1.5px solid var(--link);border-radius:10px;background:none;color:var(--link);font-weight:600;padding:9px 18px}
+.score{display:flex;flex-wrap:wrap;gap:12px 22px;align-items:center;margin-top:20px;padding:18px;background:var(--redbg);border-radius:12px}
+.score b{font:700 34px/1.5 Alexandria,sans-serif;color:var(--red);border:4px solid var(--red);border-radius:52% 48% 55% 45%/50% 56% 44% 50%;padding:8px 22px;transform:rotate(-4deg);direction:ltr}
+.score p{margin:0;flex:1 1 220px}
+.score div{display:flex;flex-wrap:wrap;gap:8px}
+</style>
+<main class="w">
+<section class="head"><h2 id="title"></h2><p id="info"></p><div class="forms" id="forms"></div>
+<div class="score" id="score" hidden></div></section>
+<style>
+.g{margin-top:30px}
+.g>h3{font-size:20px;color:var(--link);border-bottom:2px solid var(--link);padding-bottom:8px;display:flex;justify-content:space-between;gap:10px}
+.g>h3 span{font-size:15px;font-weight:500;flex:none}
+.q{padding:18px 0;border-bottom:1px solid var(--line)}
+.q>p{margin:0 0 10px}
+.q>p>b{color:var(--link)}
+.opts{display:grid;gap:8px}
+.opts.two{grid-template-columns:1fr 1fr}
+.opts button{text-align:start;border:1.5px solid var(--line);background:none;border-radius:8px;padding:9px 14px}
+.opts [aria-pressed=true]{border-color:var(--link);background:var(--soft);box-shadow:inset 0 0 0 1px var(--link)}
+.opts .good{border-color:var(--ok)!important;background:var(--okbg)!important;box-shadow:none}
+.opts .bad{border-color:var(--red)!important;background:var(--redbg)!important;box-shadow:none}
+input,textarea,select{font-size:16px;border:1.5px solid var(--line);border-radius:8px;background:var(--bg);padding:9px 12px;width:100%}
+textarea{display:block;resize:vertical;line-height:1.7}
+textarea.mono{direction:ltr;text-align:left;font-size:16px}
+pre input{display:inline-block;width:7em;padding:3px 8px;font:600 16px "JetBrains Mono",monospace;border-color:var(--link);text-align:left}
+input.good{border-color:var(--ok)}input.bad{border-color:var(--red)}
+.lines{direction:ltr;overflow-x:auto;background:var(--soft);border-radius:8px;padding:6px}
+.lines>div{width:max-content;min-width:100%;display:grid}
+.lines button{display:flex;gap:12px;text-align:left;border:0;background:none;border-radius:6px;padding:4px 8px;white-space:pre;align-items:center;min-height:44px}
+.lines i{font-style:normal;color:var(--mut);width:1.6em;flex:none;text-align:center}
+.lines [aria-pressed=true]{background:light-dark(#d3dbff,#35406f)}
+.lines .good{background:var(--okbg)!important;color:var(--ok)}.lines .bad{background:var(--redbg)!important;color:var(--red)}
+.lines [data-used=true] i{color:#fff;background:light-dark(#2340c4,#4a61d8);border-radius:50%;line-height:1.6em}
+.pair{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px;align-items:center;margin-bottom:8px}
+.fb{margin-top:12px;border-radius:8px;padding:10px 14px;background:var(--redbg)}
+.fb.good{background:var(--okbg)}.fb.self{background:var(--soft)}
+.fb p{margin:0 0 4px}.fb pre{background:var(--bg)}
+.marks{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.marks button{border:1.5px solid var(--red);background:none;color:var(--red);border-radius:50%;width:44px;font-weight:600;padding:0}
+.marks [aria-pressed=true]{background:var(--red);color:light-dark(#fff,#24090f)}
+.hint{color:var(--mut);font-size:15px;margin:6px 0 0}
+.fb ul{margin:4px 0;padding-inline-start:22px}
+.bar{position:sticky;bottom:0;background:var(--bg);border-top:1px solid var(--line);padding-block:10px max(10px,env(safe-area-inset-bottom,0px));margin-top:24px;z-index:2}
+.bar .w{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.bar span{flex:1 1 90px;color:var(--mut);font-size:15px}
+footer{padding:22px 0 40px;color:var(--mut);font-size:15px}
+@media(max-width:420px){.bar span{flex-basis:100%}.bar button{flex:1}}
+</style>
+<div id="exam"></div></main>
+<div class="bar"><div class="w"><span id="count" aria-live="polite"></span><button class="alt" id="change">غيّر الامتحان</button><button class="big" id="submit">صحّح الامتحان</button></div></div>
+<footer class="w">أسئلة تدريبية مبنية على المحاضرات وليست امتحانات رسمية. الأكواد مكتوبة بأسلوب المحاضرات (<code>iostream.h</code> و <code>main()</code>). في المترجمات الحديثة اكتب <code>#include&lt;iostream&gt;</code> ثم <code>using namespace std;</code> و <code>int main()</code>، واحذف <code>conio.h</code> و <code>getch()</code>.</footer>
+<script>
+{
+const BANK=[[[
+{"t": "mcq", "q": "ما هي الدالة (Function)؟", "o": ["برنامج فرعي يؤدي مهمة محددة وله اسم يُستدعى به", "متغير يحجز مكاناً في الذاكرة لتخزين قيمة واحدة", "مجموعة عناصر من نوع بياني واحد تحت اسم واحد", "مكتبة جاهزة تضاف في أول البرنامج بكلمة include"]}, 
+{"t": "mcq", "q": "ما ناتج `pow(2,5)`؟", "x": "الأول هو الأساس والثاني هو القوة: 2×2×2×2×2.", "o": ["32", "10", "25", "7"]}, 
+{"t": "mcq", "q": "في أي مكتبة توجد الدالتان `gets` و `puts`؟", "o": ["`stdio.h`", "`math.h`", "`conio.h`", "`iostream.h`"]}, 
+{"t": "tf", "q": "يمكن استدعاء الدالة داخل `main()` أو داخل أي دالة أخرى.", "a": true}, 
+{"t": "tf", "q": "الدالة من نوع `void` يجب أن تعيد قيمة باستخدام `return`.", "x": "دالة void لا تعيد قيمة.", "a": false}, 
+{"t": "tf", "q": "تُستخدم الدالة `gets` لإدخال الأعداد الصحيحة.", "x": "تتعامل مع السلاسل الحرفية فقط.", "a": false}, 
+{"t": "fill", "q": "تنقسم الدوال إلى نوعين: دوال قياسية ودوال ___ يعرّفها المبرمج.", "a": ["غير قياسية", "غير القياسية", "الغير قياسية", "غيرقياسية"]}, 
+{"t": "comp", "q": "أكمل البرنامج ليطبع حاصل جمع عددين.", "c": "«int» sum(int x, int y)\n{ int s;\n  s = x + y;\n  «return» s; }\nmain()\n{ int a, b;\n  cin >> a >> b;\n  cout << «sum»(a, b); }"}, 
+{"t": "out", "q": "أوجد ناتج البرنامج:", "x": "f(3)=9+1 و f(5)=25+1.", "c": "int f(int x)\n{ return x * x + 1; }\nmain()\n{ cout << f(3) << \" \" << f(5); }", "a": "10 26"}, 
+{"t": "out", "q": "أوجد ناتج البرنامج:", "x": "كل استدعاء يطبع من 1 حتى n في سطر.", "c": "void show(int n)\n{ int i;\n  for (i = 1; i <= n; i++)\n    cout << i << \" \";\n  cout << endl; }\nmain()\n{ show(3);\n  show(2); }", "a": "1 2 3 \n1 2"}, 
+{"t": "out", "q": "أوجد ناتج البرنامج:", "x": "الدالة تعيد الفرق الموجب: 5 + 5.", "c": "int f(int a, int b)\n{ if (a >= b)\n    return a - b;\n  else\n    return b - a; }\nmain()\n{ cout << f(4, 9) + f(9, 4); }", "a": "10"}, 
+{"t": "err", "q": "السطر الخطأ في برنامج يطبع مجموع عددين:", "fix": "  return s; }", "x": "الدالة من نوع int فيجب أن تعيد قيمة، وإلا كان الناتج غير صحيح.", "n": 3, "c": "int sum(int x, int y)\n{ int s;\n  s = x + y;\n  cout << \"done\"; }\nmain()\n{ cout << sum(3, 4); }"}, 
+{"t": "order", "q": "رتّب أسطر الدالة التي تعيد حاصل ضرب عددين:", "l": ["int mul(int x, int y)", "{", "int m;", "m = x * y;", "return m;", "}"]}, 
+{"t": "short", "q": "اذكر الخطوات الثلاث للتعامل مع الدالة غير القياسية.", "m": ["1) الإعلان عن الدالة: إخبار المترجم بوجودها.", "2) استدعاء الدالة: استخدامها بكتابة اسمها والقيم.", "3) تعريف الدالة: كتابة التعليمات التي تؤدي الغرض."]}, 
+{"t": "write", "q": "اكتب برنامجاً يستخدم دالة لإيجاد حاصل ضرب عددين صحيحين مدخلين من المستخدم.", "in": "3 4", "c": "int mul(int x, int y)\n{ int m;\n  m = x * y;\n  return m; }\nmain()\n{ int x, y;\n  cin >> x >> y;\n  cout << \"mul=\" << mul(x, y);\n  getch(); }", "r": "mul=12"}, 
+{"t": "write", "q": "اكتب برنامجاً يحتوي على دالة تطبع هل العدد المدخل زوجي (even) أم فردي (odd).", "in": "7", "c": "void check(int n)\n{ if (n % 2 == 0)\n    cout << \"even\";\n  else\n    cout << \"odd\"; }\nmain()\n{ int n;\n  cin >> n;\n  check(n);\n  getch(); }", "r": "odd"}], [
+{"t": "mcq", "q": "أي الدوال التالية دالة قياسية معرفة في `math.h`؟", "o": ["`sqrt`", "`puts`", "`main`", "`getch`"]}, 
+{"t": "mcq", "q": "ما نوع القيمة المعادة لدالة مهمتها الطباعة فقط؟", "o": ["`void`", "`int`", "`return`", "`float`"]}, 
+{"t": "mcq", "q": "إذا كُتب تعريف الدالة قبل `main()` فإننا نستغني عن:", "o": ["الإعلان عن الدالة", "استدعاء الدالة", "معاملات الدالة", "تعليمات الدالة"]}, 
+{"t": "tf", "q": "يمكن أن يكون استدعاء الدالة جزءاً من تعبير مثل `4 * sqr(2)`.", "a": true}, 
+{"t": "tf", "q": "الدالة `abs(-7)` تعيد القيمة 7.", "a": true}, 
+{"t": "tf", "q": "لا يمكن أن يحتوي البرنامج على أكثر من دالة واحدة بجانب `main()`.", "x": "مثال المحاضرة احتوى على دالتين: sqr و cub.", "a": false}, 
+{"t": "fill", "q": "تُستخدم الدالة ___ لإيجاد الجذر التربيعي لأي عدد.", "a": ["sqrt", "sqrt()"]}, 
+{"t": "comp", "q": "أكمل الدالة لتطبع العدد الأكبر بين عددين.", "c": "«void» big(int x, int y)\n{ int z;\n  if (x «>=|>» y)\n    z = x;\n  else\n    z = «y»;\n  cout << \"max=\" << z; }\nmain()\n{ big(3, 4); }"}, 
+{"t": "out", "q": "أوجد ناتج البرنامج:", "x": "4*sqr(2) = 4×4 = 16.", "c": "int sqr(int a)\n{ return a * a; }\nint cub(int q)\n{ return q * q * q; }\nmain()\n{ cout << sqr(4) << endl;\n  cout << cub(2) << endl;\n  cout << 4 * sqr(2); }", "a": "16\n8\n16"}, 
+{"t": "out", "q": "أوجد ناتج البرنامج:", "x": "ينفذ الاستدعاء الداخلي أولاً: add(3,7).", "c": "int add(int x, int y)\n{ return x + y; }\nmain()\n{ cout << add(add(1, 2), add(3, 4)); }", "a": "10"}, 
+{"t": "out", "q": "أوجد ناتج البرنامج:", "x": "x داخل الدالة نسخة، فلا يتغير x في main.", "c": "void f(int x)\n{ x = x + 10;\n  cout << x << \" \"; }\nmain()\n{ int x = 5;\n  f(x);\n  cout << x; }", "a": "15 5"}, 
+{"t": "err", "q": "السطر الخطأ في برنامج يطبع العدد الأكبر:", "fix": "  big(a, b); }", "x": "دالة void لا تعيد قيمة فلا توضع داخل cout.", "n": 7, "c": "void big(int x, int y)\n{ if (x >= y)\n    cout << x;\n  else\n    cout << y; }\nmain()\n{ int a = 3, b = 8;\n  cout << big(a, b); }"}, 
+{"t": "match", "q": "صِل كل دالة بوظيفتها:", "p": [["gets", "إدخال سلسلة حرفية"], ["puts", "طباعة سلسلة حرفية"], ["abs", "القيمة المطلقة"], ["pow", "رفع عدد لقوة"]]}, 
+{"t": "short", "q": "ما الفرق بين الدالة القياسية والدالة غير القياسية؟", "m": ["القياسية: معرفة مسبقاً في لغة C++، وتُستخدم بعد تحديد مكتبتها، مثل sqrt في math.h.", "غير القياسية: يعرّفها المبرمج بنفسه لتؤدي مهمة غير متوفرة في مكتبة اللغة."]}, 
+{"t": "write", "q": "اكتب برنامجاً يحتوي على دالتين: واحدة تعيد مربع العدد المدخل والأخرى تعيد مكعبه.", "in": "5", "c": "int sqr(int a)\n{ return a * a; }\nint cub(int a)\n{ return a * a * a; }\nmain()\n{ int n;\n  cin >> n;\n  cout << \"Square=\" << sqr(n) << endl;\n  cout << \"Cube=\" << cub(n);\n  getch(); }", "r": "Square=25\nCube=125"}, 
+{"t": "write", "q": "اكتب برنامجاً يستخدم دالة تعيد أكبر عدد بين ثلاثة أعداد مدخلة.", "in": "4 9 2", "c": "int max3(int a, int b, int c)\n{ int m = a;\n  if (b > m) m = b;\n  if (c > m) m = c;\n  return m; }\nmain()\n{ int a, b, c;\n  cin >> a >> b >> c;\n  cout << \"max=\" << max3(a, b, c);\n  getch(); }", "r": "max=9"}], [
+{"t": "mcq", "q": "ما الجملة التي تعيد قيمة من الدالة إلى مكان استدعائها؟", "o": ["`return`", "`cout`", "`void`", "`include`"]}, 
+{"t": "mcq", "q": "أي مما يلي إعلان صحيح عن دالة تستقبل عددين وتعيد عدداً صحيحاً؟", "o": ["`int f(int x, int y);`", "`f int(int x, int y);`", "`int f(x, y int);`", "`void int f(x, y);`"]}, 
+{"t": "mcq", "q": "في الاستدعاء `cout << factorial(x);` ماذا ينفذ أولاً؟", "o": ["استدعاء الدالة وحساب القيمة", "طباعة الناتج على الشاشة", "الإعلان عن الدالة من جديد", "إنهاء البرنامج بالكامل"]}, 
+{"t": "tf", "q": "معاملات الدالة تكتب بين قوسين وتفصل بينها فاصلة.", "a": true}, 
+{"t": "tf", "q": "الإعلان عن الدالة يعني كتابة التعليمات التي تنفذها.", "x": "هذا هو التعريف، أما الإعلان فهو إخبار المترجم بوجودها.", "a": false}, 
+{"t": "tf", "q": "`pow(3,2)` تعطي 8.", "x": "3 أس 2 = 9.", "a": false}, 
+{"t": "fill", "q": "توجد الدوال `abs` و `sqrt` و `pow` في المكتبة ___", "a": ["math.h", "<math.h>", "math"]}, 
+{"t": "comp", "q": "أكمل البرنامج الذي يعلن عن الدالة قبل `main()` ويعرّفها بعدها.", "c": "int twice(int x)«;»\nmain()\n{ cout << twice(«6»); // الناتج 12\n}\nint «twice»(int x)\n{ return 2 * x; }"}, 
+{"t": "out", "q": "أوجد ناتج البرنامج:", "c": "#include<math.h>\nmain()\n{ cout << abs(-9) << \" \" << sqrt(49) << \" \" << pow(3, 3); }", "a": "9 7 27"}, 
+{"t": "out", "q": "أوجد ناتج البرنامج:", "x": "1+2+3+4 = 10 ثم 21.", "c": "int f(int n)\n{ int i, s = 0;\n  for (i = 1; i <= n; i++)\n    s = s + i;\n  return s; }\nmain()\n{ cout << f(4) << endl << f(6); }", "a": "10\n21"}, 
+{"t": "out", "q": "أوجد ناتج البرنامج:", "c": "void line(int n)\n{ int i;\n  for (i = 0; i < n; i++)\n    cout << \"*\";\n  cout << endl; }\nmain()\n{ int k;\n  for (k = 1; k <= 3; k++)\n    line(k); }", "a": "*\n**\n***"}, 
+{"t": "err", "q": "السطر الخطأ في برنامج يطبع مربع العدد 5:", "fix": "  return v; }", "x": "الدالة تعيد a بدلاً من الناتج v، فتطبع 5 بدلاً من 25.", "n": 3, "c": "int sqr(int a)\n{ int v;\n  v = a * a;\n  return a; }\nmain()\n{ cout << sqr(5); }"}, 
+{"t": "order", "q": "رتّب أجزاء البرنامج عند تعريف الدالة بعد main (استخدم الشكل العام):", "l": ["#include<iostream.h>", "int f(int x);", "main()", "{ cout << f(2); }", "int f(int x)", "{ return x + 1; }"]}, 
+{"t": "short", "q": "اكتب الصيغة العامة لتعريف الدالة، واشرح كل جزء.", "m": ["return_type function_name (type argument1, type argument2, ...) { statements; return value; }", "return_type نوع القيمة المعادة، function_name اسم الدالة، arguments المعاملات وأنواعها، return القيمة الراجعة."]}, 
+{"t": "write", "q": "اكتب برنامجاً يستخدم دالة لحساب مساحة المستطيل من الطول والعرض المدخلين.", "in": "5 3", "c": "int area(int l, int w)\n{ return l * w; }\nmain()\n{ int l, w;\n  cin >> l >> w;\n  cout << \"area=\" << area(l, w);\n  getch(); }", "r": "area=15"}, 
+{"t": "write", "q": "اكتب برنامجاً يستخدم دالة تعيد مضروب العدد المدخل باستخدام `for`.", "in": "5", "c": "int fact(int n)\n{ int i, f = 1;\n  for (i = 1; i <= n; i++)\n    f = f * i;\n  return f; }\nmain()\n{ int n;\n  cin >> n;\n  cout << \"fact=\" << fact(n);\n  getch(); }", "r": "fact=120"}], [
+{"t": "mcq", "q": "ما ناتج `abs(-3) + sqrt(16)`؟", "o": ["7", "1", "13", "19"]}, 
+{"t": "mcq", "q": "كم مرة يمكن استدعاء الدالة نفسها في البرنامج؟", "o": ["أي عدد من المرات", "مرة واحدة فقط", "مرتين على الأكثر", "مرة لكل متغير فيها"]}, 
+{"t": "mcq", "q": "أي استدعاء صحيح للدالة `int sum(int x, int y)`؟", "o": ["`s = sum(3, 4);`", "`s = sum(int 3, int 4);`", "`s = sum 3, 4;`", "`s = int sum(3, 4);`"]}, 
+{"t": "tf", "q": "الدالة `puts` تستخدم في طباعة السلسلة الحرفية.", "a": true}, 
+{"t": "tf", "q": "يجب أن تكون أسماء المتغيرات في الاستدعاء مطابقة لأسماء معاملات الدالة.", "x": "المهم العدد والنوع والترتيب، لا الأسماء.", "a": false}, 
+{"t": "tf", "q": "قبل استخدام دالة قياسية يجب تضمين مكتبتها أولاً.", "a": true}, 
+{"t": "fill", "q": "إخبار المترجم بوجود الدالة يسمى ___ عن الدالة.", "a": ["الإعلان", "الاعلان", "إعلان", "اعلان"]}, 
+{"t": "comp", "q": "أكمل الدالة التي تعيد 1 إذا كان العدد زوجياً و 0 إذا كان فردياً.", "c": "int even(«int» n)\n{ if (n % «2» == 0)\n    return 1;\n  else\n    «return» 0; }\nmain()\n{ cout << even(8); }"}, 
+{"t": "out", "q": "أوجد ناتج البرنامج:", "x": "f(10)=20 لأن 10 ليست أكبر من 10، و f(3)=13 ثم f(13)=3.", "c": "int f(int x)\n{ if (x > 10)\n    return x - 10;\n  return x + 10; }\nmain()\n{ cout << f(15) << \" \" << f(10) << \" \" << f(f(3)); }", "a": "5 20 3"}, 
+{"t": "out", "q": "إذا أدخل المستخدم 4 ثم 6 فما الناتج؟", "in": "4 6", "c": "float avg(int a, int b)\n{ return (a + b) / 2.0; }\nmain()\n{ int x, y;\n  cin >> x >> y;\n  cout << \"avg=\" << avg(x, y) << endl;\n  cout << avg(x, 5); }", "a": "avg=5\n4.5"}, 
+{"t": "out", "q": "أوجد ناتج البرنامج:", "x": "b(1)=3×3=9، و b(2)=12 ثم a(12)=14.", "c": "int a(int x)\n{ return x + 2; }\nint b(int x)\n{ return a(x) * 3; }\nmain()\n{ cout << b(1) << \" \" << a(b(2)); }", "a": "9 14"}, 
+{"t": "err", "q": "السطر الخطأ في برنامج يجمع عددين:", "fix": "  cout << sum(a, b); }", "x": "الدالة تحتاج معاملين والاستدعاء أرسل معاملاً واحداً.", "n": 5, "c": "int sum(int x, int y)\n{ return x + y; }\nmain()\n{ int a = 2, b = 5;\n  cout << \"s=\";\n  cout << sum(a); }"}, 
+{"t": "match", "q": "صِل كل مصطلح بمثاله:", "p": [["إعلان", "`int f(int x);`"], ["استدعاء", "`y = f(5);`"], ["تعريف", "`int f(int x) { return x; }`"], ["تضمين مكتبة", "`#include<math.h>`"]]}, 
+{"t": "short", "q": "اذكر فائدتين لاستخدام الدوال، مع مثال لدالة قياسية ومكتبتها.", "m": ["تقسيم البرنامج إلى أجزاء يؤدي كل منها مهمة محددة.", "كتابة الكود مرة واحدة واستدعاؤه عدة مرات.", "مثال: sqrt في المكتبة math.h."]}, 
+{"t": "write", "q": "اكتب برنامج آلة حاسبة بسيطة يحتوي على أربع دوال: جمع وطرح وضرب وقسمة عددين مدخلين.", "in": "8 2", "c": "int add(int a, int b) { return a + b; }\nint sub(int a, int b) { return a - b; }\nint mul(int a, int b) { return a * b; }\nfloat dv(float a, float b) { return a / b; }\nmain()\n{ int x, y;\n  cin >> x >> y;\n  cout << \"add=\" << add(x, y) << endl;\n  cout << \"sub=\" << sub(x, y) << endl;\n  cout << \"mul=\" << mul(x, y) << endl;\n  if (y != 0)\n    cout << \"div=\" << dv(x, y);\n  getch(); }", "r": "add=10\nsub=6\nmul=16\ndiv=4"}, 
+{"t": "write", "q": "اكتب برنامجاً يحتوي على دالة تستقبل عدداً وتطبع جدول ضربه من 1 إلى 10.", "in": "3", "c": "void table(int n)\n{ int i;\n  for (i = 1; i <= 10; i++)\n    cout << n << \"*\" << i << \"=\" << n * i << endl; }\nmain()\n{ int n;\n  cin >> n;\n  table(n);\n  getch(); }", "r": "3*1=3\n3*2=6\n3*3=9\n3*4=12\n3*5=15\n3*6=18\n3*7=21\n3*8=24\n3*9=27\n3*10=30"}]], [[
+{"t": "mcq", "q": "ما رقم (index) أول عنصر في المصفوفة؟", "o": ["0", "1", "-1", "حجم المصفوفة"]}, 
+{"t": "mcq", "q": "إذا كان `int a[4]={2,8,5,3};` فما قيمة `a[2]`؟", "x": "العد يبدأ من 0: a[0]=2 ، a[1]=8 ، a[2]=5.", "o": ["5", "8", "2", "3"]}, 
+{"t": "mcq", "q": "كم عنصراً في المصفوفة `int a[2][3]`؟", "o": ["6", "5", "3", "2"]}, 
+{"t": "tf", "q": "يجب أن تكون جميع عناصر المصفوفة من نفس النوع.", "a": true}, 
+{"t": "tf", "q": "آخر عنصر في `int a[4]` هو `a[4]`.", "x": "آخر عنصر هو a[3].", "a": false}, 
+{"t": "tf", "q": "المصفوفة ذات البعد الواحد تحتوي على صف واحد أو عمود واحد.", "a": true}, 
+{"t": "fill", "q": "المصفوفة الأكثر استخداماً من المصفوفات متعددة الأبعاد هي المصفوفة ذات ___", "a": ["البعدين", "بعدين", "الأبعاد الثنائية", "البعدين الاثنين"]}, 
+{"t": "comp", "q": "أكمل البرنامج ليطبع عناصر المصفوفة.", "c": "main()\n{ int a[«4»] = {2, 8, 5, 3};\n  int i;\n  for (i = «0»; i < 4; i++)\n    cout << a[«i»] << \" \"; }"}, 
+{"t": "out", "q": "أوجد ناتج البرنامج:", "x": "i تأخذ 0 و 2 و 4.", "c": "main()\n{ int a[5] = {1, 3, 5, 7, 9}, i;\n  for (i = 0; i < 5; i = i + 2)\n    cout << a[i] << \" \"; }", "a": "1 5 9"}, 
+{"t": "out", "q": "أوجد ناتج البرنامج:", "c": "main()\n{ int a[4] = {4, 6, 1, 9}, i, s = 0;\n  for (i = 0; i < 4; i++)\n    s = s + a[i];\n  cout << \"s=\" << s; }", "a": "s=20"}, 
+{"t": "out", "q": "أوجد ناتج البرنامج:", "c": "main()\n{ int a[2][3] = {{8, 3, 1}, {2, 5, 6}};\n  int i, j;\n  for (i = 0; i < 2; i++)\n  { for (j = 0; j < 3; j++)\n      cout << a[i][j] << \" \";\n    cout << \"\\n\"; } }", "a": "8 3 1 \n2 5 6"}, 
+{"t": "err", "q": "السطر الخطأ في برنامج يطبع 4 عناصر:", "fix": "  for (i = 0; i < 4; i++)", "x": "الشرط <= يصل إلى a[4] وهو خارج حدود المصفوفة.", "n": 3, "c": "main()\n{ int a[4] = {1, 2, 3, 4};\n  int i;\n  for (i = 0; i <= 4; i++)\n    cout << a[i] << \" \"; }"}, 
+{"t": "order", "q": "رتّب أسطر برنامج يقرأ 3 أعداد ثم يطبعها:", "l": ["int a[3], i;", "for (i = 0; i < 3; i++)", "cin >> a[i];", "cout << \"the array:\";", "for (i = 0; i < 3; i++) // طباعة", "cout << a[i];"]}, 
+{"t": "short", "q": "عرّف المصفوفة، واكتب الصيغة العامة للإعلان عن المصفوفة ذات البعد الواحد.", "m": ["المصفوفة تستعمل لإدارة مجموعة كبيرة من البيانات لها نفس النوع.", "data_type array_name [size];"]}, 
+{"t": "write", "q": "اكتب برنامجاً يقرأ 5 أعداد في مصفوفة ثم يطبع مجموعها ومتوسطها.", "in": "1 2 3 4 5", "c": "main()\n{ int a[5], i, s = 0;\n  for (i = 0; i < 5; i++)\n  { cin >> a[i];\n    s = s + a[i]; }\n  cout << \"sum=\" << s << endl;\n  cout << \"avg=\" << s / 5.0;\n  getch(); }", "r": "sum=15\navg=3"}, 
+{"t": "write", "q": "اكتب برنامجاً يستخدم مصفوفة ذات بعد واحد لقراءة سلسلة حرفية وطباعتها.", "in": "khalid", "c": "main()\n{ char name[20];\n  cin >> name;\n  cout << name;\n  getch(); }", "r": "khalid"}], [
+{"t": "mcq", "q": "ما الإعلان الصحيح لمصفوفة من 10 أعداد صحيحة؟", "o": ["`int a[10];`", "`int a(10);`", "`a[10] int;`", "`int [10]a;`"]}, 
+{"t": "mcq", "q": "في `int a[2][3]={{8,3,1},{2,5,6}};` ما قيمة `a[1][0]`؟", "x": "الصف رقم 1 (الثاني) والعمود رقم 0 (الأول).", "o": ["2", "3", "8", "5"]}, 
+{"t": "mcq", "q": "كم حلقة `for` نحتاج عادة لطباعة مصفوفة ذات بعدين؟", "o": ["حلقتان متداخلتان", "حلقة واحدة فقط", "أربع حلقات متداخلة", "لا نحتاج أي حلقة"]}, 
+{"t": "tf", "q": "في `int a[3][4]` يمثل الرقم 3 عدد الصفوف والرقم 4 عدد الأعمدة.", "a": true}, 
+{"t": "tf", "q": "يمكن تخزين عدد صحيح وسلسلة حرفية معاً في مصفوفة من نوع `int`.", "a": false}, 
+{"t": "tf", "q": "يمكن تمرير المصفوفة كمعامل إلى دالة.", "a": true}, 
+{"t": "fill", "q": "إذا كان `int a[10];` فإن رقم آخر عنصر فيها هو ___", "a": ["9", "تسعة", "a[9]"]}, 
+{"t": "comp", "q": "أكمل البرنامج ليطبع المصفوفة ذات البعدين.", "c": "main()\n{ int a[2][2] = {{1, 2}, {3, 4}}, i, j;\n  for (i = 0; i < 2; i++)\n  { for («j» = 0; j < «2»; j++)\n      cout << a[i]«[j]» << \" \";\n    cout << \"\\n\"; } }"}, 
+{"t": "out", "q": "أوجد ناتج البرنامج:", "x": "الطباعة من الآخر إلى الأول.", "c": "main()\n{ int a[4] = {5, 10, 15, 20}, i;\n  for (i = 3; i >= 0; i--)\n    cout << a[i] << \" \"; }", "a": "20 15 10 5"}, 
+{"t": "out", "q": "أوجد ناتج البرنامج:", "c": "void odd(int x[])\n{ int i;\n  for (i = 0; i < 4; i++)\n    if (x[i] % 2 != 0)\n      cout << x[i] << \" \"; }\nmain()\n{ int a[4] = {21, 4, 7, 32};\n  odd(a); }", "a": "21 7"}, 
+{"t": "out", "q": "أوجد ناتج البرنامج:", "x": "البرنامج يبحث عن أكبر عنصر.", "c": "main()\n{ int a[5] = {3, 9, 2, 11, 6}, i, m;\n  m = a[0];\n  for (i = 1; i < 5; i++)\n    if (a[i] > m)\n      m = a[i];\n  cout << \"m=\" << m; }", "a": "m=11"}, 
+{"t": "err", "q": "السطر الخطأ في برنامج يحسب مجموع العناصر:", "fix": "    s = s + a[i];", "x": "بدون الجمع التراكمي يبقى في s آخر عنصر فقط.", "n": 4, "c": "main()\n{ int a[3] = {5, 6, 7};\n  int i, s = 0;\n  for (i = 0; i < 3; i++)\n    s = a[i];\n  cout << s; }"}, 
+{"t": "match", "q": "إذا كان `int a[4]={2,8,5,3};` صِل كل تعبير بقيمته:", "p": [["a[0]", "2"], ["a[1]", "8"], ["a[2]", "5"], ["a[0]+a[1]", "10"]]}, 
+{"t": "short", "q": "اكتب الصيغة العامة لتعريف دالة بمعامل من نوع مصفوفة، وأين يحدد حجم المصفوفة؟", "m": ["return_type func_name ( data_type array_name [ ] ) { statements; }", "يحدد حجم المصفوفة في الدالة الرئيسية main()."]}, 
+{"t": "write", "q": "اكتب برنامجاً يقرأ 6 أعداد في مصفوفة ويطبع أكبر عدد وأصغر عدد.", "in": "4 9 -2 7 1 3", "c": "main()\n{ int a[6], i, mx, mn;\n  for (i = 0; i < 6; i++)\n    cin >> a[i];\n  mx = a[0];\n  mn = a[0];\n  for (i = 1; i < 6; i++)\n  { if (a[i] > mx) mx = a[i];\n    if (a[i] < mn) mn = a[i]; }\n  cout << \"max=\" << mx << endl;\n  cout << \"min=\" << mn;\n  getch(); }", "r": "max=9\nmin=-2"}, 
+{"t": "write", "q": "اكتب برنامجاً يقرأ مصفوفة 2×2 من المستخدم ثم يطبع عناصرها ومجموعها.", "in": "1 2 3 4", "c": "main()\n{ int a[2][2], i, j, s = 0;\n  for (i = 0; i < 2; i++)\n    for (j = 0; j < 2; j++)\n    { cin >> a[i][j];\n      s = s + a[i][j]; }\n  for (i = 0; i < 2; i++)\n  { for (j = 0; j < 2; j++)\n      cout << a[i][j] << \" \";\n    cout << \"\\n\"; }\n  cout << \"sum=\" << s;\n  getch(); }", "r": "1 2 \n3 4 \nsum=10"}], [
+{"t": "mcq", "q": "ما المقصود بـ `size` في `data_type array_name[size];`؟", "o": ["عدد عناصر المصفوفة", "رقم آخر عنصر فيها", "مجموع قيم عناصرها", "نوع بيانات عناصرها"]}, 
+{"t": "mcq", "q": "ما ناتج `a[1]+a[3]` إذا كان `int a[4]={1,2,3,4};`؟", "o": ["6", "4", "5", "7"]}, 
+{"t": "mcq", "q": "كيف نستدعي الدالة `void odd(int x[])` مع المصفوفة `int a[4]`؟", "o": ["`odd(a);`", "`odd(a[]);`", "`odd(int a);`", "`odd(a[4]);`"]}, 
+{"t": "tf", "q": "المصفوفة ذات الأبعاد المتعددة تتكون من عدد من الصفوف وعدد من الأعمدة.", "a": true}, 
+{"t": "tf", "q": "`int a[3]={1,2,3,4};` إعلان صحيح.", "x": "عدد القيم أكبر من الحجم.", "a": false}, 
+{"t": "tf", "q": "لا يمكن إدخال عناصر المصفوفة من المستخدم.", "a": false}, 
+{"t": "fill", "q": "في الدالة `void show(int x[])` المعامل `x` من نوع ___", "a": ["مصفوفة", "مصفوفه", "array", "المصفوفة"]}, 
+{"t": "comp", "q": "أكمل الدالة التي تطبع الأعداد الزوجية.", "c": "void even(int x«[]|[ ]»)\n{ int i;\n  for (i = 0; i < 4; i++)\n    if (x[i] % 2 «==» 0)\n      cout << x[i] << \" \"; }\nmain()\n{ int a[4] = {21, 4, 7, 32};\n  even(«a»); }"}, 
+{"t": "out", "q": "أوجد ناتج البرنامج:", "x": "عناصر القطر الرئيسي.", "c": "main()\n{ int a[3][3] = {{1, 2, 3}, {4, 5, 6}, {7, 8, 9}};\n  int i;\n  for (i = 0; i < 3; i++)\n    cout << a[i][i] << \" \"; }", "a": "1 5 9"}, 
+{"t": "out", "q": "إذا أدخل المستخدم 3 ثم 1 ثم 2 فما الناتج؟", "in": "3 1 2", "c": "main()\n{ int a[3], i;\n  for (i = 0; i < 3; i++)\n    cin >> a[i];\n  for (i = 0; i < 3; i++)\n    cout << a[i] * 2 << \" \";\n  cout << \"\\n\" << a[2]; }", "a": "6 2 4 \n2"}, 
+{"t": "out", "q": "أوجد ناتج البرنامج:", "x": "الأعداد الزوجية: 4 و 10 و 8.", "c": "main()\n{ int a[5] = {4, 7, 10, 3, 8}, i, c = 0;\n  for (i = 0; i < 5; i++)\n    if (a[i] % 2 == 0)\n      c++;\n  cout << \"c=\" << c; }", "a": "c=3"}, 
+{"t": "err", "q": "السطر الخطأ في برنامج يقرأ مصفوفة 2×2:", "fix": "    { cout << \"enter an element:\";", "x": "cout تستخدم معها << وليس >>.", "n": 4, "c": "main()\n{ int a[2][2], i, j;\n  for (i = 0; i < 2; i++)\n    for (j = 0; j < 2; j++)\n    { cout >> \"enter an element:\";\n      cin >> a[i][j]; } }"}, 
+{"t": "order", "q": "رتّب أسطر إيجاد أكبر عنصر في مصفوفة حجمها 5:", "l": ["int a[5] = {3, 9, 2, 11, 6}, i;", "int m = a[0];", "for (i = 1; i < 5; i++)", "if (a[i] > m)", "m = a[i];", "cout << m;"]}, 
+{"t": "short", "q": "ما الفرق بين المصفوفة ذات البعد الواحد والمصفوفة ذات البعدين؟ اكتب إعلاناً لكل منهما.", "m": ["البعد الواحد: صف واحد أو عمود واحد، ونصل للعنصر برقم واحد. مثال: int a[4];", "البعدان: عدة صفوف وعدة أعمدة، ونصل للعنصر برقمي الصف والعمود. مثال: int a[2][3];"]}, 
+{"t": "write", "q": "اكتب برنامجاً يحتوي على دالة تطبع العناصر الزوجية في مصفوفة من 5 أعداد مدخلة.", "in": "1 2 3 4 6", "c": "void even(int x[])\n{ int i;\n  for (i = 0; i < 5; i++)\n    if (x[i] % 2 == 0)\n      cout << x[i] << \"\\t\"; }\nmain()\n{ int a[5], i;\n  for (i = 0; i < 5; i++)\n    cin >> a[i];\n  cout << \"the array:\\n\";\n  even(a);\n  getch(); }", "r": "the array:\n2\t4\t6"}, 
+{"t": "write", "q": "اكتب برنامجاً يقرأ 5 أعداد ثم عدداً آخر، ويطبع هل هذا العدد موجود في المصفوفة أم لا.", "in": "1 2 3 4 5 4", "c": "main()\n{ int a[5], i, n, f = 0;\n  for (i = 0; i < 5; i++)\n    cin >> a[i];\n  cin >> n;\n  for (i = 0; i < 5; i++)\n    if (a[i] == n)\n      f = 1;\n  if (f == 1)\n    cout << \"found\";\n  else\n    cout << \"not found\";\n  getch(); }", "r": "found"}], [
+{"t": "mcq", "q": "أي مما يلي استخدام مناسب للمصفوفة؟", "o": ["تخزين درجات 50 طالباً", "تخزين اسم ورقم ومرتب موظف", "حساب جذر عدد واحد", "تكرار جملة طباعة واحدة"]}, 
+{"t": "mcq", "q": "ما الصيغة الصحيحة للإعلان عن مصفوفة ذات بعدين؟", "o": ["`int a[2][3];`", "`int a[2,3];`", "`int a(2)(3);`", "`int a[2]*[3];`"]}, 
+{"t": "mcq", "q": "في `int a[2][3]={{8,3,1},{2,5,6}};` ما قيمة `a[0][2]`؟", "o": ["1", "3", "5", "6"]}, 
+{"t": "tf", "q": "في التكرار `for(i=0;i<4;i++)` يمر البرنامج على 4 عناصر.", "a": true}, 
+{"t": "tf", "q": "لا تخضع أسماء المصفوفات لشروط تسمية المتغيرات.", "a": false}, 
+{"t": "tf", "q": "لطباعة `int a[4]` كاملة نكتب `cout<<a[4];`.", "x": "نستخدم حلقة تكرار لطباعة العناصر واحداً واحداً.", "a": false}, 
+{"t": "fill", "q": "عدد عناصر المصفوفة `int b[3][4]` هو ___", "a": ["12", "اثنا عشر"]}, 
+{"t": "comp", "q": "أكمل البرنامج الذي يقرأ 4 أعداد ويطبعها بالعكس.", "c": "main()\n{ int a[4], i;\n  for (i = 0; i < 4; i++)\n    «cin» >> a[i];\n  for (i = «3»; i >= 0; «i--|--i|i=i-1|i-=1»)\n    cout << a[i] << \" \"; }"}, 
+{"t": "out", "q": "أوجد ناتج البرنامج:", "x": "الحلقة الخارجية للأعمدة، فالناتج هو منقول المصفوفة.", "c": "main()\n{ int a[2][2] = {{1, 2}, {3, 4}}, i, j;\n  for (j = 0; j < 2; j++)\n  { for (i = 0; i < 2; i++)\n      cout << a[i][j] << \" \";\n    cout << endl; } }", "a": "1 3 \n2 4"}, 
+{"t": "out", "q": "أوجد ناتج البرنامج:", "x": "كل عنصر يجمع مع سابقه بعد تعديله.", "c": "main()\n{ int a[4] = {1, 2, 3, 4}, i;\n  for (i = 1; i < 4; i++)\n    a[i] = a[i] + a[i - 1];\n  for (i = 0; i < 4; i++)\n    cout << a[i] << \" \"; }", "a": "1 3 6 10"}, 
+{"t": "out", "q": "أوجد ناتج البرنامج:", "x": "a[0] أصبح 5، ثم 5×6.", "c": "int f(int x[])\n{ return x[0] * x[2]; }\nmain()\n{ int a[3] = {4, 5, 6};\n  a[0] = a[0] + 1;\n  cout << f(a); }", "a": "30"}, 
+{"t": "err", "q": "السطر الخطأ في برنامج يطبع عناصر المصفوفة بدالة:", "fix": "  show(a); }", "x": "نمرر اسم المصفوفة فقط بدون أقواس وحجم.", "n": 6, "c": "void show(int x[])\n{ int i;\n  for (i = 0; i < 3; i++)\n    cout << x[i] << \" \"; }\nmain()\n{ int a[3] = {7, 8, 9};\n  show(a[3]); }"}, 
+{"t": "match", "q": "إذا كان `int a[2][3]={{8,3,1},{2,5,6}};` صِل كل عنصر بقيمته:", "p": [["a[0][0]", "8"], ["a[0][1]", "3"], ["a[1][1]", "5"], ["a[1][2]", "6"]]}, 
+{"t": "short", "q": "لماذا نستخدم حلقة `for` مع المصفوفة، ولماذا تبدأ من 0؟", "m": ["للمرور على جميع العناصر (إدخالاً أو طباعة أو حساباً) بدلاً من كتابة سطر لكل عنصر.", "تبدأ من 0 لأن رقم أول عنصر هو 0، وآخر عنصر رقمه (الحجم - 1)."]}, 
+{"t": "write", "q": "اكتب برنامجاً يقرأ مصفوفتين كل منهما 2×2 ويطبع ناتج جمعهما.", "in": "1 2 3 4 5 6 7 8", "c": "main()\n{ int a[2][2], b[2][2], i, j;\n  for (i = 0; i < 2; i++)\n    for (j = 0; j < 2; j++)\n      cin >> a[i][j];\n  for (i = 0; i < 2; i++)\n    for (j = 0; j < 2; j++)\n      cin >> b[i][j];\n  for (i = 0; i < 2; i++)\n  { for (j = 0; j < 2; j++)\n      cout << a[i][j] + b[i][j] << \" \";\n    cout << \"\\n\"; }\n  getch(); }", "r": "6 8 \n10 12"}, 
+{"t": "write", "q": "اكتب برنامجاً يقرأ درجات 5 طلاب ويطبع عدد الناجحين (الدرجة 50 فأكثر) باستخدام دالة.", "in": "40 50 70 30 90", "c": "int pass(int d[])\n{ int i, c = 0;\n  for (i = 0; i < 5; i++)\n    if (d[i] >= 50)\n      c++;\n  return c; }\nmain()\n{ int d[5], i;\n  for (i = 0; i < 5; i++)\n    cin >> d[i];\n  cout << \"pass=\" << pass(d);\n  getch(); }", "r": "pass=3"}]], [[
+{"t": "mcq", "q": "ما هو النداء الذاتي (Recursion)؟", "o": ["استدعاء الدالة لنفسها حتى يتحقق شرط معين", "استدعاء الدالة لدالة أخرى من مكتبة قياسية", "تكرار التعليمات باستخدام حلقة for فقط", "تعريف أكثر من دالة داخل البرنامج نفسه"]}, 
+{"t": "mcq", "q": "في دالة المضروب، ما شرط التوقف؟", "o": ["`if (n<=1) return 1;`", "`return n*fact(n-1);`", "`cin >> n;`", "`int fact(int n)`"]}, 
+{"t": "mcq", "q": "ما قيمة `fact(5)`؟", "o": ["120", "15", "24", "720"]}, 
+{"t": "tf", "q": "بدون شرط توقف يستمر النداء الذاتي بصورة لا نهائية.", "a": true}, 
+{"t": "tf", "q": "في النداء الذاتي يجب أن تستدعي `main()` نفسها.", "x": "الدالة نفسها هي التي تستدعي نفسها.", "a": false}, 
+{"t": "tf", "q": "يكون شرط التوقف عادةً عند الوصول لأبسط صورة للمسألة.", "a": true}, 
+{"t": "fill", "q": "الجزء الذي يمنع استمرار النداء بصورة لا نهائية يسمى شرط ___", "a": ["التوقف", "توقف", "التوقف للنداء"]}, 
+{"t": "comp", "q": "أكمل دالة المجموع من 1 حتى n بالنداء الذاتي.", "c": "int sum(int n)\n{ if (n <= «1»)\n    return 1;\n  else\n    return n «+» «sum»(n - 1); }\nmain()\n{ cout << sum(5); }"}, 
+{"t": "out", "q": "أوجد ناتج البرنامج:", "x": "6+5+4+3+2+1.", "c": "int sum(int n)\n{ if (n <= 1)\n    return 1;\n  else\n    return n + sum(n - 1); }\nmain()\n{ cout << \"sum=\" << sum(6); }", "a": "sum=21"}, 
+{"t": "out", "q": "أوجد ناتج البرنامج:", "x": "الطباعة قبل النداء، فالترتيب تنازلي.", "c": "void p(int n)\n{ if (n > 0)\n  { cout << n << \" \";\n    p(n - 1); } }\nmain()\n{ p(4); }", "a": "4 3 2 1"}, 
+{"t": "out", "q": "أوجد ناتج البرنامج:", "x": "2 ثم نضيف 3 أربع مرات: 2+12.", "c": "int f(int n)\n{ if (n == 0)\n    return 2;\n  return f(n - 1) + 3; }\nmain()\n{ cout << f(4); }", "a": "14"}, 
+{"t": "err", "q": "السطر الخطأ في دالة المضروب:", "fix": "    return n * fact(n - 1); }", "x": "بدون n-1 لا تصغر المسألة ولا نصل لشرط التوقف.", "n": 4, "c": "int fact(int n)\n{ if (n <= 1)\n    return 1;\n  else\n    return n * fact(n); }\nmain()\n{ cout << fact(4); }"}, 
+{"t": "order", "q": "رتّب أسطر دالة المضروب بالنداء الذاتي:", "l": ["int fact(int n)", "{ if (n <= 1)", "return 1;", "else", "return n * fact(n - 1); }"]}, 
+{"t": "short", "q": "ما الشرطان اللازمان لحل المسألة بالنداء الذاتي؟", "m": ["1) صياغة المسألة أو البرنامج في صورة نداء ذاتي.", "2) أن تحتوي على شرط توقف للنداء."]}, 
+{"t": "write", "q": "اكتب برنامجاً يوجد مضروب العدد المدخل من المستخدم بالنداء الذاتي.", "in": "4", "c": "int fact(int n)\n{ if (n <= 1)\n    return 1;\n  else\n    return n * fact(n - 1); }\nmain()\n{ int n;\n  cin >> n;\n  cout << \"fact=\" << fact(n);\n  getch(); }", "r": "fact=24"}, 
+{"t": "write", "q": "اكتب برنامجاً يستخدم النداء الذاتي لطباعة الأعداد من n حتى 1.", "in": "5", "c": "void print(int n)\n{ if (n >= 1)\n  { cout << n << \" \";\n    print(n - 1); } }\nmain()\n{ int n;\n  cin >> n;\n  print(n);\n  getch(); }", "r": "5 4 3 2 1"}], [
+{"t": "mcq", "q": "ماذا يحدث إذا لم يوجد شرط توقف في الدالة؟", "o": ["يتكرر النداء بصورة لا نهائية", "تعيد الدالة القيمة صفر دائماً", "تنفذ الدالة مرة واحدة فقط", "تتحول الدالة إلى دالة قياسية"]}, 
+{"t": "mcq", "q": "في الدالة `power(x,y)` بالنداء الذاتي، ما النداء الصحيح؟", "o": ["`x*power(x,y-1)`", "`x*power(x-1,y)`", "`y*power(x,y)`", "`x+power(x,y-1)`"]}, 
+{"t": "mcq", "q": "ما ناتج `sum(4)` حيث تجمع الدالة من 1 حتى n؟", "o": ["10", "24", "6", "4"]}, 
+{"t": "tf", "q": "في `fact(4)` تستدعي الدالة `fact(3)` قبل أن تكتمل.", "a": true}, 
+{"t": "tf", "q": "شرط التوقف في الدالة `fact` هو `n*fact(n-1)`.", "x": "هذا هو النداء الذاتي، وشرط التوقف n<=1.", "a": false}, 
+{"t": "tf", "q": "يمكن حل مسألة المجموع بحلقة `for` أو بالنداء الذاتي.", "a": true}, 
+{"t": "fill", "q": "ناتج `power(3,4)` يساوي ___", "a": ["81"]}, 
+{"t": "comp", "q": "أكمل دالة الأس بالنداء الذاتي.", "c": "int power(int x, int y)\n{ if (y «<=|==» 1)\n    return «x»;\n  else\n    return x * power(x, «y-1|y - 1»); }\nmain()\n{ cout << power(3, 4); }"}, 
+{"t": "out", "q": "أوجد ناتج البرنامج:", "c": "int power(int x, int y)\n{ if (y <= 1)\n    return x;\n  else\n    return x * power(x, y - 1); }\nmain()\n{ cout << power(2, 5) << \" \" << power(5, 2); }", "a": "32 25"}, 
+{"t": "out", "q": "أوجد ناتج البرنامج:", "x": "الطباعة بعد النداء، فيطبع أصغر قيمة أولاً.", "c": "void p(int n)\n{ if (n > 0)\n  { p(n - 1);\n    cout << n << \" \"; } }\nmain()\n{ p(4); }", "a": "1 2 3 4"}, 
+{"t": "out", "q": "أوجد ناتج البرنامج:", "x": "7+5+3+1 = 16 و 6+4+2 = 12.", "c": "int f(int n)\n{ if (n <= 0)\n    return 0;\n  return n + f(n - 2); }\nmain()\n{ cout << f(7) << \" \" << f(6); }", "a": "16 12"}, 
+{"t": "err", "q": "السطر الخطأ في دالة المجموع:", "fix": "    return n + sum(n - 1); }", "x": "n+1 يبعدنا عن شرط التوقف فيصبح النداء لا نهائياً.", "n": 4, "c": "int sum(int n)\n{ if (n <= 1)\n    return 1;\n  else\n    return n + sum(n + 1); }\nmain()\n{ cout << sum(5); }"}, 
+{"t": "match", "q": "صِل كل استدعاء بناتجه:", "p": [["fact(4)", "24"], ["sum(5)", "15"], ["power(2,3)", "8"], ["fact(3)", "6"]]}, 
+{"t": "short", "q": "تتبّع خطوات حساب `fact(4)` بالنداء الذاتي حتى الناتج.", "m": ["fact(4) = 4 * fact(3)", "fact(3) = 3 * fact(2) ، fact(2) = 2 * fact(1) ، fact(1) = 1 (شرط التوقف)", "ثم الرجوع: 2*1=2 ، 3*2=6 ، 4*6=24"]}, 
+{"t": "write", "q": "اكتب برنامجاً يوجد ناتج x أس y باستخدام النداء الذاتي.", "in": "3 4", "c": "int power(int x, int y)\n{ if (y <= 1)\n    return x;\n  else\n    return x * power(x, y - 1); }\nmain()\n{ int x, y;\n  cout << \"enter x:\";\n  cin >> x;\n  cout << \"enter y:\";\n  cin >> y;\n  cout << \"result=\" << power(x, y);\n  getch(); }", "r": "enter x:enter y:result=81"}, 
+{"t": "write", "q": "اكتب برنامجاً يستخدم النداء الذاتي لطباعة الأعداد من 1 حتى n تصاعدياً.", "in": "5", "c": "void print(int n)\n{ if (n >= 1)\n  { print(n - 1);\n    cout << n << \" \"; } }\nmain()\n{ int n;\n  cin >> n;\n  print(n);\n  getch(); }", "r": "1 2 3 4 5"}], [
+{"t": "mcq", "q": "كم مرة تُستدعى الدالة `fact` لحساب `fact(4)` إذا كان شرط التوقف `n<=1`؟", "x": "fact(4) ثم fact(3) ثم fact(2) ثم fact(1).", "o": ["4 مرات", "3 مرات", "5 مرات", "مرة واحدة"]}, 
+{"t": "mcq", "q": "أي سطر يمثل النداء الذاتي؟", "o": ["`return n + sum(n-1);`", "`if (n<=1)`", "`return 1;`", "`cout << sum(n);`"]}, 
+{"t": "mcq", "q": "ما ناتج `sum(1)` في دالة المجموع؟", "o": ["1", "0", "2", "نداء لا نهائي"]}, 
+{"t": "tf", "q": "دالة النداء الذاتي لا يمكن أن تكون من نوع `void`.", "a": false}, 
+{"t": "tf", "q": "في كل نداء يجب أن تقترب المسألة من شرط التوقف.", "a": true}, 
+{"t": "tf", "q": "`fact(5)` تساوي `5 + fact(4)`.", "x": "تساوي 5 * fact(4).", "a": false}, 
+{"t": "fill", "q": "أكمل العلاقة: `fact(n) = n * ___`", "a": ["fact(n-1)", "fact(n - 1)"]}, 
+{"t": "comp", "q": "أكمل الدالة التي تحسب متتالية فيبوناتشي بالنداء الذاتي.", "c": "int fib(int n)\n{ if (n <= «2|1»)\n    return 1;\n  return fib(n - 1) «+» fib(«n-2|n - 2»); }\nmain()\n{ cout << fib(6); }"}, 
+{"t": "out", "q": "أوجد ناتج البرنامج:", "x": "المتتالية: 1 1 2 3 5 8 13.", "c": "int fib(int n)\n{ if (n <= 2)\n    return 1;\n  return fib(n - 1) + fib(n - 2); }\nmain()\n{ cout << fib(3) << \" \" << fib(5) << \" \" << fib(7); }", "a": "2 5 13"}, 
+{"t": "out", "q": "أوجد ناتج البرنامج:", "x": "مجموع الأرقام: 2+5+3.", "c": "int f(int n)\n{ if (n < 10)\n    return n;\n  return n % 10 + f(n / 10); }\nmain()\n{ cout << f(352); }", "a": "10"}, 
+{"t": "out", "q": "أوجد ناتج البرنامج:", "x": "تطبع 321 أثناء النزول ثم 123 أثناء الرجوع.", "c": "void p(int n)\n{ if (n == 0)\n    return;\n  cout << n;\n  p(n - 1);\n  cout << n; }\nmain()\n{ p(3); }", "a": "321123"}, 
+{"t": "err", "q": "السطر الخطأ في دالة الأس:", "fix": "    return x;", "x": "عند y=1 الناتج هو x، وإلا نحصل على 27 بدلاً من 81.", "n": 2, "c": "int power(int x, int y)\n{ if (y <= 1)\n    return 1;\n  else\n    return x * power(x, y - 1); }\nmain()\n{ cout << power(3, 4); }"}, 
+{"t": "order", "q": "رتّب خطوات تنفيذ `sum(3)`:", "l": ["sum(3) = 3 + sum(2)", "sum(2) = 2 + sum(1)", "sum(1) = 1", "sum(2) = 2 + 1 = 3", "sum(3) = 3 + 3 = 6"]}, 
+{"t": "short", "q": "قارن بين النداء الذاتي والتكرار بحلقة `for`.", "m": ["النداء الذاتي: الدالة تستدعي نفسها، ويتوقف بشرط توقف داخل الدالة.", "الحلقة: تكرار التعليمات داخل الدالة نفسها، وتتوقف عندما يصبح شرط الحلقة غير صحيح.", "كلاهما ينفذ التعليمات أكثر من مرة ويحتاج شرطاً ينهيه."]}, 
+{"t": "write", "q": "اكتب برنامجاً يوجد مجموع الأعداد من 1 حتى العدد المدخل بالنداء الذاتي.", "in": "5", "c": "int sum(int n)\n{ if (n <= 1)\n    return 1;\n  else\n    return n + sum(n - 1); }\nmain()\n{ int n;\n  cin >> n;\n  cout << \"sum=\" << sum(n);\n  getch(); }", "r": "sum=15"}, 
+{"t": "write", "q": "اكتب برنامجاً يوجد مجموع أرقام العدد المدخل بالنداء الذاتي (مثال: 123 الناتج 6).", "in": "123", "c": "int digits(int n)\n{ if (n < 10)\n    return n;\n  else\n    return n % 10 + digits(n / 10); }\nmain()\n{ int n;\n  cin >> n;\n  cout << \"sum=\" << digits(n);\n  getch(); }", "r": "sum=6"}], [
+{"t": "mcq", "q": "ما ناتج `power(2,1)` إذا كان شرط التوقف `if(y<=1) return x;`؟", "o": ["2", "1", "0", "4"]}, 
+{"t": "mcq", "q": "أي مسألة تناسب النداء الذاتي لأنها تعتمد على صورة أصغر من نفسها؟", "o": ["حساب المضروب", "طباعة عبارة ترحيب", "قراءة عددين من المستخدم", "الإعلان عن متغير"]}, 
+{"t": "mcq", "q": "في `return n + sum(n-1);` ما القيمة المرسلة في النداء التالي عندما `n=5`؟", "o": ["4", "5", "6", "9"]}, 
+{"t": "tf", "q": "النداء الأخير الذي يحقق شرط التوقف هو أول نداء تكتمل قيمته.", "a": true}, 
+{"t": "tf", "q": "شرط التوقف اختياري في كل دالة نداء ذاتي.", "a": false}, 
+{"t": "tf", "q": "`fact(1)` تساوي 1.", "a": true}, 
+{"t": "fill", "q": "عدد مرات استدعاء `sum` لحساب `sum(6)` بشرط توقف `n<=1` هو ___", "a": ["6", "6 مرات", "ستة", "ست"]}, 
+{"t": "comp", "q": "أكمل دالة مجموع الأعداد الزوجية من 2 حتى n (n زوجي).", "c": "int even(int n)\n{ if (n <= «2»)\n    return 2;\n  «else»\n    return n + even(n - «2»); }\nmain()\n{ cout << even(8); }"}, 
+{"t": "out", "q": "أوجد ناتج البرنامج:", "x": "f(12,8) ثم f(8,4) ثم f(4,0): القاسم المشترك الأكبر.", "c": "int f(int a, int b)\n{ if (b == 0)\n    return a;\n  return f(b, a % b); }\nmain()\n{ cout << f(12, 8); }", "a": "4"}, 
+{"t": "out", "q": "إذا أدخل المستخدم 3 فما الناتج؟", "in": "3", "c": "int fact(int n)\n{ if (n <= 1)\n    return 1;\n  return n * fact(n - 1); }\nmain()\n{ int n, i;\n  cin >> n;\n  for (i = 1; i <= n; i++)\n    cout << fact(i) << endl; }", "a": "1\n2\n6"}, 
+{"t": "out", "q": "أوجد ناتج البرنامج:", "x": "f(1)=1 ، f(2)=3 ، f(3)=7 ، f(4)=15.", "c": "int f(int n)\n{ if (n == 1)\n    return 1;\n  return 2 * f(n - 1) + 1; }\nmain()\n{ cout << f(2) << \" \" << f(4); }", "a": "3 15"}, 
+{"t": "err", "q": "السطر الخطأ في دالة تطبع من n حتى 1:", "fix": "    p(n - 1); } }", "x": "القيمة لا تتغير فيستمر النداء بلا نهاية.", "n": 3, "c": "void p(int n)\n{ if (n >= 1)\n  { cout << n << \" \";\n    p(n); } }\nmain()\n{ p(3); }"}, 
+{"t": "match", "q": "صِل كل جزء من دالة المضروب باسمه:", "p": [["`if (n<=1)`", "شرط التوقف"], ["`return 1;`", "أبسط صورة للمسألة"], ["`n*fact(n-1)`", "النداء الذاتي"], ["`cout<<fact(n);`", "الاستدعاء من main"]]}, 
+{"t": "short", "q": "لماذا يعد شرط التوقف ضرورياً؟ وكيف نختاره عادة؟", "m": ["حتى لا يتكرر النداء بصورة لا نهائية.", "نختاره عند الوصول لأبسط صورة بعد تبسيط المسألة، مثل n<=1 في المضروب."]}, 
+{"t": "write", "q": "اكتب برنامجاً يحسب الحد رقم n من متتالية فيبوناتشي بالنداء الذاتي (1 1 2 3 5 ...).", "in": "6", "c": "int fib(int n)\n{ if (n <= 2)\n    return 1;\n  else\n    return fib(n - 1) + fib(n - 2); }\nmain()\n{ int n;\n  cin >> n;\n  cout << \"fib=\" << fib(n);\n  getch(); }", "r": "fib=8"}, 
+{"t": "write", "q": "اكتب برنامجاً يحسب مجموع مربعات الأعداد من 1 حتى n بالنداء الذاتي.", "in": "3", "c": "int sq(int n)\n{ if (n <= 1)\n    return 1;\n  else\n    return n * n + sq(n - 1); }\nmain()\n{ int n;\n  cin >> n;\n  cout << \"sum=\" << sq(n);\n  getch(); }", "r": "sum=14"}]], [[
+{"t": "mcq", "q": "ما هو المؤشر (Pointer)؟", "o": ["متغير يشير إلى عنوان في الذاكرة", "متغير يخزن سلسلة حرفية فقط", "دالة تعيد عنوان البرنامج", "مصفوفة ذات بعد واحد ثابتة"]}, 
+{"t": "mcq", "q": "ما الإعلان الصحيح عن مؤشر لعدد صحيح؟", "o": ["`int *p;`", "`int &p;`", "`pointer p;`", "`*int p;`"]}, 
+{"t": "mcq", "q": "إذا كان `int x=24,*p; p=&x;` فماذا يطبع `cout<<*p;`؟", "o": ["24", "عنوان x", "عنوان p", "0"]}, 
+{"t": "tf", "q": "يجب أن يكون المؤشر والمتغير من نفس النوع البياني.", "a": true}, 
+{"t": "tf", "q": "`cout<<p;` يطبع قيمة المتغير الذي يشير إليه المؤشر `p` من نوع `int*`.", "x": "يطبع العنوان، والقيمة نحصل عليها بـ *p.", "a": false}, 
+{"t": "tf", "q": "في التمرير بالمرجع يتأثر المتغير الأصلي بالتغيير داخل الدالة.", "a": true}, 
+{"t": "fill", "q": "الرمز الذي نحصل به على عنوان المتغير هو ___", "a": ["&"]}, 
+{"t": "comp", "q": "أكمل البرنامج ليطبع قيمة x باستخدام المؤشر.", "c": "main()\n{ int x = 24, «*»p;\n  p = «&»x;\n  cout << \"value of x:\" << «*p»; }"}, 
+{"t": "out", "q": "أوجد ناتج البرنامج:", "x": "تغيير *p يغير x نفسه.", "c": "main()\n{ int x = 5, *p;\n  p = &x;\n  *p = 12;\n  cout << x; }", "a": "12"}, 
+{"t": "out", "q": "أوجد ناتج البرنامج:", "x": "تمرير بالقيمة: لا يتأثر الأصل.", "c": "void f(int x)\n{ x = 100; }\nmain()\n{ int x = 7;\n  f(x);\n  cout << x; }", "a": "7"}, 
+{"t": "out", "q": "أوجد ناتج البرنامج:", "x": "تمرير بالمرجع: يتغير الأصل.", "c": "void f(int *x)\n{ *x = 100; }\nmain()\n{ int x = 7;\n  f(&x);\n  cout << x; }", "a": "100"}, 
+{"t": "err", "q": "السطر الخطأ في برنامج يستخدم مؤشراً:", "fix": "  p = &x;", "x": "المؤشر يأخذ عنوان المتغير وليس قيمته.", "n": 2, "c": "main()\n{ int x = 24, *p;\n  p = x;\n  cout << *p; }"}, 
+{"t": "order", "q": "رتّب أسطر برنامج يطبع قيمة متغير باستخدام مؤشر:", "l": ["main()", "{ int x = 24, *p;", "p = &x;", "cout << *p;", "getch(); }"]}, 
+{"t": "short", "q": "ما الفرق بين `p` و `*p` إذا كان `p=&x`؟", "m": ["p: عنوان المتغير x في الذاكرة.", "*p: القيمة المخزنة في ذلك العنوان، أي قيمة x."]}, 
+{"t": "write", "q": "اكتب برنامجاً يقرأ عدداً صحيحاً ويطبع قيمته وعنوانه باستخدام مؤشر.", "in": "33", "c": "main()\n{ int x, *p;\n  p = &x;\n  cin >> *p;\n  cout << \"value of x:\" << *p << endl;\n  cout << \"address of x:\" << p;\n  getch(); }", "r": ""}, 
+{"t": "write", "q": "اكتب برنامجاً يبدل قيمتي متغيرين باستخدام دالة بالتمرير بالمرجع.", "in": "10 20", "c": "void swap(int *x, int *y)\n{ int s;\n  s = *y;\n  *y = *x;\n  *x = s; }\nmain()\n{ int x, y;\n  cin >> x >> y;\n  swap(&x, &y);\n  cout << \"x=\" << x << endl << \"y=\" << y;\n  getch(); }", "r": "x=20\ny=10"}], [
+{"t": "mcq", "q": "ماذا تعني العبارة `p = &x;`؟", "o": ["تخزين عنوان x في المؤشر p", "تخزين قيمة x في المؤشر p", "مقارنة المؤشر p بالمتغير x", "تخزين قيمة p في المتغير x"]}, 
+{"t": "mcq", "q": "في التمرير بالمرجع، كيف نستدعي `void swap(int *x,int *y)`؟", "o": ["`swap(&x,&y);`", "`swap(x,y);`", "`swap(*x,*y);`", "`swap(int x,int y);`"]}, 
+{"t": "mcq", "q": "إذا كان `int a[2]={22,43},*p; p=a;` فما قيمة `p[1]`؟", "o": ["43", "22", "عنوان a", "23"]}, 
+{"t": "tf", "q": "اسم المصفوفة يمكن إسناده مباشرة للمؤشر: `p=a;`.", "a": true}, 
+{"t": "tf", "q": "في التمرير بالقيمة تتغير قيمة المتغير في `main()` إذا تغيرت داخل الدالة.", "a": false}, 
+{"t": "tf", "q": "يمكن الإدخال مباشرة عن طريق المؤشر: `cin>>*p;`.", "a": true}, 
+{"t": "fill", "q": "التمرير الذي يستخدم عناوين المتغيرات يسمى التمرير ب___", "a": ["المرجع", "بالمرجع", "المؤشر"]}, 
+{"t": "comp", "q": "أكمل دالة التبديل بالتمرير بالمرجع.", "c": "void sw(int «*»x, int *y)\n{ int s;\n  s = *y;\n  *y = «*x»;\n  *x = s; }\nmain()\n{ int x = 10, y = 20;\n  sw(«&x», &y);\n  cout << x << \" \" << y; }"}, 
+{"t": "out", "q": "أوجد ناتج البرنامج:", "c": "main()\n{ int a[3] = {5, 6, 7}, *p, i;\n  p = a;\n  for (i = 0; i < 3; i++)\n    cout << p[i] << \" \"; }", "a": "5 6 7"}, 
+{"t": "out", "q": "أوجد ناتج البرنامج:", "x": "التبديل حدث داخل الدالة فقط لأن التمرير بالقيمة.", "c": "void sw(int x, int y)\n{ int s;\n  s = y;\n  y = x;\n  x = s;\n  cout << x << \" \" << y << endl; }\nmain()\n{ int x = 10, y = 20;\n  sw(x, y);\n  cout << x << \" \" << y; }", "a": "20 10\n10 20"}, 
+{"t": "out", "q": "أوجد ناتج البرنامج:", "x": "p أشار إلى x ثم إلى y.", "c": "main()\n{ int x = 3, y = 4, *p;\n  p = &x;\n  *p = *p + 1;\n  p = &y;\n  *p = *p * 2;\n  cout << x << \" \" << y; }", "a": "4 8"}, 
+{"t": "err", "q": "السطر الخطأ في برنامج يزيد المتغير بمقدار 1 (بالمرجع):", "fix": "  inc(&a);", "x": "الدالة تستقبل مؤشراً فيجب إرسال العنوان &a.", "n": 4, "c": "void inc(int *x)\n{ *x = *x + 1; }\nmain()\n{ int a = 5;\n  inc(a);\n  cout << a; }"}, 
+{"t": "match", "q": "إذا كان `int x=24,*p; p=&x;` صِل كل تعبير بمعناه:", "p": [["p", "عنوان x"], ["*p", "قيمة x وهي 24"], ["&p", "عنوان المؤشر نفسه"], ["int *p", "الإعلان عن مؤشر"]]}, 
+{"t": "short", "q": "عرّف التمرير بالقيمة والتمرير بالمرجع.", "m": ["بالقيمة: تمرير قيم المتغيرات لدالة أخرى دون أن تتأثر المتغيرات الأصلية بالتغييرات.", "بالمرجع: تمرير عناوين المتغيرات، فتتأثر المتغيرات الأصلية بالتغييرات داخل الدالة."]}, 
+{"t": "write", "q": "اكتب برنامجاً يطبع عناصر مصفوفة من 4 أعداد وعناوينها باستخدام مؤشر.", "c": "main()\n{ int a[4] = {22, 43, 5, 9}, *p, i;\n  p = a;\n  cout << \"values of a:\\n\";\n  for (i = 0; i < 4; i++)\n    cout << p[i] << endl;\n  cout << \"addresses of the elements:\\n\";\n  for (i = 0; i < 4; i++)\n    cout << &p[i] << endl;\n  getch(); }", "r": ""}, 
+{"t": "write", "q": "اكتب برنامجاً يحتوي على دالة تضاعف قيمة متغير باستخدام التمرير بالمرجع.", "in": "6", "c": "void twice(int *x)\n{ *x = *x * 2; }\nmain()\n{ int n;\n  cin >> n;\n  twice(&n);\n  cout << \"n=\" << n;\n  getch(); }", "r": "n=12"}], [
+{"t": "mcq", "q": "ما الرمز المستخدم للوصول إلى القيمة التي يشير إليها المؤشر؟", "o": ["`*`", "`&`", "`#`", "`%`"]}, 
+{"t": "mcq", "q": "إذا كان المتغير `float x;` فما المؤشر المناسب له؟", "o": ["`float *p;`", "`int *p;`", "`char *p;`", "`float &p;`"]}, 
+{"t": "mcq", "q": "أي جملة تطبع عنوان المتغير x؟", "o": ["`cout<<&x;`", "`cout<<*x;`", "`cout<<x;`", "`cout<<\"&x\";`"]}, 
+{"t": "tf", "q": "يمكن لمؤشر من نوع `int` أن يشير إلى متغير من نوع `char` مباشرة.", "a": false}, 
+{"t": "tf", "q": "إعطاء المؤشر عناوين عشوائية غير مسموح غالباً في الأنظمة الحديثة بسبب الحماية.", "a": true}, 
+{"t": "tf", "q": "في `int *p;` يحتوي `p` على عنوان صحيح جاهز للاستخدام مباشرة.", "x": "يجب أولاً أن نسند له عنواناً مثل p=&x.", "a": false}, 
+{"t": "fill", "q": "إذا كان `p=&x;` فإن قيمة `x` عن طريق المؤشر تُكتب ___", "a": ["*p", "* p"]}, 
+{"t": "comp", "q": "أكمل البرنامج الذي يجمع عددين باستخدام مؤشرين.", "c": "main()\n{ int x = 4, y = 9, *p, *q;\n  p = &x;\n  q = «&y»;\n  cout << *p «+» «*q»; }"}, 
+{"t": "out", "q": "أوجد ناتج البرنامج:", "x": "y أخذ القيمة 10 قبل التغيير.", "c": "main()\n{ int x = 10, y, *p;\n  p = &x;\n  y = *p;\n  *p = 20;\n  cout << x << \" \" << y; }", "a": "20 10"}, 
+{"t": "out", "q": "أوجد ناتج البرنامج:", "x": "a بالمرجع فتغير، و b بالقيمة فلم يتغير.", "c": "void f(int *a, int b)\n{ *a = *a + b;\n  b = 0; }\nmain()\n{ int a = 3, b = 4;\n  f(&a, b);\n  cout << a << \" \" << b; }", "a": "7 4"}, 
+{"t": "out", "q": "أوجد ناتج البرنامج:", "x": "p يشير إلى أول عنصر في a.", "c": "main()\n{ int a[4] = {2, 4, 6, 8}, *p;\n  p = a;\n  p[1] = 10;\n  cout << a[1] << \" \" << *p << \" \" << p[3]; }", "a": "10 2 8"}, 
+{"t": "err", "q": "السطر الخطأ في دالة التبديل بالمرجع:", "fix": "  *x = s; }", "x": "القيمة الأصلية لـ y محفوظة في s، و *y تغيرت بالفعل.", "n": 4, "c": "void sw(int *x, int *y)\n{ int s;\n  s = *y;\n  *y = *x;\n  *x = *y; }\nmain()\n{ int a = 1, b = 2;\n  sw(&a, &b);\n  cout << a << \" \" << b; }"}, 
+{"t": "order", "q": "رتّب جسم دالة التبديل (نبدأ بحفظ قيمة y):", "l": ["void swap(int *x, int *y)", "{ int s;", "s = *y;", "*y = *x;", "*x = s; }"]}, 
+{"t": "short", "q": "اكتب الصيغة العامة للإعلان عن مؤشر، وطريقة الإشارة لعنوان متغير، مع مثال.", "m": ["الإعلان: pointer_type *pointer_name;", "الإشارة: pointer_name = &variable_name;", "مثال: int x, *p; p = &x;"]}, 
+{"t": "write", "q": "اكتب برنامجاً يقرأ عددين ويطبع مجموعهما وحاصل ضربهما باستخدام المؤشرات فقط.", "in": "3 5", "c": "main()\n{ int x, y, *p, *q;\n  p = &x;\n  q = &y;\n  cin >> *p >> *q;\n  cout << \"sum=\" << *p + *q << endl;\n  cout << \"mul=\" << *p * *q;\n  getch(); }", "r": "sum=8\nmul=15"}, 
+{"t": "write", "q": "اكتب برنامجاً يوضح التمرير بالقيمة: دالة تبدل x و y وتطبعهما، ثم يطبعهما البرنامج في `main()`.", "c": "void swap(int x, int y)\n{ int s;\n  s = y;\n  y = x;\n  x = s;\n  cout << \"x=\" << x << endl << \"y=\" << y << endl; }\nmain()\n{ int x = 10, y = 20;\n  cout << \"values of swap:\\n\";\n  swap(x, y);\n  cout << \"values of main:\\n\";\n  cout << \"x=\" << x << endl << \"y=\" << y << endl;\n  getch(); }", "r": "values of swap:\nx=20\ny=10\nvalues of main:\nx=10\ny=20"}], [
+{"t": "mcq", "q": "بعد `int x=8,*p; p=&x; *p=3;` ما قيمة x؟", "o": ["3", "8", "11", "عنوان p"]}, 
+{"t": "mcq", "q": "أي طريقة تمرير تصلح لدالة يجب أن تغير متغيراً في `main()`؟", "o": ["التمرير بالمرجع", "التمرير بالقيمة", "التمرير بالثابت", "التمرير بدون معاملات"]}, 
+{"t": "mcq", "q": "إذا كان `p=a;` حيث a مصفوفة، فإلى ماذا يشير p؟", "o": ["أول عنصر في المصفوفة", "آخر عنصر في المصفوفة", "مجموع عناصر المصفوفة", "حجم المصفوفة كاملاً"]}, 
+{"t": "tf", "q": "`&p[i]` تعطي عنوان العنصر رقم i.", "a": true}, 
+{"t": "tf", "q": "في `void f(int x)` يتم التمرير بالمرجع.", "x": "بالمرجع نكتب int *x.", "a": false}, 
+{"t": "tf", "q": "يمكن أن يشير المؤشر الواحد إلى متغير ثم إلى متغير آخر لاحقاً.", "a": true}, 
+{"t": "fill", "q": "التمرير الذي لا يؤثر على المتغيرات الأصلية هو التمرير ب___", "a": ["القيمة", "بالقيمة", "القيمه"]}, 
+{"t": "comp", "q": "أكمل البرنامج الذي يطبع المصفوفة باستخدام مؤشر.", "c": "main()\n{ int a[2] = {22, 43}, *p, i;\n  p = «a|&a[0]»;\n  for (i = 0; i < «2»; i++)\n    cout << «p[i]|*(p+i)|a[i]» << endl; }"}, 
+{"t": "out", "q": "أوجد ناتج البرنامج:", "x": "*x = 8 ثم *y = 8-2 = 6.", "c": "void f(int *x, int *y)\n{ *x = *x + *y;\n  *y = *x - *y; }\nmain()\n{ int a = 6, b = 2;\n  f(&a, &b);\n  cout << a << \" \" << b; }", "a": "8 6"}, 
+{"t": "out", "q": "إذا أدخل المستخدم 9 فما الناتج؟", "in": "9", "x": "x و *p نفس المكان في الذاكرة.", "c": "main()\n{ int x, *p;\n  p = &x;\n  cin >> *p;\n  x = x + 1;\n  cout << *p; }", "a": "10"}, 
+{"t": "out", "q": "أوجد ناتج البرنامج:", "x": "1+4+9.", "c": "main()\n{ int a[3] = {1, 2, 3}, *p, i, s = 0;\n  p = a;\n  for (i = 0; i < 3; i++)\n    s = s + p[i] * p[i];\n  cout << s; }", "a": "14"}, 
+{"t": "err", "q": "السطر الخطأ في برنامج يطبع قيمة x باستخدام مؤشر:", "fix": "  int *p;", "x": "بدون * يكون p متغيراً عادياً لا يقبل عنواناً.", "n": 2, "c": "main()\n{ int x = 15;\n  int p;\n  p = &x;\n  cout << *p; }"}, 
+{"t": "match", "q": "صِل كل عبارة بنتيجتها إذا كان `int x=5,y=8,*p;`:", "p": [["p=&x; cout<<*p;", "5"], ["p=&y; cout<<*p;", "8"], ["p=&x; *p=1; cout<<x;", "1"], ["p=&y; *p=*p+1; cout<<y;", "9"]]}, 
+{"t": "short", "q": "لماذا لا تنجح دالة `void swap(int x,int y)` في تبديل قيم المتغيرات في `main()`؟ وما الحل؟", "m": ["لأن التمرير بالقيمة، فالدالة تعمل على نسخ من x و y ولا تتأثر المتغيرات الأصلية.", "الحل التمرير بالمرجع: void swap(int *x,int *y) والاستدعاء swap(&x,&y)."]}, 
+{"t": "write", "q": "اكتب برنامجاً يحتوي على دالة واحدة تحسب مجموع وفرق عددين وترجعهما إلى `main()` بالتمرير بالمرجع.", "in": "9 4", "c": "void calc(int a, int b, int *s, int *d)\n{ *s = a + b;\n  *d = a - b; }\nmain()\n{ int a, b, s, d;\n  cin >> a >> b;\n  calc(a, b, &s, &d);\n  cout << \"sum=\" << s << endl;\n  cout << \"sub=\" << d;\n  getch(); }", "r": "sum=13\nsub=5"}, 
+{"t": "write", "q": "اكتب برنامجاً يقرأ 5 أعداد في مصفوفة ويطبع أكبرها باستخدام مؤشر.", "in": "3 8 1 9 4", "c": "main()\n{ int a[5], *p, i, m;\n  p = a;\n  for (i = 0; i < 5; i++)\n    cin >> p[i];\n  m = p[0];\n  for (i = 1; i < 5; i++)\n    if (p[i] > m)\n      m = p[i];\n  cout << \"max=\" << m;\n  getch(); }", "r": "max=9"}]], [[
+{"t": "mcq", "q": "ما الذي يميز السجل (struct) عن المصفوفة؟", "o": ["حقوله يمكن أن تكون من أنواع مختلفة", "لا يمكن استخدامه مع الدوال أبداً", "يحتوي دائماً على حقل واحد فقط", "لا يمكن إدخال بياناته من المستخدم"]}, 
+{"t": "mcq", "q": "كيف نصل إلى الحقل `id` في المتغير `e`؟", "o": ["`e.id`", "`e[id]`", "`id.e`", "`e->[id]`"]}, 
+{"t": "mcq", "q": "ما الكلمة المحجوزة لتعريف السجل؟", "o": ["`struct`", "`record`", "`void`", "`array`"]}, 
+{"t": "tf", "q": "ينتهي تعريف السجل بفاصلة منقوطة بعد القوس `}`.", "a": true}, 
+{"t": "tf", "q": "يجب أن تكون جميع حقول السجل من نفس النوع.", "a": false}, 
+{"t": "tf", "q": "يمكن استخدام السجل كمعامل للدالة.", "a": true}, 
+{"t": "fill", "q": "المتغيرات الموجودة داخل السجل تسمى ___", "a": ["الحقول", "حقول", "fields", "الحقل"]}, 
+{"t": "comp", "q": "أكمل البرنامج الذي يقرأ بيانات طالب ويطبع درجته.", "c": "«struct» student {\n  int d;\n  char g[4]; } std1;\nmain()\n{ cin >> std1«.»d >> std1.g;\n  cout << \"d=\" << «std1.d»; }"}, 
+{"t": "out", "q": "أوجد ناتج البرنامج:", "c": "struct emp {\n  int id;\n  int s; } e;\nmain()\n{ e.id = 45;\n  e.s = 800;\n  cout << \"id=\" << e.id << \" s=\" << e.s + 50; }", "a": "id=45 s=850"}, 
+{"t": "out", "q": "إذا أدخل المستخدم 80 ثم b+ فما الناتج؟", "in": "80 b+", "c": "struct student {\n  int d;\n  char g[4]; } st;\nmain()\n{ cin >> st.d >> st.g;\n  cout << \"d=\" << st.d << endl;\n  cout << \"g=\" << st.g; }", "a": "d=80\ng=b+"}, 
+{"t": "out", "q": "أوجد ناتج البرنامج:", "x": "b نسخة مستقلة من a.", "c": "struct point {\n  int x;\n  int y; };\nmain()\n{ struct point a, b;\n  a.x = 1; a.y = 2;\n  b = a;\n  b.x = 9;\n  cout << a.x << \" \" << b.x << \" \" << b.y; }", "a": "1 9 2"}, 
+{"t": "err", "q": "السطر الخطأ في برنامج يطبع رقم الموظف:", "fix": "  cout << e.id; }", "x": "لا نصل للحقل إلا عن طريق متغير السجل.", "n": 6, "c": "struct emp {\n  int id;\n  int s; } e;\nmain()\n{ e.id = 10;\n  e.s = 500;\n  cout << id; }"}, 
+{"t": "order", "q": "رتّب أسطر برنامج يقرأ رقم الموظف ويطبعه:", "l": ["struct emp {", "int id; };", "main()", "{ struct emp e;", "cin >> e.id;", "cout << e.id; }"]}, 
+{"t": "short", "q": "عرّف السجل واكتب صيغته العامة.", "m": ["السجل بنية برمجية تحتوي على مجموعة متغيرات تسمى الحقول ويمكن أن تكون من أنواع بيانية مختلفة.", "struct struct_name { data_type field_name; };"]}, 
+{"t": "write", "q": "اكتب برنامجاً يقرأ ويطبع سجل موظف يحتوي على (رقم الموظف، المرتب).", "in": "4555 8000", "c": "struct emp {\n  int id;\n  int s; } e;\nmain()\n{ cout << \"enter id:\";\n  cin >> e.id;\n  cout << \"enter s:\";\n  cin >> e.s;\n  cout << \"id=\" << e.id << \"\\t\" << \"s=\" << e.s;\n  getch(); }", "r": "enter id:enter s:id=4555\ts=8000"}, 
+{"t": "write", "q": "اكتب برنامجاً يقرأ بيانات 3 طلاب (الرقم، الدرجة) في مصفوفة سجلات ويطبعها.", "in": "1 50 2 60 3 70", "c": "struct student {\n  int id;\n  int d; } st[3];\nmain()\n{ int i;\n  for (i = 0; i < 3; i++)\n    cin >> st[i].id >> st[i].d;\n  for (i = 0; i < 3; i++)\n    cout << \"id=\" << st[i].id << \"\\t\" << \"d=\" << st[i].d << endl;\n  getch(); }", "r": "id=1\td=50\nid=2\td=60\nid=3\td=70"}], [
+{"t": "mcq", "q": "كيف نعرّف مصفوفة من 3 سجلات من نوع `emp` داخل `main()`؟", "o": ["`struct emp e[3];`", "`struct e[3] emp;`", "`emp[3] struct e;`", "`struct emp(3) e;`"]}, 
+{"t": "mcq", "q": "كيف نصل لحقل المرتب `s` للموظف الثاني في المصفوفة `e`؟", "x": "الترقيم يبدأ من 0، فالثاني رقمه 1.", "o": ["`e[1].s`", "`e.s[1]`", "`e[2].s`", "`s.e[1]`"]}, 
+{"t": "mcq", "q": "أين يكتب تعريف السجل عند استخدامه مع الدوال؟", "o": ["خارج الدالة", "داخل جملة cout", "بعد نهاية البرنامج", "داخل حلقة for"]}, 
+{"t": "tf", "q": "يمكن تعريف متغير السجل مباشرة بعد القوس `}` في نهاية التعريف.", "a": true}, 
+{"t": "tf", "q": "مصفوفة السجلات تحتوي على عناصر من أنواع سجلات مختلفة.", "x": "جميع عناصرها من نوع السجل نفسه.", "a": false}, 
+{"t": "tf", "q": "`struct` اسم يختاره المبرمج ويمكن تغييره.", "x": "struct كلمة محجوزة.", "a": false}, 
+{"t": "fill", "q": "نصل إلى حقول السجل باستخدام الرمز ___", "a": [".", "النقطة", "نقطة"]}, 
+{"t": "comp", "q": "أكمل الدالة التي تطبع سجل الموظف.", "c": "struct emp {\n  int id;\n  int s; } e;\nvoid show(«struct» emp e1)\n{ cout << \"id=\" << «e1.id» << \" s=\" << e1.s; }\nmain()\n{ cin >> e.id >> e.s;\n  show(«e»); }"}, 
+{"t": "out", "q": "أوجد ناتج البرنامج:", "x": "e[2].id=3 ، و 100+200.", "c": "struct emp {\n  int id;\n  int s; } e[3];\nmain()\n{ int i;\n  for (i = 0; i < 3; i++)\n  { e[i].id = i + 1;\n    e[i].s = (i + 1) * 100; }\n  cout << e[2].id << \" \" << e[0].s + e[1].s; }", "a": "3 300"}, 
+{"t": "out", "q": "أوجد ناتج البرنامج:", "x": "السجل مُرر بالقيمة فلم يتغير الأصل.", "c": "struct emp {\n  int id;\n  int s; };\nvoid up(struct emp e1)\n{ e1.s = e1.s + 100;\n  cout << e1.s << endl; }\nmain()\n{ struct emp e;\n  e.s = 500;\n  up(e);\n  cout << e.s; }", "a": "600\n500"}, 
+{"t": "out", "q": "أوجد ناتج البرنامج:", "c": "struct item {\n  int q;\n  float p; } t;\nmain()\n{ t.q = 4;\n  t.p = 2.5;\n  cout << \"total=\" << t.q * t.p; }", "a": "total=10"}, 
+{"t": "err", "q": "السطر الخطأ في برنامج يطبع سجلات 3 موظفين:", "fix": "    cout << e[a].id << endl; }", "x": "e مصفوفة، فيجب تحديد رقم العنصر أولاً.", "n": 8, "c": "struct emp {\n  int id;\n  int s; } e[3];\nmain()\n{ int a;\n  for (a = 0; a < 3; a++)\n    cin >> e[a].id >> e[a].s;\n  for (a = 0; a < 3; a++)\n    cout << e.id << endl; }"}, 
+{"t": "match", "q": "صِل كل صيغة بوظيفتها:", "p": [["struct emp { int id; };", "تعريف السجل"], ["struct emp e;", "تعريف متغير من نوع سجل"], ["struct emp e[3];", "تعريف مصفوفة سجلات"], ["e.id", "الوصول لحقل"]]}, 
+{"t": "short", "q": "ما الفرق بين المصفوفة والسجل؟", "m": ["المصفوفة: عناصرها كلها من نوع واحد ونصل إليها بالرقم a[i].", "السجل: حقوله يمكن أن تكون من أنواع مختلفة ونصل إليها بالاسم e.id."]}, 
+{"t": "write", "q": "اكتب برنامجاً يطبع سجل الموظف (الرقم، المرتب) باستخدام دالة، والبيانات مدخلة من المستخدم.", "in": "4555 8000", "c": "struct emp {\n  int id;\n  int s; } e;\nvoid show(struct emp e1)\n{ cout << \"id=\" << e1.id << \"\\t\";\n  cout << \"s=\" << e1.s; }\nmain()\n{ cout << \"enter id:\";\n  cin >> e.id;\n  cout << \"enter s:\";\n  cin >> e.s;\n  show(e);\n  getch(); }", "r": "enter id:enter s:id=4555\ts=8000"}, 
+{"t": "write", "q": "اكتب برنامجاً يقرأ سجلات 3 موظفين ويطبع مجموع مرتباتهم.", "in": "1 100 2 200 3 300", "c": "struct emp {\n  int id;\n  int s; } e[3];\nmain()\n{ int i, t = 0;\n  for (i = 0; i < 3; i++)\n  { cin >> e[i].id >> e[i].s;\n    t = t + e[i].s; }\n  cout << \"total=\" << t;\n  getch(); }", "r": "total=600"}], [
+{"t": "mcq", "q": "أي سجل مناسب لتخزين اسم الطالب ودرجته؟", "o": ["`struct st{char n[20]; int d;};`", "`struct st[20]{n; d;};`", "`int st{char n; int d;};`", "`struct{st} n[20], d;`"]}, 
+{"t": "mcq", "q": "إذا كان `struct emp{int id; int s;} e;` فأي جملة صحيحة لإدخال المرتب؟", "o": ["`cin>>e.s;`", "`cin>>emp.s;`", "`cin>>s;`", "`cin>>e;`"]}, 
+{"t": "mcq", "q": "كم حقلاً في `struct student{int d; char g[4];};`؟", "o": ["2", "1", "4", "5"]}, 
+{"t": "tf", "q": "يمكن أن يكون أحد حقول السجل مصفوفة مثل `char g[4]`.", "a": true}, 
+{"t": "tf", "q": "يمكن الوصول إلى الحقل باسمه فقط دون متغير السجل.", "a": false}, 
+{"t": "tf", "q": "مصفوفة السجلات هي مصفوفة جميع بياناتها من نوع سجل.", "a": true}, 
+{"t": "fill", "q": "في `struct emp e[3];` نكتب المرتب `s` لأول موظف هكذا: ___", "a": ["e[0].s"]}, 
+{"t": "comp", "q": "أكمل البرنامج الذي يقرأ سجلات 3 موظفين.", "c": "struct emp {\n  int id;\n  int s; } e«[3]»;\nmain()\n{ int a;\n  for (a = 0; a < 3; a++)\n  { cin >> e[«a»].id;\n    cin >> e[a]«.s»; } }"}, 
+{"t": "out", "q": "أوجد ناتج البرنامج:", "x": "يطبع أرقام من درجته 50 فأكثر.", "c": "struct st {\n  int id;\n  int d; } a[3] = {{1, 40}, {2, 75}, {3, 60}};\nmain()\n{ int i;\n  for (i = 0; i < 3; i++)\n    if (a[i].d >= 50)\n      cout << a[i].id << \" \"; }", "a": "2 3"}, 
+{"t": "out", "q": "أوجد ناتج البرنامج:", "c": "struct emp {\n  int id;\n  int s; };\nint year(struct emp e)\n{ return e.s * 12; }\nmain()\n{ struct emp x;\n  x.id = 7;\n  x.s = 200;\n  cout << x.id << \":\" << year(x); }", "a": "7:2400"}, 
+{"t": "out", "q": "أوجد ناتج البرنامج:", "x": "لا توجد مسافة بين x.a و x.b.", "c": "struct r {\n  int a;\n  int b; } x, y;\nmain()\n{ x.a = 2; x.b = 3;\n  y.a = x.b; y.b = x.a + x.b;\n  cout << x.a << x.b << \" \" << y.a << y.b; }", "a": "23 35"}, 
+{"t": "err", "q": "السطر الخطأ في تعريف السجل واستخدامه:", "fix": "  int s; };", "x": "تنقص الفاصلة المنقوطة ; بعد قوس نهاية تعريف السجل.", "n": 2, "c": "struct emp {\n  int id;\n  int s; }\nmain()\n{ struct emp e;\n  e.id = 5;\n  cout << e.id; }"}, 
+{"t": "order", "q": "رتّب أجزاء برنامج يطبع سجلاً بدالة:", "l": ["struct emp { int id; int s; };", "void show(struct emp e1)", "{ cout << e1.id << e1.s; }", "main()", "{ struct emp e;", "cin >> e.id >> e.s;", "show(e); }"]}, 
+{"t": "short", "q": "اذكر طريقتي تعريف متغير من نوع سجل، مع مثال لكل طريقة.", "m": ["1) داخل الدالة الرئيسية: main() { struct emp e; }", "2) خارج الدالة الرئيسية بعد التعريف مباشرة: struct emp { int id; } e;"]}, 
+{"t": "write", "q": "اكتب برنامجاً لسجل طالب يحتوي على (الاسم، الرقم، الدرجة) يقرأ البيانات ثم يطبع pass إذا كانت الدرجة 50 فأكثر وإلا fail.", "in": "ali 5 70", "c": "struct student {\n  char name[20];\n  int id;\n  int d; } st;\nmain()\n{ cin >> st.name >> st.id >> st.d;\n  cout << st.name << \"\\t\" << st.id << \"\\t\";\n  if (st.d >= 50)\n    cout << \"pass\";\n  else\n    cout << \"fail\";\n  getch(); }", "r": "ali\t5\tpass"}, 
+{"t": "write", "q": "اكتب برنامجاً يقرأ سجلات 3 موظفين ثم يطبعها باستخدام دالة تستقبل مصفوفة السجلات.", "in": "4555 8000 293 3000 488 5500", "c": "struct emp {\n  int id;\n  int s; } e[3];\nvoid pr(struct emp x[])\n{ int a;\n  for (a = 0; a < 3; a++)\n    cout << \"id=\" << x[a].id << \"\\t\" << \"s=\" << x[a].s << endl; }\nmain()\n{ int a;\n  for (a = 0; a < 3; a++)\n  { cout << \"emp \" << a + 1 << endl;\n    cin >> e[a].id >> e[a].s; }\n  pr(e);\n  getch(); }", "r": "emp 1\nemp 2\nemp 3\nid=4555\ts=8000\nid=293\ts=3000\nid=488\ts=5500"}], [
+{"t": "mcq", "q": "ما التسمية الأخرى للسجلات؟", "o": ["التراكيب", "المؤشرات", "المكتبات", "المعاملات"]}, 
+{"t": "mcq", "q": "ما الصيغة الصحيحة لدالة تستقبل سجلاً من نوع `emp`؟", "o": ["`void show(struct emp e1)`", "`void show(e1.emp)`", "`void show(struct e1)`", "`struct show(void emp)`"]}, 
+{"t": "mcq", "q": "إذا كان `struct emp{int id;int s;} e[3];` فما أرقام عناصر المصفوفة؟", "o": ["0 و 1 و 2", "1 و 2 و 3", "0 و 1 و 2 و 3", "1 و 2 فقط"]}, 
+{"t": "tf", "q": "في `struct emp{int id;} e;` الاسم `emp` هو متغير السجل.", "x": "emp اسم السجل، و e هو المتغير.", "a": false}, 
+{"t": "tf", "q": "يمكن استخدام حقول السجل في العمليات الحسابية مثل `e.s*12`.", "a": true}, 
+{"t": "tf", "q": "يمكن الاستغناء عن الأنواع البيانية للحقول داخل السجل.", "a": false}, 
+{"t": "fill", "q": "المصفوفة التي جميع بياناتها من نوع سجل تسمى مصفوفة ___", "a": ["السجلات", "سجلات", "التراكيب"]}, 
+{"t": "comp", "q": "أكمل البرنامج الذي يوجد أعلى درجة بين 3 طلاب.", "c": "struct st {\n  int id;\n  int d; } a[3];\nmain()\n{ int i, m;\n  for (i = 0; i < 3; i++)\n    cin >> a[i].id >> a[i].d;\n  m = a[«0»].d;\n  for (i = 1; i < 3; i++)\n    if («a[i].d» > m)\n      m = a[i].d;\n  cout << «m»; }"}, 
+{"t": "out", "q": "أوجد ناتج البرنامج:", "x": "k رقم الطالب صاحب أعلى درجة.", "c": "struct st {\n  int id;\n  int d; } a[3] = {{11, 60}, {12, 90}, {13, 70}};\nmain()\n{ int i, k = 0;\n  for (i = 1; i < 3; i++)\n    if (a[i].d > a[k].d)\n      k = i;\n  cout << a[k].id << \" \" << a[k].d; }", "a": "12 90"}, 
+{"t": "out", "q": "إذا أدخل المستخدم 1 300 2 500 فما الناتج؟", "in": "1 300 2 500", "x": "الحلقة الثانية تطبع من الأخير.", "c": "struct emp {\n  int id;\n  int s; } e[2];\nmain()\n{ int a;\n  for (a = 0; a < 2; a++)\n    cin >> e[a].id >> e[a].s;\n  for (a = 1; a >= 0; a--)\n    cout << e[a].id << \" \" << e[a].s << endl; }", "a": "2 500\n1 300"}, 
+{"t": "out", "q": "أوجد ناتج البرنامج:", "c": "struct t {\n  int h;\n  int m; };\nmain()\n{ struct t a;\n  a.h = 2;\n  a.m = 15;\n  cout << a.h * 60 + a.m; }", "a": "135"}, 
+{"t": "err", "q": "السطر الخطأ في برنامج يقرأ ويطبع بيانات طالب:", "fix": "  cin >> st.d;", "x": "student اسم السجل، والوصول يكون بالمتغير st.", "n": 5, "c": "struct student {\n  int id;\n  int d; } st;\nmain()\n{ cin >> st.id;\n  cin >> student.d;\n  cout << st.id << \" \" << st.d; }"}, 
+{"t": "match", "q": "في `struct emp{int id; int s;} e[3];` صِل كل جزء بدوره:", "p": [["struct", "كلمة محجوزة"], ["emp", "اسم السجل"], ["id", "اسم حقل"], ["e", "اسم مصفوفة السجلات"]]}, 
+{"t": "short", "q": "ما هي مصفوفة السجلات؟ ومتى نحتاجها؟ اكتب إعلاناً عنها.", "m": ["مصفوفة جميع عناصرها من نوع سجل.", "نحتاجها لتخزين بيانات عدة أشخاص أو أشياء لها نفس الحقول، مثل 3 موظفين.", "struct emp e[3];"]}, 
+{"t": "write", "q": "اكتب برنامجاً يقرأ سجلات 4 طلاب (الرقم، الدرجة) ويطبع رقم صاحب أعلى درجة.", "in": "1 50 2 90 3 70 4 60", "c": "struct st {\n  int id;\n  int d; } a[4];\nmain()\n{ int i, k = 0;\n  for (i = 0; i < 4; i++)\n    cin >> a[i].id >> a[i].d;\n  for (i = 1; i < 4; i++)\n    if (a[i].d > a[k].d)\n      k = i;\n  cout << \"id=\" << a[k].id << \"\\t\" << \"d=\" << a[k].d;\n  getch(); }", "r": "id=2\td=90"}, 
+{"t": "write", "q": "اكتب برنامجاً لسجل كتاب (الرقم، السعر، الكمية) مع دالة تعيد القيمة الكلية (السعر × الكمية).", "in": "1 25.5 4", "c": "struct book {\n  int id;\n  float price;\n  int q; };\nfloat total(struct book b)\n{ return b.price * b.q; }\nmain()\n{ struct book b;\n  cin >> b.id >> b.price >> b.q;\n  cout << \"total=\" << total(b);\n  getch(); }", "r": "total=102"}]], [[
+{"t": "out", "q": "سؤال شامل (دوال + مصفوفات + نداء ذاتي). أوجد الناتج:", "x": "مجموع أول n عناصر: 10 ثم 4.", "c": "int sum(int x[], int n)\n{ if (n <= 1)\n    return x[0];\n  return x[n - 1] + sum(x, n - 1); }\nmain()\n{ int a[4] = {3, 1, 4, 2};\n  cout << sum(a, 4) << \" \" << sum(a, 2); }", "a": "10 4"}, 
+{"t": "out", "q": "سؤال شامل (سجلات + مؤشرات). أوجد الناتج:", "x": "كل استدعاء يزيد الحقل الأصلي 50.", "c": "struct emp {\n  int id;\n  int s; };\nvoid up(int *s)\n{ *s = *s + 50; }\nmain()\n{ struct emp e;\n  e.id = 1;\n  e.s = 100;\n  up(&e.s);\n  up(&e.s);\n  cout << e.id << \" \" << e.s; }", "a": "1 200"}, 
+{"t": "write", "q": "اكتب برنامجاً يقرأ 5 أعداد في مصفوفة، ويحتوي على دالة تطبع مضروب كل عدد بالنداء الذاتي.", "in": "1 2 3 4 5", "c": "int fact(int n)\n{ if (n <= 1)\n    return 1;\n  else\n    return n * fact(n - 1); }\nvoid show(int x[])\n{ int i;\n  for (i = 0; i < 5; i++)\n    cout << \"fact=\" << fact(x[i]) << endl; }\nmain()\n{ int a[5], i;\n  for (i = 0; i < 5; i++)\n    cin >> a[i];\n  show(a);\n  getch(); }", "r": "fact=1\nfact=2\nfact=6\nfact=24\nfact=120"}, 
+{"t": "write", "q": "اكتب برنامجاً لمصفوفة من 3 سجلات موظفين (الرقم، المرتب) يطبع باستخدام دالة الموظفين الذين مرتبهم أكبر من 5000.", "in": "1 4000 2 6000 3 7000", "c": "struct emp {\n  int id;\n  int s; } e[3];\nvoid show(struct emp x[])\n{ int i;\n  for (i = 0; i < 3; i++)\n    if (x[i].s > 5000)\n      cout << \"id=\" << x[i].id << \"\\t\" << \"s=\" << x[i].s << endl; }\nmain()\n{ int i;\n  for (i = 0; i < 3; i++)\n    cin >> e[i].id >> e[i].s;\n  show(e);\n  getch(); }", "r": "id=2\ts=6000\nid=3\ts=7000"}], [
+{"t": "out", "q": "سؤال شامل (مصفوفات + مؤشرات). أوجد الناتج:", "x": "تبديل الأول مع الأخير والثاني مع الثالث.", "c": "void sw(int *x, int *y)\n{ int s = *x;\n  *x = *y;\n  *y = s; }\nmain()\n{ int a[4] = {1, 2, 3, 4}, i;\n  sw(&a[0], &a[3]);\n  sw(&a[1], &a[2]);\n  for (i = 0; i < 4; i++)\n    cout << a[i] << \" \"; }", "a": "4 3 2 1"}, 
+{"t": "out", "q": "سؤال شامل (دوال + نداء ذاتي). أوجد الناتج:", "x": "9+4+1 = 14 ، و f(2)=5 ثم 25.", "c": "int sqr(int a)\n{ return a * a; }\nint f(int n)\n{ if (n == 0)\n    return 0;\n  return sqr(n) + f(n - 1); }\nmain()\n{ cout << f(3) << \" \" << sqr(f(2)); }", "a": "14 25"}, 
+{"t": "write", "q": "اكتب برنامجاً يقرأ 5 أعداد ويرتبها تصاعدياً باستخدام دالة تبديل بالتمرير بالمرجع.", "in": "5 2 9 1 4", "c": "void swap(int *x, int *y)\n{ int s;\n  s = *x;\n  *x = *y;\n  *y = s; }\nmain()\n{ int a[5], i, j;\n  for (i = 0; i < 5; i++)\n    cin >> a[i];\n  for (i = 0; i < 4; i++)\n    for (j = i + 1; j < 5; j++)\n      if (a[i] > a[j])\n        swap(&a[i], &a[j]);\n  for (i = 0; i < 5; i++)\n    cout << a[i] << \" \";\n  getch(); }", "r": "1 2 4 5 9"}, 
+{"t": "write", "q": "اكتب برنامجاً لسجلات 3 طلاب (الرقم، الدرجة) يحسب متوسط الدرجات بدالة ويطبع أرقام الطلاب الأعلى من المتوسط.", "in": "1 50 2 90 3 70", "c": "struct st {\n  int id;\n  int d; } a[3];\nfloat avg(struct st x[])\n{ int i, s = 0;\n  for (i = 0; i < 3; i++)\n    s = s + x[i].d;\n  return s / 3.0; }\nmain()\n{ int i;\n  float m;\n  for (i = 0; i < 3; i++)\n    cin >> a[i].id >> a[i].d;\n  m = avg(a);\n  cout << \"avg=\" << m << endl;\n  for (i = 0; i < 3; i++)\n    if (a[i].d > m)\n      cout << \"id=\" << a[i].id << endl;\n  getch(); }", "r": "avg=70\nid=2"}], [
+{"t": "out", "q": "سؤال شامل (مصفوفات + دوال). أوجد الناتج:", "x": "الدالة تعد مرات ظهور k، والطباعة بدون مسافات.", "c": "int f(int x[], int k)\n{ int i, c = 0;\n  for (i = 0; i < 5; i++)\n    if (x[i] == k)\n      c++;\n  return c; }\nmain()\n{ int a[5] = {2, 7, 2, 5, 2};\n  cout << f(a, 2) << f(a, 5) << f(a, 9); }", "a": "310"}, 
+{"t": "out", "q": "سؤال شامل (سجلات + نداء ذاتي). أوجد الناتج:", "x": "30+20+10 ثم 20+10.", "c": "struct st {\n  int id;\n  int d; } a[3] = {{1, 10}, {2, 20}, {3, 30}};\nint t(int n)\n{ if (n < 0)\n    return 0;\n  return a[n].d + t(n - 1); }\nmain()\n{ cout << t(2) << \" \" << t(1); }", "a": "60 30"}, 
+{"t": "write", "q": "اكتب برنامجاً يقرأ عددين x و y ويطبع باستخدام ثلاث دوال: المجموع، والعدد الأكبر، و x أس y بالنداء الذاتي.", "in": "2 5", "c": "int sum(int x, int y)\n{ return x + y; }\nint big(int x, int y)\n{ if (x >= y)\n    return x;\n  else\n    return y; }\nint power(int x, int y)\n{ if (y <= 1)\n    return x;\n  else\n    return x * power(x, y - 1); }\nmain()\n{ int x, y;\n  cin >> x >> y;\n  cout << \"sum=\" << sum(x, y) << endl;\n  cout << \"max=\" << big(x, y) << endl;\n  cout << \"power=\" << power(x, y);\n  getch(); }", "r": "sum=7\nmax=5\npower=32"}, 
+{"t": "write", "q": "اكتب برنامجاً يقرأ مصفوفة 3×3 ويطبع مجموع كل صف باستخدام حلقتين، ثم مجموع القطر الرئيسي.", "in": "1 2 3 4 5 6 7 8 9", "c": "main()\n{ int a[3][3], i, j, s, d = 0;\n  for (i = 0; i < 3; i++)\n    for (j = 0; j < 3; j++)\n      cin >> a[i][j];\n  for (i = 0; i < 3; i++)\n  { s = 0;\n    for (j = 0; j < 3; j++)\n      s = s + a[i][j];\n    d = d + a[i][i];\n    cout << \"row \" << i + 1 << \"=\" << s << endl; }\n  cout << \"diagonal=\" << d;\n  getch(); }", "r": "row 1=6\nrow 2=15\nrow 3=24\ndiagonal=15"}], [
+{"t": "out", "q": "سؤال شامل (سجلات + مؤشرات + دوال). أوجد الناتج:", "x": "بعد التبديل x=8 و y=5.", "c": "struct p {\n  int x;\n  int y; };\nvoid sw(int *a, int *b)\n{ int s = *a;\n  *a = *b;\n  *b = s; }\nmain()\n{ struct p k;\n  k.x = 5;\n  k.y = 8;\n  sw(&k.x, &k.y);\n  cout << k.x - k.y << \" \" << k.x; }", "a": "3 8"}, 
+{"t": "out", "q": "سؤال شامل (مصفوفات + نداء ذاتي). أوجد الناتج:", "x": "طباعة عكسية لأول 4 ثم لأول عنصرين.", "c": "void p(int x[], int n)\n{ if (n > 0)\n  { cout << x[n - 1] << \" \";\n    p(x, n - 1); } }\nmain()\n{ int a[4] = {6, 7, 8, 9};\n  p(a, 4);\n  p(a, 2); }", "a": "9 8 7 6 7 6"}, 
+{"t": "write", "q": "اكتب برنامجاً يقرأ 5 أعداد في مصفوفة ويستخدم دالة واحدة ترجع أكبر عدد وأصغر عدد بالمؤشرات.", "in": "5 2 9 1 4", "c": "void mm(int a[], int *mx, int *mn)\n{ int i;\n  *mx = a[0];\n  *mn = a[0];\n  for (i = 1; i < 5; i++)\n  { if (a[i] > *mx) *mx = a[i];\n    if (a[i] < *mn) *mn = a[i]; } }\nmain()\n{ int a[5], i, mx, mn;\n  for (i = 0; i < 5; i++)\n    cin >> a[i];\n  mm(a, &mx, &mn);\n  cout << \"max=\" << mx << endl;\n  cout << \"min=\" << mn;\n  getch(); }", "r": "max=9\nmin=1"}, 
+{"t": "write", "q": "اكتب برنامجاً لسجل طالب يحتوي على الرقم ومصفوفة من 3 درجات، ودالة تعيد مجموع الدرجات، ثم اطبع الرقم والمجموع.", "in": "7 50 60 70", "c": "struct student {\n  int id;\n  int d[3]; };\nint total(struct student s)\n{ int i, t = 0;\n  for (i = 0; i < 3; i++)\n    t = t + s.d[i];\n  return t; }\nmain()\n{ struct student s;\n  int i;\n  cin >> s.id;\n  for (i = 0; i < 3; i++)\n    cin >> s.d[i];\n  cout << \"id=\" << s.id << \"\\t\" << \"total=\" << total(s);\n  getch(); }", "r": "id=7\ttotal=180"}]]];
+const UNITS=[["functions","الدوال","المحاضرة 1"],["arrays","المصفوفات","المحاضرتان 2 و 3"],["recursion","النداء الذاتي","المحاضرة 4"],["pointers","المؤشرات","المحاضرة 5"],["records","السجلات","المحاضرة 7"],["final","النهائي","شامل لكل المحاضرات"]];
+const RUB=["تعريف الدالة صحيح: النوع والاسم والمعاملات","الإعلان عن المصفوفة وحدود الحلقة صحيحة","يوجد شرط توقف، والنداء يقترب منه","استخدام & و * في المكان الصحيح","تعريف السجل والوصول للحقول بالنقطة صحيح","تقسيم البرنامج واستخدام المفاهيم المطلوبة صحيح"];
+const T={mcq:["اختر الإجابة الصحيحة",1],tf:["ضع صح أو خطأ",1],fill:["أكمل الفراغ",2],comp:["أكمل البرنامج",2],out:["أوجد ناتج البرنامج",2],err:["استخرج السطر الخطأ",2],match:["صِل بين العمودين",1],order:["رتّب الأسطر",1],short:["أجب باختصار",1],write:["اكتب البرنامج",5]};
+const ORD=["الأول","الثاني","الثالث","الرابع","الخامس","السادس","السابع","الثامن","التاسع","العاشر"];
+const $=i=>document.getElementById(i);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>"&#"+c.charCodeAt(0)+";");
+const fmt=s=>s.split("`").map((p,i)=>i%2?`<code>${esc(p)}</code>`:esc(p)).join("");
+const lat=s=>/[\u0600-\u06ff]/.test(s)||s.includes("`")?fmt(s):`<code>${esc(s)}</code>`;
+const rng=s=>()=>{s|=0;s=s+0x6D2B79F5|0;let t=Math.imul(s^s>>>15,1|s);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296};
+const hash=s=>[...s].reduce((h,c)=>Math.imul(h,31)+c.charCodeAt(0)|0,7);
+const shuf=(a,r)=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=r()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
+const num=s=>s.replace(/[٠-٩]/g,d=>"٠١٢٣٤٥٦٧٨٩".indexOf(d));
+const nc=s=>num(s||"").replace(/\s+/g,"");
+const nt=s=>nc(s).toLowerCase().replace(/[\u064b-\u0652ـ]/g,"").replace(/[أإآ]/g,"ا").replace(/ة/g,"ه").replace(/ى/g,"ي").replace(/(.)[;.]$/,"$1");
+const pts=n=>n===1?"درجة واحدة":n===2?"درجتان":n<=10?n+" درجات":n+" درجة";
+
+let S={u:0,f:0,ex:{}};
+const KEY="cpp2-exams";
+try{S=Object.assign(S,JSON.parse(localStorage.getItem(KEY)||"{}"))}catch(e){}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
+const id=(u=S.u,f=S.f)=>u+"-"+f;
+const st=()=>S.ex[id()]||(S.ex[id()]={a:{},m:{},done:false,seed:Math.random()*1e9|0});
+
+const all=(u,t)=>BANK[u].flat().filter(q=>q.t===t);
+const at=(u,f,t,i)=>{const l=BANK[u][f%4].filter(q=>q.t===t);return l[i%l.length]};
+function build(u,f,seed){
+  const qs=[],r=rng(seed);
+  if(u<5){
+    if(f<4)qs.push(...BANK[u][f]);
+    else{const take=(t,n)=>qs.push(...shuf(all(u,t),r).slice(0,n));
+      take("mcq",3);take("tf",3);take("fill",1);take("comp",1);take("out",3);take("err",1);take(r()<.5?"match":"order",1);take("short",1);take("write",2)}
+  }else if(f<4){const k=f;
+    for(let v=0;v<5;v++)qs.push(at(v,k+v,"mcq",k),at(v,k+v+1,"tf",k+1));
+    for(let j=0;j<3;j++)qs.push(at((k+j)%5,k+2+j,"out",k+j));
+    qs.push(at((k+3)%5,k,"err",0),at((k+4)%5,k+1,"comp",0),at((k+1)%5,k+3,"fill",0));
+    qs.push(all((k+2)%5,"match")[k%2],all((k+4)%5,"order")[k%2],at(k,k+1,"short",0),at((k+2)%5,k+2,"short",0),...BANK[5][k]);
+  }else{const pick=(v,t)=>shuf(all(v,t),r)[0],us=shuf([0,1,2,3,4],r);
+    for(let v=0;v<5;v++)qs.push(pick(v,"mcq"),pick(v,"tf"));
+    for(let j=0;j<3;j++)qs.push(pick(us[j],"out"));
+    qs.push(pick(us[3],"err"),pick(us[4],"comp"),pick(us[0],"fill"),pick(us[1],"match"),pick(us[2],"order"),pick(us[3],"short"),pick(us[4],"short"));
+    qs.push(...shuf(all(5,"out"),r).slice(0,2),...shuf(all(5,"write"),r).slice(0,2));
+  }
+  return Object.keys(T).flatMap(t=>qs.filter(q=>q.t===t));
+}
+const blanks=q=>[...q.c.matchAll(/«(.+?)»/g)].map(m=>m[1].split("|"));
+const perm=(q,n)=>shuf([...Array(n).keys()],rng(hash(q.q+q.t)));
+const linePerm=q=>{const p=perm(q,q.l.length);return p.every((x,i)=>x===i)?p.reverse():p};
+const max=q=>T[q.t][1];
+const self=q=>q.t==="short"||q.t==="write";
+const okComp=(b,v)=>b.some(x=>nc(x)===nc(v));
+function mark(q,a,m){
+  switch(q.t){
+    case"mcq":return a===0?1:0;
+    case"tf":return a===q.a?1:0;
+    case"fill":return a&&q.a.some(x=>nt(x)===nt(a))?2:0;
+    case"out":return a&&nc(a)===nc(q.a)?2:0;
+    case"err":return a===q.n?2:0;
+    case"comp":{const b=blanks(q);return Math.round(4*b.filter((x,i)=>okComp(x,(a||[])[i])).length/b.length)/2}
+    case"match":return Math.round(4*q.p.filter((p,i)=>a&&a[i]!=null&&a[i]!==""&&q.p[a[i]][1]===p[1]).length/q.p.length)/4;
+    case"order":return a&&a.length===q.l.length&&a.every((x,i)=>q.l[x]===q.l[i])?1:0;
+    default:return m??0;
+  }
+}
+const answered=(q,a)=>Array.isArray(a)?a.some(x=>x!=null&&x!=="")&&(q.t!=="order"||a.length===q.l.length):a!=null&&a!=="";
+const HDR="#include<iostream.h>\n#include<conio.h>\n";
+const stdin=q=>q.in?`<p class="hint">المدخلات: <code>${esc(q.in)}</code></p>`:"";
+
+function body(q,i,a,done){
+  const dis=done?"disabled":"",b=(v,on,cls,txt)=>`<button data-q="${i}" data-v="${v}" aria-pressed="${on}" class="${cls}" ${dis}>${txt}</button>`;
+  switch(q.t){
+    case"mcq":return`<div class="opts">${perm(q,4).map(k=>b(k,a===k,done?(k===0?"good":a===k?"bad":""):"",lat(q.o[k]))).join("")}</div>`;
+    case"tf":return`<div class="opts two">${[[true,"صح"],[false,"خطأ"]].map(([v,t])=>b(v,a===v,done?(v===q.a?"good":a===v?"bad":""):"",t)).join("")}</div>`;
+    case"fill":return`<input id="q${i}" data-q="${i}" aria-label="إجابتك" placeholder="اكتب الإجابة" autocomplete="off" autocapitalize="off" spellcheck="false" value="${esc(a||"")}" ${dis}>`;
+    case"comp":{let n=0;const bl=blanks(q);return`<pre>${esc(q.c).replace(/«.+?»/g,()=>{const k=n++,v=(a||[])[k]||"";return`<input id="q${i}-${k}" data-q="${i}" data-k="${k}" aria-label="الفراغ ${k+1}" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" class="${done?(okComp(bl[k],v)?"good":"bad"):""}" value="${esc(v)}" ${dis}>`})}</pre>`}
+    case"out":return`<pre>${esc(q.c)}</pre>${stdin(q)}<textarea class="mono" rows="3" id="q${i}" data-q="${i}" aria-label="الناتج" placeholder="Output:" autocapitalize="off" autocorrect="off" spellcheck="false" ${dis}>${esc(a||"")}</textarea>${done?"":'<p class="hint">المسافات وعدد الأسطر لا تؤثر على التصحيح.</p>'}`;
+    case"err":return`<div class="lines mono"><div>${q.c.split("\n").map((l,k)=>b(k,a===k,done?(k===q.n?"good":a===k?"bad":""):"",`<i>${k+1}</i>${esc(l)}`)).join("")}</div></div>${done?"":'<p class="hint">اضغط على السطر الخطأ.</p>'}`;
+    case"match":return q.p.map((p,k)=>`<div class="pair"><div>${lat(p[0])}</div><select id="q${i}-${k}" data-q="${i}" data-k="${k}" aria-label="مقابل ${esc(p[0])}" ${dis}><option value="">اختر</option>${perm(q,q.p.length).map(z=>`<option value="${z}" ${String((a||[])[k])===String(z)?"selected":""}>${esc(q.p[z][1].replace(/`/g,""))}</option>`).join("")}</select></div>`).join("");
+    case"order":{const s=a||[];return`<div class="lines mono"><div>${linePerm(q).map(k=>{const w=s.indexOf(k);return`<button data-q="${i}" data-v="${k}" data-used="${w>=0}" ${dis}><i>${w>=0?w+1:"·"}</i>${esc(q.l[k])}</button>`}).join("")}</div></div>${done?"":'<p class="hint">اضغط الأسطر بالترتيب الصحيح، واضغط السطر مرة أخرى لإلغائه.</p>'}`}
+    case"short":return`<textarea rows="3" id="q${i}" data-q="${i}" aria-label="إجابتك" placeholder="اكتب إجابتك" ${dis}>${esc(a||"")}</textarea>`;
+    case"write":return`<textarea class="mono" rows="9" id="q${i}" data-q="${i}" aria-label="برنامجك" placeholder="#include<iostream.h>" autocapitalize="off" autocorrect="off" spellcheck="false" ${dis}>${esc(a||"")}</textarea>`;
+  }
+}
+function feedback(q,i,a,m){
+  const x=q.x?`<p>${fmt(q.x)}</p>`:"";
+  if(self(q)){
+    const opt=q.t==="write"?[0,1,2,3,4,5]:[0,.5,1];
+    const u=S.u;
+    return`<div class="fb self"><p><b>الإجابة النموذجية</b></p>${q.t==="write"?`<pre>${esc(HDR+q.c)}</pre>${q.r?`<p>مثال تشغيل${q.in?` بالمدخلات <code>${esc(q.in)}</code>`:""}:</p><pre>${esc(q.r)}</pre>`:""}<p>قارن برنامجك، وامنح نفسك درجة لكل نقطة:</p><ul><li>${RUB[u]}</li><li>قراءة المدخلات أو تجهيز البيانات صحيحة</li><li>منطق الحل يعطي الناتج المطلوب</li><li>الطباعة صحيحة</li><li>الصياغة سليمة: الأقواس والفواصل والمكتبات</li></ul>`:q.m.map(l=>`<p>${lat(l)}</p>`).join("")}<div class="marks"><span>درجتك:</span>${opt.map(v=>`<button data-m="${i}" data-v="${v}" aria-pressed="${m===v}">${v===.5?"½":v}</button>`).join("")}</div></div>`;
+  }
+  const g=mark(q,a),full=g===max(q);let r="";
+  if(q.t==="fill"&&!full)r=`<p>الإجابة: <b>${lat(q.a[0])}</b></p>`;
+  if(q.t==="out"&&!full)r=`<p>الناتج الصحيح:</p><pre>${esc(q.a)}</pre>`;
+  if(q.t==="err")r=`<p>الخطأ في السطر ${q.n+1}، والصحيح:</p><pre>${esc(q.fix.trim())}</pre>`;
+  if(q.t==="comp"&&!full)r=`<p>الفراغات بالترتيب: ${blanks(q).map(b=>`<code>${esc(b[0])}</code>`).join(" ، ")}</p>`;
+  if(q.t==="match"&&!full)r=q.p.map(p=>`<p>${lat(p[0])} ← ${lat(p[1])}</p>`).join("");
+  if(q.t==="order"&&!full)r=`<p>الترتيب الصحيح:</p><pre>${esc(q.l.join("\n"))}</pre>`;
+  return`<div class="fb ${full?"good":""}"><p><b>${full?"إجابة صحيحة":g?"صحيحة جزئياً":answered(q,a)?"إجابة خاطئة":"لم تجب"}</b> (${g} من ${max(q)})</p>${r}${x}</div>`;
+}
+let Q=[];
+const total=()=>Q.reduce((s,q)=>s+max(q),0);
+const score=()=>{const e=st();return Q.reduce((s,q,i)=>s+mark(q,e.a[i],e.m[i]),0)};
+function qHtml(i){const q=Q[i],e=st();return`<p><b>${i+1}.</b> ${fmt(q.q)}</p>${body(q,i,e.a[i],e.done)}${e.done?feedback(q,i,e.a[i],e.m[i]):""}`}
+function drawQ(i){const el=$("w"+i),l=el.querySelector(".lines"),x=l?l.scrollLeft:0;el.innerHTML=qHtml(i);const n=el.querySelector(".lines");if(n)n.scrollLeft=x}
+function top_(){
+  const e=st(),U=UNITS[S.u];
+  $("tabs").innerHTML=UNITS.map((u,i)=>`<button role="tab" data-u="${i}" aria-selected="${i===S.u}">${u[1]}</button>`).join("");
+  $("title").textContent=S.u===5?"الامتحان النهائي":"امتحان "+U[1];
+  $("info").textContent=`${U[2]} · ${Q.length} سؤالاً · ${total()} درجة`;
+  $("forms").innerHTML=[0,1,2,3,4].map(f=>{const x=S.ex[id(S.u,f)];return`<button data-f="${f}" aria-pressed="${f===S.f}">${f<4?"نموذج "+(f+1):"عشوائي"}<small>${x&&x.done?`${x.s}/${x.t}`:x&&Object.keys(x.a).length?"بدأت":f<4?"جديد":"خلطة"}</small></button>`}).join("");
+  const left=Q.filter((q,i)=>self(q)&&e.m[i]==null).length;
+  $("score").hidden=!e.done;
+  if(e.done){const s=score(),p=Math.round(s/total()*100);
+    $("score").innerHTML=`<b>${s}/${total()}</b><p>${left?`قيّم ${left===1?"سؤالاً واحداً":left===2?"سؤالين":left+" أسئلة"} من الأسئلة المقالية وأسئلة البرامج بنفسك لتكتمل الدرجة.`:`نسبتك ${p}%. ${p>=85?"ممتاز، أنت جاهز.":p>=60?"جيد، راجع الأسئلة الحمراء.":"راجع المحاضرة ثم جرّب نموذجاً آخر."}`}</p><div><button class="alt" id="redo">أعد هذا النموذج</button></div>`}
+  count();
+}
+function count(){const e=st(),n=Q.filter((q,i)=>answered(q,e.a[i])).length;$("count").textContent=e.done?"تم التصحيح":`أجبت ${n} من ${Q.length}`;$("submit").hidden=e.done}
+function draw(){
+  const e=st();Q=build(S.u,S.f,e.seed);let h="",g=0;
+  for(const t in T){const ix=Q.map((q,i)=>q.t===t?i:-1).filter(i=>i>=0);if(!ix.length)continue;
+    h+=`<section class="g"><h3>السؤال ${ORD[g++]}: ${T[t][0]}<span>${pts(ix.length*T[t][1])}</span></h3>${ix.map(i=>`<div class="q" id="w${i}">${qHtml(i)}</div>`).join("")}</section>`}
+  $("exam").innerHTML=h;top_();save();
+}
+const tag=()=>UNITS[S.u][0]+"-"+(S.f<4?S.f+1:"random");
+function go(u,f){S.u=u;S.f=f;draw();try{history.replaceState(null,"","#"+tag())}catch(e){}scrollTo(0,0);const t=$("tabs"),b=t.children[u];b.scrollIntoView({block:"nearest",inline:"center"})}
+const fresh=()=>{delete S.ex[id()]};
+const upd=()=>{const e=st();if(e.done){e.s=score();e.t=total()}save();top_()};
+
+$("tabs").onclick=e=>{const b=e.target.closest("[data-u]");if(b){const u=+b.dataset.u;go(u,u===S.u?S.f:0)}};
+$("forms").onclick=e=>{const b=e.target.closest("[data-f]");if(!b)return;const f=+b.dataset.f;if(f===4&&S.f===4)fresh();go(S.u,f)};
+$("change").onclick=()=>{
+  if(S.f===4){fresh();return go(S.u,4)}
+  const n=[1,2,3].map(d=>(S.f+d)%4).find(f=>!(S.ex[id(S.u,f)]||{}).done);
+  if(n==null){S.f=4;fresh();return go(S.u,4)}
+  go(S.u,n)};
+$("submit").onclick=()=>{const e=st();e.done=true;e.s=score();e.t=total();draw();$("score").scrollIntoView({block:"center"})};
+$("score").onclick=e=>{if(e.target.id==="redo"){const s=st().seed;S.ex[id()]={a:{},m:{},done:false,seed:s};go(S.u,S.f)}};
+$("exam").onclick=ev=>{
+  const b=ev.target.closest("button");if(!b)return;const e=st();
+  if(b.dataset.m!=null){const i=+b.dataset.m;e.m[i]=+b.dataset.v;drawQ(i);upd();return}
+  const i=+b.dataset.q,q=Q[i],v=b.dataset.v;if(e.done)return;
+  if(q.t==="tf")e.a[i]=v==="true";
+  else if(q.t==="order"){const s=[...(e.a[i]||[])],k=+v,w=s.indexOf(k);w>=0?s.splice(w,1):s.push(k);e.a[i]=s}
+  else e.a[i]=+v;
+  drawQ(i);const n=$("w"+i).querySelector(`[data-v="${v}"]`);if(n)n.focus({preventScroll:true});
+  count();save()};
+$("exam").addEventListener("input",ev=>{const d=ev.target.dataset;if(d.q==null)return;const e=st(),i=+d.q;
+  if(d.k!=null){const s=[...(e.a[i]||[])];s[+d.k]=ev.target.value;e.a[i]=s}else e.a[i]=ev.target.value;
+  count();save()});
+function route(){const m=location.hash.match(/^#([a-z]+)-(\d|random)$/);if(m){const u=UNITS.findIndex(x=>x[0]===m[1]),f=m[2]==="random"?4:m[2]-1;if(u>=0&&f>=0&&f<=4){S.u=u;S.f=f}}draw();$("tabs").children[S.u].scrollIntoView({block:"nearest",inline:"center"})}
+addEventListener("hashchange",route);
+window.claude?.hot?.snapshot?.(()=>S);
+const start=d=>{if(d&&d.ex)S=Object.assign(S,d);route()};
+window.claude?.hot?.ready?window.claude.hot.ready(start):start(window.claude?.hot?.data);
+}
+</script></body></html>
